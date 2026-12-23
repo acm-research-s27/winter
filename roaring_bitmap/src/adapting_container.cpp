@@ -1,6 +1,11 @@
 #include "adapting_container.hpp"
 #include <type_traits>
 
+AdaptingContainer::AdaptingContainer(uint16_t x)
+{
+    insert(x);
+}
+
 void AdaptingContainer::alternate_container()
 {
     // smartly alternate so check current variant
@@ -129,4 +134,9 @@ size_t AdaptingContainer::cardinality() const
             }
         },
         m_container);
+}
+
+bool AdaptingContainer::empty() const
+{
+    return cardinality() == 0;
 }
