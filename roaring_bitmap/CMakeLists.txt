@@ -12,7 +12,7 @@ if(NOT is_multi_config AND NOT CMAKE_BUILD_TYPE)
 endif()
 set_property(CACHE CMAKE_BUILD_TYPE PROPERTY STRINGS Debug Release RelWithDebInfo MinSizeRel)
 
-add_library(roaring STATIC src/container.cpp src/roaring_bitmap.cpp src/bitmap.cpp)
+add_library(roaring STATIC src/container.cpp src/roaring_bitmap.cpp src/bitmap.cpp src/array_container.cpp)
 target_include_directories(roaring PUBLIC include)
 target_compile_options(roaring PUBLIC
   $<$<CXX_COMPILER_ID:GNU,Clang,AppleClang>:-Wall -Wextra -Wpedantic -Wshadow -Wconversion -Wsign-conversion>
