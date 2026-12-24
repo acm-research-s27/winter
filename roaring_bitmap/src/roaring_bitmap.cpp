@@ -50,6 +50,11 @@ bool RoaringBitmap::contains(uint32_t big_x) const
     return it->container.contains(x_val);
 }
 
+size_t RoaringBitmap::container_count() const
+{
+    return m_vec.size();
+}
+
 // make static later
 std::pair<uint16_t, uint16_t> RoaringBitmap::decompose(uint32_t big_x) const
 {

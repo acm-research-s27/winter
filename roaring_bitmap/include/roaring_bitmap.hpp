@@ -10,6 +10,7 @@ class RoaringBitmap
     void insert(uint32_t x);
     void remove(uint32_t x);
     bool contains(uint32_t x) const;
+    size_t container_count() const;
 
    private:
     struct IndexedContainer
