@@ -19,6 +19,7 @@ class AdaptingContainer
     bool contains(uint16_t x) const;
     size_t cardinality() const;
     bool empty() const;
+    bool is_dense() const;
 
    private:
     Variant m_container;

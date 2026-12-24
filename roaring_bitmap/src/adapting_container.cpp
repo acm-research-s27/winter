@@ -140,3 +140,8 @@ bool AdaptingContainer::empty() const
 {
     return cardinality() == 0;
 }
+
+bool AdaptingContainer::is_dense() const
+{
+    return std::holds_alternative<std::unique_ptr<Bitmap>>(m_container);
+}
