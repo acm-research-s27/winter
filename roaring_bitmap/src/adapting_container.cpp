@@ -53,6 +53,8 @@ Result merge_arrays(const ArrayContainer& arr1, const ArrayContainer& arr2)
 ArrayContainer map_to_array(const Bitmap& map)
 {
     ArrayContainer res;
+    res.reserve(map.cardinality());
+
     for (auto i{0zu}; i < map.size(); ++i)
     {
         if (map.contains(static_cast<uint16_t>(i)))
@@ -267,7 +269,7 @@ AdaptingContainer operator|(const AdaptingContainer& l, const AdaptingContainer&
         if (arr1.cardinality() + arr2.cardinality() <= MAX_ARRAY_CARDINALITY)
         {
             ArrayContainer arr = merge_arrays<ArrayContainer>(arr1, arr2);
-            adapting_container.m_container = arr;
+            adapting_container.m_container = std::move(arr);
         }
         else
         {
