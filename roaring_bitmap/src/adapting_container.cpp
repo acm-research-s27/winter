@@ -94,20 +94,7 @@ void AdaptingContainer::alternate_container()
     {
         // transfer data
         const auto& ref_to_p_bitset = std::get<std::unique_ptr<Bitmap>>(m_container);
-
-        ArrayContainer arr_container;
-        arr_container.reserve(ref_to_p_bitset->cardinality());
-
-        for (auto i{0zu}; i < ref_to_p_bitset->size(); ++i)
-        {
-            if (ref_to_p_bitset->contains(static_cast<uint16_t>(i)))
-            {
-                arr_container.insert(static_cast<uint16_t>(i));
-            }
-        }
-
-        // switch variant container
-        m_container = std::move(arr_container);
+        m_container = map_to_array(*ref_to_p_bitset);
     }
 }
 
