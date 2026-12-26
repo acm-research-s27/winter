@@ -5,47 +5,11 @@
 
 namespace
 {
-ArrayContainer merge_algorithm(const ArrayContainer& arr1, const ArrayContainer& arr2)
+// Result is ArrayContainer or Bitmap, resolved at compile time
+template <typename Result>
+Result merge_arrays(const ArrayContainer& arr1, const ArrayContainer& arr2)
 {
-    ArrayContainer res;
-
-    size_t l{0};
-    size_t r{0};
-    size_t l_n = arr1.cardinality();
-    size_t r_n = arr2.cardinality();
-
-    while (l < l_n || r < r_n)
-    {
-        if (l == l_n)
-        {
-            res.insert(arr2[r++]);
-        }
-        else if (r == r_n)
-        {
-            res.insert(arr1[l++]);
-        }
-        else if (arr1[l] < arr2[r])
-        {
-            res.insert(arr1[l++]);
-        }
-        else if (arr2[r] < arr1[l])
-        {
-            res.insert(arr2[r++]);
-        }
-        else
-        {
-            res.insert(arr1[l]);
-            ++l;
-            ++r;
-        }
-    }
-
-    return res;
-}
-
-Bitmap arrays_to_map(const ArrayContainer& arr1, const ArrayContainer& arr2)
-{
-    Bitmap res;
+    Result res;
 
     size_t l{0};
     size_t r{0};
@@ -301,13 +265,13 @@ AdaptingContainer operator|(const AdaptingContainer& l, const AdaptingContainer&
 
         if (arr1.cardinality() + arr2.cardinality() <= 4096)
         {
-            ArrayContainer arr = merge_algorithm(arr1, arr2);
+            ArrayContainer arr = merge_arrays<ArrayContainer>(arr1, arr2);
             adapting_container.m_container = arr;
         }
         else
         {
             ArrayContainer array_container;
-            Bitmap b_map = arrays_to_map(arr1, arr2);
+            Bitmap b_map = merge_arrays<Bitmap>(arr1, arr2);
 
             if (b_map.cardinality() <= 4096)
             {
