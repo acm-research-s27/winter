@@ -41,8 +41,8 @@ ctest --test-dir build/debug --output-on-failure
 ## Layout
 
 ```
-include/    container.hpp, roaring_bitmap.hpp
-src/        container.cpp, roaring_bitmap.cpp   -> static library `roaring`
+include/    bitmap.hpp, array_container.hpp, adapting_container.hpp, roaring_bitmap.hpp
+src/        matching .cpp for each header        -> static library `roaring`
 tests/      test_roaring.cpp                    -> `test_roaring` (registered with CTest)
 benchmarks/ benchmark.cpp                       -> `benchmark`
 ```
