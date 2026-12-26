@@ -193,6 +193,136 @@ void boundary_values()
     check(!r_map.contains(65537));
     check(!r_map.contains(UINT32_MAX - 1));
 }
+void union_container_ids()
+{
+    RoaringBitmap empty, left, right;
+    left.insert(1);
+    right.insert(65538);
+    auto distinct = left | right;
+    check(distinct.container_count() == 2);
+    check(distinct.contains(1) && distinct.contains(65538));
+    check(!distinct.contains(2) && !distinct.contains(65537));
+
+    check((empty | empty).container_count() == 0);
+    left.insert(65539);
+    left.insert(196611);
+    right.insert(131077);
+    for (auto result : {&left, &right})
+    {
+        auto forward = empty | *result;
+        auto reverse = *result | empty;
+        check(forward.container_count() == result->container_count());
+        check(reverse.container_count() == result->container_count());
+        for (uint32_t value : {1u, 65538u, 65539u, 131077u, 196611u})
+        {
+            check(forward.contains(value) == result->contains(value));
+            check(reverse.contains(value) == result->contains(value));
+        }
+    }
+    auto verify = [&](RoaringBitmap result)
+    {
+        check(result.container_count() == 4);
+        for (uint32_t value : {1u, 65538u, 65539u, 131077u, 196611u})
+        {
+            check(result.contains(value));
+            result.remove(value);
+        }
+        check(result.container_count() == 0);
+        check(left.contains(1) && left.contains(65539) && left.contains(196611));
+        check(right.contains(65538) && right.contains(131077));
+        check(!left.contains(65538) && !right.contains(65539));
+    };
+    verify(left | right);
+    verify(right | left);
+}
+
+void union_arrays()
+{
+    AdaptingContainer left{2}, right{1};
+    left.insert(3);
+    right.insert(3);
+    auto result = left | right;
+    check(result.cardinality() == 3 && !result.is_dense());
+    check(result.contains(1) && result.contains(2) && result.contains(3));
+    result.remove(3);
+    check(left.contains(3) && right.contains(3));
+    check(left.cardinality() == 2 && right.cardinality() == 2);
+}
+
+void union_density()
+{
+    AdaptingContainer left, right;
+    for (uint16_t i{0}; i < 4096; ++i)
+    {
+        left.insert(i);
+    }
+    right.insert(4095);
+    auto sparse = left | right;
+    check(sparse.cardinality() == 4096 && !sparse.is_dense());
+    right.insert(4096);
+    auto dense = left | right;
+    check(dense.cardinality() == 4097 && dense.is_dense());
+    for (uint16_t i{0}; i < 4097; ++i)
+    {
+        check(sparse.contains(i) == (i < 4096));
+        check(dense.contains(i));
+    }
+    right.insert(65535);
+    auto verify = [&](AdaptingContainer result)
+    {
+        check(result.is_dense() && result.cardinality() == 4098);
+        for (uint16_t i{0}; i < 4097; ++i)
+        {
+            check(result.contains(i));
+        }
+        check(result.contains(65535));
+        result.remove(4095);
+        result.remove(65535);
+        result.insert(5000);
+        check(dense.cardinality() == 4097 && dense.contains(4095));
+        check(right.cardinality() == 3 && right.contains(4095) && right.contains(65535));
+        check(!dense.contains(65535) && !dense.contains(5000) && !right.contains(5000));
+    };
+    verify(dense | right);
+    verify(right | dense);
+
+    auto other_dense = left | right;
+    verify(dense | other_dense);
+    check(other_dense.cardinality() == 4098 && other_dense.contains(65535));
+}
+
+void union_unmatched_bitmap_ownership()
+{
+    RoaringBitmap left, right;
+    for (uint32_t i{0}; i < dense_count; ++i)
+    {
+        left.insert(dense_base + i * 3);
+        right.insert(65536 + i * 3);
+    }
+    auto verify = [&](RoaringBitmap result)
+    {
+        check(result.container_count() == 2);
+        for (uint32_t base : {dense_base, uint32_t{65536}})
+        {
+            for (uint32_t i{0}; i < dense_count; ++i)
+            {
+                check(result.contains(base + i * 3));
+            }
+            result.insert(base + 1);
+            result.remove(base);
+            check(!result.contains(base) && result.contains(base + 1));
+        }
+        check_multiples_of_3(left, 0, dense_count);
+        for (uint32_t i{0}; i < dense_count; ++i)
+        {
+            check(right.contains(65536 + i * 3));
+            check(!right.contains(65536 + i * 3 + 1));
+        }
+        check(left.container_count() == 1 && right.container_count() == 1);
+    };
+    verify(left | right);
+    verify(right | left);
+}
 } // namespace
 
 int main()
@@ -205,6 +335,10 @@ int main()
     convert_to_dense();
     convert_back_to_sparse();
     boundary_values();
+    union_container_ids();
+    union_arrays();
+    union_density();
+    union_unmatched_bitmap_ownership();
 
     std::println("{}", failures == 0 ? "all tests passed" : "some tests failed");
     return failures == 0 ? 0 : 1;
