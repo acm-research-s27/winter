@@ -10,11 +10,9 @@ namespace
 // largest cardinality stored as a sorted array, anything above it is a bitmap
 constexpr size_t MAX_ARRAY_CARDINALITY{4096};
 
-// Result is ArrayContainer or Bitmap, resolved at compile time
-template <typename Result>
-Result merge_arrays(const ArrayContainer& arr1, const ArrayContainer& arr2)
+ArrayContainer merge_arrays(const ArrayContainer& arr1, const ArrayContainer& arr2)
 {
-    Result res;
+    ArrayContainer res;
 
     size_t l{0};
     size_t r{0};
@@ -268,22 +266,29 @@ AdaptingContainer operator|(const AdaptingContainer& l, const AdaptingContainer&
 
         if (arr1.cardinality() + arr2.cardinality() <= MAX_ARRAY_CARDINALITY)
         {
-            ArrayContainer arr = merge_arrays<ArrayContainer>(arr1, arr2);
+            ArrayContainer arr = merge_arrays(arr1, arr2);
             adapting_container.m_container = std::move(arr);
         }
         else
         {
-            ArrayContainer array_container;
-            Bitmap b_map = merge_arrays<Bitmap>(arr1, arr2);
-
-            if (b_map.cardinality() <= MAX_ARRAY_CARDINALITY)
+            // filled on the heap, so only the pointer moves; insert ignores duplicates, so no merge needed
+            auto p_bitmap = std::make_unique<Bitmap>();
+            for (uint16_t value : arr1)
             {
-                array_container = map_to_array(b_map);
-                adapting_container.m_container = std::move(array_container);
+                p_bitmap->insert(value);
+            }
+            for (uint16_t value : arr2)
+            {
+                p_bitmap->insert(value);
+            }
+
+            if (p_bitmap->cardinality() <= MAX_ARRAY_CARDINALITY)
+            {
+                adapting_container.m_container = map_to_array(*p_bitmap);
             }
             else
             {
-                adapting_container.m_container = std::make_unique<Bitmap>(b_map);
+                adapting_container.m_container = std::move(p_bitmap);
             }
         }
     }
