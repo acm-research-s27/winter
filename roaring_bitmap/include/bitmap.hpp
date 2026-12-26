@@ -24,12 +24,12 @@ class Bitmap
 
     const std::bitset<MAX_SIZE>& bits() const
     {
-        return bits_;
+        return m_bits;
     }
 
     friend Bitmap operator|(const Bitmap& l, const Bitmap& r);
 
    private:
-    std::bitset<MAX_SIZE> bits_;
-    size_t cardinality_;
+    std::bitset<MAX_SIZE> m_bits;
+    size_t m_cardinality;
 };
