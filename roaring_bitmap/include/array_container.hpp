@@ -15,6 +15,16 @@ public:
 
     void reserve(size_t n);
 
+    uint16_t operator[](size_t i)
+    {
+        return m_vec[i];
+    }
+
+    uint16_t operator[](size_t i) const
+    {
+        return m_vec[i];
+    }
+
     // deduced return types must stay in the header to be usable from other files
     auto begin() const { return m_vec.begin(); }
     auto end() const { return m_vec.end(); }
