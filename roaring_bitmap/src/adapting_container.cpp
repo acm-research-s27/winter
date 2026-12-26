@@ -5,6 +5,9 @@
 
 namespace
 {
+// largest cardinality stored as a sorted array, anything above it is a bitmap
+constexpr size_t MAX_ARRAY_CARDINALITY{4096};
+
 // Result is ArrayContainer or Bitmap, resolved at compile time
 template <typename Result>
 Result merge_arrays(const ArrayContainer& arr1, const ArrayContainer& arr2)
@@ -116,14 +119,12 @@ void AdaptingContainer::insert(uint16_t x)
     // wondering if considering cardinality AND range is important here
     // because low cardinality could be sparse or dense depending on RANGE
 
-    static constexpr int to_dense_threshold = 4096;
-
     if (std::holds_alternative<ArrayContainer>(m_container))
     {
         auto& container = std::get<ArrayContainer>(m_container);
         container.insert(x);
 
-        if (container.cardinality() > to_dense_threshold)
+        if (container.cardinality() > MAX_ARRAY_CARDINALITY)
         {
             this->alternate_container();
         }
@@ -137,15 +138,13 @@ void AdaptingContainer::insert(uint16_t x)
 
 void AdaptingContainer::remove(uint16_t x)
 {
-    static constexpr int to_sparse_threshold = 4096;
-
     if (std::holds_alternative<std::unique_ptr<Bitmap>>(m_container))
     {
         auto& p_container = std::get<std::unique_ptr<Bitmap>>(m_container);
 
         p_container->remove(x);
 
-        if (p_container->cardinality() <= to_sparse_threshold)
+        if (p_container->cardinality() <= MAX_ARRAY_CARDINALITY)
         {
             this->alternate_container();
         }
@@ -263,7 +262,7 @@ AdaptingContainer operator|(const AdaptingContainer& l, const AdaptingContainer&
         const auto& arr1 = std::get<ArrayContainer>(l.m_container);
         const auto& arr2 = std::get<ArrayContainer>(r.m_container);
 
-        if (arr1.cardinality() + arr2.cardinality() <= 4096)
+        if (arr1.cardinality() + arr2.cardinality() <= MAX_ARRAY_CARDINALITY)
         {
             ArrayContainer arr = merge_arrays<ArrayContainer>(arr1, arr2);
             adapting_container.m_container = arr;
@@ -273,7 +272,7 @@ AdaptingContainer operator|(const AdaptingContainer& l, const AdaptingContainer&
             ArrayContainer array_container;
             Bitmap b_map = merge_arrays<Bitmap>(arr1, arr2);
 
-            if (b_map.cardinality() <= 4096)
+            if (b_map.cardinality() <= MAX_ARRAY_CARDINALITY)
             {
                 array_container = map_to_array(b_map);
                 adapting_container.m_container = std::move(array_container);
