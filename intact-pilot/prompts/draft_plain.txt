@@ -1,0 +1,3 @@
+Rewrite this part of a medical note so the patient can understand it. Write to the patient in plain English, at about a 6th grade reading level. Return only the rewritten text.
+
+{passage}
