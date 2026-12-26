@@ -1,8 +1,0 @@
-{
-  "models": [
-    "colab:google/gemini-3.8-flash",
-    "groq:openai/gpt-oss-120b",
-    "groq:qwen/qwen3.8-27b"
-  ],
-  "prompt_file": "prompts/draft_plain.txt"
-}
