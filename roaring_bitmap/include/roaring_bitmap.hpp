@@ -39,11 +39,6 @@ class RoaringBitmap
         return std::ranges::lower_bound(m_vec, x_id, {}, &IndexedContainer::id);
     }
 
-    IndexedContainer& operator[](size_t idx)
-    {
-        return m_vec[idx];
-    }
-
     const IndexedContainer& operator[](size_t idx) const
     {
         return m_vec[idx];
