@@ -1,0 +1,8 @@
+# command: python -m tools.gen_test_vectors   (run inside reference/), then sha256 of each CSV compared with the fingerprint published upstream
+# reference: SHRINCS/shrincs-bip @ f1af5a76edaec3dc7330bad2a237c08b0f78fc1b
+# started: 2026-12-24T19:25:40Z
+
+generator exit=0
+keygen.csv  published=bb95274a3fdcca72c7743fe0f4336827e62bab92f8a048320edacfc0548f672a  generated=bb95274a3fdcca72c7743fe0f4336827e62bab92f8a048320edacfc0548f672a  MATCH
+signatures_valid.csv  published=7db1e21015b7bba6b8b70dc9e547038472ef9c86644086ffaf93d5c8154cd279  generated=7db1e21015b7bba6b8b70dc9e547038472ef9c86644086ffaf93d5c8154cd279  MATCH
+# finished: 2026-12-24T19:26:32Z

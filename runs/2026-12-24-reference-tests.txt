@@ -1,0 +1,75 @@
+# command: python -m unittest discover -s tests -t . -v   (run inside reference/)
+# reference: SHRINCS/shrincs-bip @ f1af5a76edaec3dc7330bad2a237c08b0f78fc1b (spec version 0.2.0)
+# python: Python 3.13.2  platform: Windows 11
+# started: 2026-12-24T19:19:06Z
+
+test_matches_elementary_reference (tests.fuzz.test_base2b.FuzzBase2bTest.test_matches_elementary_reference) ... ok
+test_keygen_rejects_invalid_shape_byte (tests.fuzz.test_fuzz.FuzzKeygenTest.test_keygen_rejects_invalid_shape_byte) ... ok
+test_keygen_with_random_seed_all_structures (tests.fuzz.test_fuzz.FuzzKeygenTest.test_keygen_with_random_seed_all_structures) ... ok
+test_sign_beyond_capacity_falls_back_to_stateless (tests.fuzz.test_fuzz.FuzzSignTest.test_sign_beyond_capacity_falls_back_to_stateless) ... ok
+test_sign_oversized_random_ctx_fails (tests.fuzz.test_fuzz.FuzzSignTest.test_sign_oversized_random_ctx_fails) ... ok
+test_sign_with_random_state_counter_always_verifies (tests.fuzz.test_fuzz.FuzzSignTest.test_sign_with_random_state_counter_always_verifies) ... ok
+test_extended_signature_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_extended_signature_never_verifies) ... ok
+test_flipped_bit_in_indicator_and_r_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_flipped_bit_in_indicator_and_r_never_verifies) ... ok
+test_flipped_bit_in_pubkey_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_flipped_bit_in_pubkey_never_verifies) ... ok
+test_flipped_bit_in_signature_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_flipped_bit_in_signature_never_verifies) ... ok
+test_replaced_indicator_byte_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_replaced_indicator_byte_never_verifies) ... ok
+test_signature_under_random_message_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_signature_under_random_message_never_verifies) ... ok
+test_truncated_signature_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_truncated_signature_never_verifies) ... ok
+test_verify_oversized_random_ctx_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_verify_oversized_random_ctx_never_verifies) ... ok
+test_verify_oversized_random_pubkey_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_verify_oversized_random_pubkey_never_verifies) ... ok
+test_verify_oversized_random_signature_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_verify_oversized_random_signature_never_verifies) ... ok
+test_verify_random_pubkey_of_each_length_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_verify_random_pubkey_of_each_length_never_verifies) ... ok
+test_verify_random_signature_of_each_length_never_verifies (tests.fuzz.test_fuzz.FuzzVerifyTest.test_verify_random_signature_of_each_length_never_verifies) ... ok
+test_keygen_compressions (tests.integration.test_performance.PerformanceTest.test_keygen_compressions) ... ok
+test_stateful_verify_compressions (tests.integration.test_performance.PerformanceTest.test_stateful_verify_compressions) ... ok
+test_stateful_signature_is_bound_to_context (tests.integration.test_sign_verify.ContextBindingTest.test_stateful_signature_is_bound_to_context) ... ok
+test_stateless_signature_is_bound_to_context (tests.integration.test_sign_verify.ContextBindingTest.test_stateless_signature_is_bound_to_context) ... ok
+test_signatures_are_bound_to_both_pubkey_roots (tests.integration.test_sign_verify.ExclusiveOwnershipTest.test_signatures_are_bound_to_both_pubkey_roots) ... ok
+test_stateless_signatures_are_bound_to_their_own_pubkey (tests.integration.test_sign_verify.ExclusiveOwnershipTest.test_stateless_signatures_are_bound_to_their_own_pubkey) ... ok
+test_distinct_seeds_give_distinct_keys (tests.integration.test_sign_verify.KeygenTest.test_distinct_seeds_give_distinct_keys) ... ok
+test_distinct_structures_give_distinct_keys (tests.integration.test_sign_verify.KeygenTest.test_distinct_structures_give_distinct_keys) ... ok
+test_keygen_lengths_and_pubkey_extraction (tests.integration.test_sign_verify.KeygenTest.test_keygen_lengths_and_pubkey_extraction) ... ok
+test_keygen_refuses_unsupported_structure (tests.integration.test_sign_verify.KeygenTest.test_keygen_refuses_unsupported_structure) ... ok
+test_stateful_signature_verifies (tests.integration.test_sign_verify.LongMessageTest.test_stateful_signature_verifies) ... ok
+test_stateless_signature_verifies (tests.integration.test_sign_verify.LongMessageTest.test_stateless_signature_verifies) ... ok
+test_all_stateful_signatures_verify (tests.integration.test_sign_verify.StatefulSigningTest.test_all_stateful_signatures_verify) ... ok
+test_alternative_grinding_counter_gives_valid_stateful_signature (tests.integration.test_sign_verify.StatefulSigningTest.test_alternative_grinding_counter_gives_valid_stateful_signature) ... ok
+test_stateful_signing_refuses_unsupported_structure (tests.integration.test_sign_verify.StatefulSigningTest.test_stateful_signing_refuses_unsupported_structure) ... ok
+test_uxmss_signing_at_deep_depths (tests.integration.test_sign_verify.StatefulSigningTest.test_uxmss_signing_at_deep_depths) ... ok
+test_deterministic_variant_is_reproducible (tests.integration.test_sign_verify.StatelessSigningTest.test_deterministic_variant_is_reproducible) ... ok
+test_stateless_signature_basic (tests.integration.test_sign_verify.StatelessSigningTest.test_stateless_signature_basic) ... ok
+test_stateless_signing_refuses_unsupported_structure (tests.integration.test_sign_verify.StatelessSigningTest.test_stateless_signing_refuses_unsupported_structure) ... ok
+test_tampered_message_rejected (tests.integration.test_sign_verify.TamperRejectionTest.test_tampered_message_rejected) ... ok
+test_tampered_pubkey_rejected (tests.integration.test_sign_verify.TamperRejectionTest.test_tampered_pubkey_rejected) ... ok
+test_tampered_signature_rejected (tests.integration.test_sign_verify.TamperRejectionTest.test_tampered_signature_rejected) ... ok
+test_address_serialization (tests.unit.test_addresses.AddressSerializationTest.test_address_serialization) ... ok
+test_address_types_are_distinguished (tests.unit.test_addresses.AddressSerializationTest.test_address_types_are_distinguished) ... ok
+test_wots_c_prf_distinguishes_every_tree_structure (tests.unit.test_addresses.AddressSerializationTest.test_wots_c_prf_distinguishes_every_tree_structure) ... ok
+test_chain_iter_arguments_are_32_bit (tests.unit.test_annotations.ChainIteratorAnnotationTest.test_chain_iter_arguments_are_32_bit) ... ok
+test_sign_can_return_stateless_sized_signature (tests.unit.test_annotations.SignReturnAnnotationTest.test_sign_can_return_stateless_sized_signature) ... ok
+test_sign_cannot_return_bare_sphincs_signature (tests.unit.test_annotations.SignReturnAnnotationTest.test_sign_cannot_return_bare_sphincs_signature) ... ok
+test_aligned_widths (tests.unit.test_base2b.Base2bTest.test_aligned_widths) ... ok
+test_leading_bits (tests.unit.test_base2b.Base2bTest.test_leading_bits) ... ok
+test_short_input (tests.unit.test_base2b.Base2bTest.test_short_input) ... ok
+test_single_byte_input (tests.unit.test_base2b.Base2bTest.test_single_byte_input) ... ok
+test_unaligned_exact_input (tests.unit.test_base2b.Base2bTest.test_unaligned_exact_input) ... ok
+test_unaligned_long_input (tests.unit.test_base2b.Base2bTest.test_unaligned_long_input) ... ok
+test_unaligned_short_input (tests.unit.test_base2b.Base2bTest.test_unaligned_short_input) ... ok
+test_from_bytes_ignores_leading_zeros (tests.unit.test_conversions.ConversionTest.test_from_bytes_ignores_leading_zeros) ... ok
+test_from_bytes_is_big_endian (tests.unit.test_conversions.ConversionTest.test_from_bytes_is_big_endian) ... ok
+test_to_bytes_is_fixed_width_big_endian (tests.unit.test_conversions.ConversionTest.test_to_bytes_is_fixed_width_big_endian) ... ok
+test_matches_standard_library (tests.unit.test_hmac_sha256.HmacSha256Test.test_matches_standard_library) ... ok
+test_counters_below_the_leaf_count_select_a_leaf (tests.unit.test_leaf_selection.BxmssLeafSelectionTest.test_counters_below_the_leaf_count_select_a_leaf) ... ok
+test_max_depth_boundary (tests.unit.test_leaf_selection.BxmssLeafSelectionTest.test_max_depth_boundary) ... ok
+test_sampled_leaves_are_distinct (tests.unit.test_leaf_selection.BxmssLeafSelectionTest.test_sampled_leaves_are_distinct) ... ok
+test_each_usable_counter_selects_a_distinct_leaf (tests.unit.test_leaf_selection.UxmssLeafSelectionTest.test_each_usable_counter_selects_a_distinct_leaf) ... ok
+test_missing_counter_selects_no_leaf (tests.unit.test_leaf_selection.UxmssLeafSelectionTest.test_missing_counter_selects_no_leaf) ... ok
+test_both_implementations_agree (tests.unit.test_wots_tw.WotsTwMessageToIndexesTest.test_both_implementations_agree) ... ok
+
+----------------------------------------------------------------------
+Ran 63 tests in 752.790s
+
+OK
+exit=0
+# finished: 2026-12-24T19:31:40Z

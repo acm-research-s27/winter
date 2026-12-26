@@ -1,0 +1,13 @@
+[project]
+name = "bitqoin"
+version = "0.1.0"
+description = "SHRINCS replication and wallet state-failure experiments (ACM Research)"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: takes more than a few seconds (stateless signing through the reference)"]

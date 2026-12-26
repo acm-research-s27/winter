@@ -1,0 +1,11 @@
+# command: uv run python -m experiments.demo
+# code: uncommitted working tree on branch siri (base 654b7a6); reference @ f1af5a7
+# python: Python 3.13.2  platform: Windows 11
+# started: 2026-12-25T02:11:17Z
+
+keygen                 0.86 s   secret key 82 bytes, public key 48 bytes
+stateful sign          0.00 s   548 bytes   verify True in 0.8 ms
+stateless sign         5.43 s   5777 bytes  verify True in 8.4 ms
+changed message verifies: False
+PASS: both paths verify; stateless is 10.54x the size of the first stateful signature
+exit=0

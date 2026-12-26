@@ -1,0 +1,73 @@
+# command: uv run pytest -v --durations=5   (local folder paths in the two header lines are replaced)
+# code: uncommitted working tree on branch siri (base 654b7a6); reference @ f1af5a7
+# python: Python 3.13.2  platform: Windows 11
+# started: 2026-12-25T02:12:41Z
+
+============================= test session starts =============================
+platform win32 -- Python 3.13.2, pytest-9.2.0, pluggy-1.7.0 -- <local python path removed>
+cachedir: .pytest_cache
+rootdir: <repository root>
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 50 items
+
+tests/test_api.py::test_keygen_matches_reference[\x00\x01] PASSED        [  2%]
+tests/test_api.py::test_keygen_matches_reference[\x00\x04] PASSED        [  4%]
+tests/test_api.py::test_keygen_matches_reference[\x00\t] PASSED          [  6%]
+tests/test_api.py::test_keygen_matches_reference[\x01\x01] PASSED        [  8%]
+tests/test_api.py::test_keygen_matches_reference[\x01\x04] PASSED        [ 10%]
+tests/test_api.py::test_stateful_signatures_match_reference_for_every_leaf[\x00\x01] PASSED [ 12%]
+tests/test_api.py::test_stateful_signatures_match_reference_for_every_leaf[\x00\x04] PASSED [ 14%]
+tests/test_api.py::test_stateful_signatures_match_reference_for_every_leaf[\x00\t] PASSED [ 16%]
+tests/test_api.py::test_stateful_signatures_match_reference_for_every_leaf[\x01\x01] PASSED [ 18%]
+tests/test_api.py::test_stateful_signatures_match_reference_for_every_leaf[\x01\x04] PASSED [ 20%]
+tests/test_api.py::test_deepest_unbalanced_tree_matches_reference PASSED [ 22%]
+tests/test_api.py::test_stateless_signature_matches_reference PASSED     [ 24%]
+tests/test_api.py::test_counter_past_the_last_leaf_falls_back_to_stateless PASSED [ 26%]
+tests/test_api.py::test_stateless_signature_rejects_tampering PASSED     [ 28%]
+tests/test_api.py::test_stateful_signature_rejects_tampering[\x00\x01] PASSED [ 30%]
+tests/test_api.py::test_stateful_signature_rejects_tampering[\x00\x04] PASSED [ 32%]
+tests/test_api.py::test_stateful_signature_rejects_tampering[\x00\t] PASSED [ 34%]
+tests/test_api.py::test_stateful_signature_rejects_tampering[\x01\x01] PASSED [ 36%]
+tests/test_api.py::test_stateful_signature_rejects_tampering[\x01\x04] PASSED [ 38%]
+tests/test_api.py::test_signature_under_one_key_fails_under_another PASSED [ 40%]
+tests/test_api.py::test_invalid_inputs_are_refused PASSED                [ 42%]
+tests/test_api.py::test_malformed_signer_inputs_are_refused PASSED       [ 44%]
+tests/test_api.py::test_parse_stateful_names_the_one_time_key PASSED     [ 46%]
+tests/test_api.py::test_same_counter_same_message_is_deterministic PASSED [ 48%]
+tests/test_primitives.py::test_constants_match_reference PASSED          [ 50%]
+tests/test_primitives.py::test_base_2b PASSED                            [ 52%]
+tests/test_primitives.py::test_tweakable_hashes PASSED                   [ 54%]
+tests/test_primitives.py::test_message_hashes PASSED                     [ 56%]
+tests/test_primitives.py::test_wots_c PASSED                             [ 58%]
+tests/test_primitives.py::test_wots_c_rejects_counter_with_wrong_sum PASSED [ 60%]
+tests/test_primitives.py::test_wots_tw PASSED                            [ 62%]
+tests/test_vectors.py::test_keygen_vectors_reproduce_published_fingerprint PASSED [ 64%]
+tests/test_vectors.py::test_signature_vectors_reproduce_published_fingerprint PASSED [ 66%]
+tests/test_wallet.py::test_each_signature_uses_the_next_one_time_key PASSED [ 68%]
+tests/test_wallet.py::test_used_up_tree_falls_back_to_stateless PASSED   [ 70%]
+tests/test_wallet.py::test_count_is_saved_before_signing PASSED          [ 72%]
+tests/test_wallet.py::test_lost_or_damaged_count_falls_back_to_stateless[delete] PASSED [ 74%]
+tests/test_wallet.py::test_lost_or_damaged_count_falls_back_to_stateless[garbage] PASSED [ 76%]
+tests/test_wallet.py::test_lost_or_damaged_count_falls_back_to_stateless[wrong_key] PASSED [ 78%]
+tests/test_wallet.py::test_lost_or_damaged_count_falls_back_to_stateless[negative] PASSED [ 80%]
+tests/test_wallet.py::test_second_signer_is_refused_while_lock_is_held PASSED [ 82%]
+tests/test_wallet.py::test_restored_backup_reuses_a_key_and_the_detector_sees_it PASSED [ 84%]
+tests/test_wallet.py::test_detector_ignores_duplicates_stateless_and_other_keys PASSED [ 86%]
+tests/test_wallet.py::test_detector_ignores_signatures_that_do_not_verify PASSED [ 88%]
+tests/test_wallet.py::test_leftover_lock_fails_safe_and_can_be_cleared PASSED [ 90%]
+tests/test_wallet.py::test_failed_save_falls_back_and_does_not_advance PASSED [ 92%]
+tests/test_wallet.py::test_lost_count_cannot_be_started_again_from_zero PASSED [ 94%]
+tests/test_wallet.py::test_boolean_in_count_file_is_refused PASSED       [ 96%]
+tests/test_wallet.py::test_bad_secret_key_is_refused_before_any_count_is_taken PASSED [ 98%]
+tests/test_wallet.py::test_failed_create_leaves_no_folder_behind PASSED  [100%]
+
+============================= slowest 5 durations =============================
+99.42s call     tests/test_api.py::test_stateless_signature_matches_reference
+32.76s call     tests/test_api.py::test_deepest_unbalanced_tree_matches_reference
+16.78s call     tests/test_wallet.py::test_leftover_lock_fails_safe_and_can_be_cleared
+16.36s setup    tests/test_api.py::test_keygen_matches_reference[\x00\x01]
+15.75s call     tests/test_wallet.py::test_detector_ignores_duplicates_stateless_and_other_keys
+======================= 50 passed in 323.65s (0:05:23) ========================
+exit=0
+# finished: 2026-12-25T02:18:13Z

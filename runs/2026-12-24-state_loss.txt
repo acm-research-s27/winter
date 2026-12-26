@@ -1,0 +1,18 @@
+# command: uv run python -m experiments.state_loss
+# code: uncommitted working tree on branch siri (base 654b7a6); reference @ f1af5a7
+# python: Python 3.13.2  platform: Windows 11
+# started: 2026-12-25T02:11:26Z
+
+key: unbalanced tree, depth 8 (9 one-time keys)
+payment   path       one-time key   bytes  vbytes  valid  note
+0         stateful   0                548   137.0  True   count healthy
+1         stateful   1                564   141.0  True   count healthy
+2         stateful   2                580   145.0  True   count healthy
+3         stateless  -               5777  1444.2  True   count file missing or unreadable (FileNotFoundError)
+4         stateless  -               5777  1444.2  True   count file missing or unreadable (FileNotFoundError)
+5         stateless  -               5777  1444.2  True   count file missing or unreadable (FileNotFoundError)
+
+first stateful signature: 548 bytes; stateless fallback: 5777 bytes
+extra per payment after losing the count: 5229 bytes (10.54x)
+PASS: every payment after the loss used the stateless path, and every signature verified
+exit=0
