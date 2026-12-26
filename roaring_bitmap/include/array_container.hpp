@@ -1,10 +1,11 @@
 #pragma once
 
-#include <vector>
 #include <cstdint>
+#include <vector>
 
-class ArrayContainer {
-public:
+class ArrayContainer
+{
+   public:
     void insert(uint16_t x);
 
     void remove(uint16_t x);
@@ -26,9 +27,15 @@ public:
     }
 
     // deduced return types must stay in the header to be usable from other files
-    auto begin() const { return m_vec.begin(); }
-    auto end() const { return m_vec.end(); }
+    auto begin() const
+    {
+        return m_vec.begin();
+    }
+    auto end() const
+    {
+        return m_vec.end();
+    }
 
-private:
+   private:
     std::vector<uint16_t> m_vec;
 };

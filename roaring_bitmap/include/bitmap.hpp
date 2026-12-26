@@ -3,15 +3,17 @@
 #include <bitset>
 #include <cstdint>
 
-class Bitmap {
-static constexpr size_t MAX_SIZE = 65536;
+class Bitmap
+{
+    static constexpr size_t MAX_SIZE = 65536;
 
-public:
+   public:
     Bitmap();
     Bitmap(const std::bitset<MAX_SIZE>& set, size_t card)
-        : bits_{set}
-        , cardinality_{card}
-    {}
+        : bits_{set},
+          cardinality_{card}
+    {
+    }
     void insert(uint16_t x);
 
     void remove(uint16_t x);
@@ -33,7 +35,7 @@ public:
         return Bitmap{result, result.count()};
     }
 
-private:
+   private:
     std::bitset<MAX_SIZE> bits_;
     size_t cardinality_;
 };

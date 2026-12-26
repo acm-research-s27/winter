@@ -111,7 +111,7 @@ class AdaptingContainer
 
         return res;
     }
-    
+
     static ArrayContainer map_to_array(const Bitmap& map)
     {
         ArrayContainer res;
@@ -125,7 +125,7 @@ class AdaptingContainer
 
         return res;
     }
-    
+
     friend AdaptingContainer operator|(const AdaptingContainer& l, const AdaptingContainer& r)
     {
         using pBitmap = std::unique_ptr<Bitmap>;
