@@ -1,6 +1,7 @@
 #pragma once
 
 #include <bitset>
+#include <cstddef>
 #include <cstdint>
 
 class Bitmap
@@ -9,11 +10,8 @@ class Bitmap
 
    public:
     Bitmap();
-    Bitmap(const std::bitset<MAX_SIZE>& set, size_t card)
-        : bits_{set},
-          cardinality_{card}
-    {
-    }
+    Bitmap(const std::bitset<MAX_SIZE>& set, size_t card);
+
     void insert(uint16_t x);
 
     void remove(uint16_t x);
@@ -29,11 +27,7 @@ class Bitmap
         return bits_;
     }
 
-    friend Bitmap operator|(const Bitmap& l, const Bitmap& r)
-    {
-        const auto& result = l.bits() | r.bits();
-        return Bitmap{result, result.count()};
-    }
+    friend Bitmap operator|(const Bitmap& l, const Bitmap& r);
 
    private:
     std::bitset<MAX_SIZE> bits_;
