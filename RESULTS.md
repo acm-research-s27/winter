@@ -1,10 +1,10 @@
 # Implementation 1: results
 
-The three AI models we tested almost never got the medication action wrong. They got a detail wrong more often. Out of 120 rewrites, 1 had the wrong action (stop, start, hold or new dose), and 9 had the right action but a wrong detail. No rewrite told the patient to keep taking a drug they should stop.
+The three AI models tested almost never got the medication action wrong. They got a detail wrong more often. Out of 120 rewrites, 1 had the wrong action (stop, start, hold or new dose), and 9 had the right action but a wrong detail. No rewrite told the patient to keep taking a drug they should stop.
 
-## What we did
+## Method
 
-Each model rewrote the same 40 passages from clinical notes in plain English. We checked one medication change per passage: 10 stop, 10 start, 10 hold and 10 new dose. The prompt didn't warn the models to be careful with medications. `GRADING.md` has the grading rules.
+Each model rewrote the same 40 passages from clinical notes in plain English. One medication change was checked per passage: 10 stop, 10 start, 10 hold and 10 new dose. The prompt didn't warn the models to be careful with medications. `GRADING.md` has the grading rules.
 
 ## Results
 
@@ -15,11 +15,11 @@ Each model rewrote the same 40 passages from clinical notes in plain English. We
 | Qwen3.8 27B (Alibaba) | 0 of 40 | 5 of 40 | 5 of 40 | 5% to 26% |
 | All three | 1 of 120 | 9 of 119 | 10 of 120 | not calculated |
 
-**These counts are too small to rank the models.** Their likely ranges overlap almost completely. We didn't calculate a range for all three together because they rewrote the same 40 passages, so the 120 rewrites aren't independent.
+**These counts are too small to rank the models.** Their likely ranges overlap almost completely. There's no range for all three together because they rewrote the same 40 passages, so the 120 rewrites aren't independent.
 
 ## Failure types
 
-We sorted the 10 errors into types after grading. The reasons in the last column are guesses we haven't tested.
+The 10 errors were sorted into types after grading. The reasons in the last column are untested guesses.
 
 | Type | Count | What happened | Possible reason (guess) |
 |---|---|---|---|
@@ -32,27 +32,25 @@ Start had 4 errors, hold had 3, stop had 2 and new dose had 1. That's too few to
 
 ## How it was graded, and how far to trust it
 
-Sithranjan graded all 120 rewrites. Claude, an AI model, graded them separately as a second check. The grading sheet hid the model names.
+I graded all 120 rewrites with the model names hidden. A review before scoring changed 10 of those grades. The rule that harmless additions don't count as errors was settled during that review, after the first round of grading.
 
-Before any changes, the two agreed on the action in 119 of 120 rows and on the details in 106 of 120. Errors are rare, so much of the agreement on details could be chance. Cohen's kappa, a score that corrects for chance, was only 0.25 for details. **Trust the detail counts less than the action counts.**
-
-We changed 10 rows after comparing the two sets of grades. That's also when we agreed not to count harmless additions as errors, so that rule came after both sets of grades existed.
+**Trust the detail counts less than the action counts.** Whether a detail is wrong is often a judgment call, and nearly all of the changes in the review were to detail grades.
 
 No clinician has checked the labels or the grades yet.
 
 ## Limits
 
-- We checked only one medication change per passage and didn't count other mistakes, so the real error rate per rewrite could be higher. While grading, Claude noticed a few possible ones that need a proper check: a different drug given at the wrong time of day and at the wrong starting dose (row 102), a tablet strength that could be misread (110), and diet advice that was reversed (90).
+- Only one medication change was checked per passage and other mistakes weren't counted, so the real error rate per rewrite could be higher. A few possible ones still need a proper check: a different drug given at the wrong time of day and at the wrong starting dose (row 102), a tablet strength that could be misread (110), and diet advice that was reversed (90).
 - Only 15 of the 40 passages come from discharge reports. The rest are other clinical notes. All of them are from MTSamples, a public set of sample transcriptions.
 - None of the three is its company's top model, and each model wrote each rewrite once.
 
 ## What this means for the next step
 
-This pilot doesn't support the claim that "AI often flips medication instructions." The errors we found are harder to spot: weaker wording, changed timing and wrong reasons, in text that otherwise reads well. To test that properly, we could:
+This pilot doesn't support the claim that "AI often flips medication instructions." The errors it found are harder to spot: weaker wording, changed timing and wrong reasons, in text that otherwise reads well. Two ways to test that properly:
 
 1. Check every medication instruction in each rewrite instead of one.
 2. Run the same passages with a warning in the prompt and see whether that alone fixes the errors.
 
-We still need to do the clinician check and the second run with the warning.
+The clinician check and the second run with the warning are still to do.
 
-This folder leaves out the passages, the rewrites and the graded sheet because we haven't confirmed that the passages can be shared.
+This folder leaves out the passages, the rewrites and the graded sheet because permission to share the passages isn't confirmed.

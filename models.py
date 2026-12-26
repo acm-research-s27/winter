@@ -68,7 +68,7 @@ def _groq(name):
             wait = float(response.headers.get("retry-after", 30))
             if wait > longest_wait:
                 raise CantContinue(f"Groq's daily limit is used up. Try again in about {wait / 60:.0f} minutes.")
-            print(f"  Groq asked us to wait {wait:.0f} seconds")
+            print(f"  Waiting {wait:.0f} seconds for Groq")
             time.sleep(wait)
         if response.status_code == 401:
             raise CantContinue("Groq rejected the key. Check the GROQ_API_KEY secret.")
