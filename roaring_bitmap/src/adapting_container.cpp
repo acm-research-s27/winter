@@ -53,9 +53,9 @@ ArrayContainer map_to_array(const Bitmap& map)
     ArrayContainer res;
     for (auto i{0zu}; i < map.size(); ++i)
     {
-        if (map.contains(i))
+        if (map.contains(static_cast<uint16_t>(i)))
         {
-            res.insert(i);
+            res.insert(static_cast<uint16_t>(i));
         }
     }
 
@@ -98,9 +98,9 @@ void AdaptingContainer::alternate_container()
 
         for (auto i{0zu}; i < ref_to_p_bitset->size(); ++i)
         {
-            if (ref_to_p_bitset->contains(i))
+            if (ref_to_p_bitset->contains(static_cast<uint16_t>(i)))
             {
-                arr_container.insert(i);
+                arr_container.insert(static_cast<uint16_t>(i));
             }
         }
 
