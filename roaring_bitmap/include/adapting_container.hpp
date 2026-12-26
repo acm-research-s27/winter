@@ -8,6 +8,8 @@
 #include "array_container.hpp"
 #include "bitmap.hpp"
 
+namespace roaring
+{
 class AdaptingContainer
 {
     // start as vector container since empty containers are considered "sparse"
@@ -31,3 +33,4 @@ class AdaptingContainer
    private:
     Variant m_container;
 };
+} // namespace roaring

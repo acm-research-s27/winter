@@ -4,6 +4,8 @@
 #include <cstddef>
 #include <cstdint>
 
+namespace roaring
+{
 class Bitmap
 {
     static constexpr size_t MAX_SIZE = 65536;
@@ -33,3 +35,4 @@ class Bitmap
     std::bitset<MAX_SIZE> m_bits;
     size_t m_cardinality;
 };
+} // namespace roaring

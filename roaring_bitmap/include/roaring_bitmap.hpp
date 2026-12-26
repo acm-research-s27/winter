@@ -7,6 +7,8 @@
 
 #include "adapting_container.hpp"
 
+namespace roaring
+{
 class RoaringBitmap
 {
    public:
@@ -51,3 +53,4 @@ class RoaringBitmap
 
     void insert_container(IndexedContainer container);
 };
+} // namespace roaring

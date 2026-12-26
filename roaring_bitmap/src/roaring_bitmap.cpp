@@ -2,6 +2,8 @@
 
 #include <utility>
 
+namespace roaring
+{
 namespace
 {
 std::pair<uint16_t, uint16_t> decompose(uint32_t big_x)
@@ -106,3 +108,4 @@ RoaringBitmap operator|(const RoaringBitmap& l_map, const RoaringBitmap& r_map)
 
     return result_map;
 }
+} // namespace roaring

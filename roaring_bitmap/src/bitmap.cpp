@@ -1,5 +1,7 @@
 #include "bitmap.hpp"
 
+namespace roaring
+{
 Bitmap::Bitmap()
     : m_cardinality{0}
 {
@@ -49,3 +51,4 @@ Bitmap operator|(const Bitmap& l, const Bitmap& r)
     const auto& result = l.bits() | r.bits();
     return Bitmap{result, result.count()};
 }
+} // namespace roaring

@@ -2,6 +2,8 @@
 
 #include <algorithm>
 
+namespace roaring
+{
 void ArrayContainer::insert(uint16_t x)
 {
     auto it = std::lower_bound(m_vec.begin(), m_vec.end(), x);
@@ -38,3 +40,4 @@ void ArrayContainer::reserve(size_t n)
 {
     m_vec.reserve(n);
 }
+} // namespace roaring

@@ -4,6 +4,8 @@
 #include <cstdint>
 #include <vector>
 
+namespace roaring
+{
 class ArrayContainer
 {
    public:
@@ -36,3 +38,4 @@ class ArrayContainer
    private:
     std::vector<uint16_t> m_vec;
 };
+} // namespace roaring

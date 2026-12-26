@@ -6,6 +6,9 @@
 
 namespace
 {
+using roaring::AdaptingContainer;
+using roaring::RoaringBitmap;
+
 int failures{0};
 
 // not assert(): that compiles to nothing in Release builds
@@ -193,6 +196,7 @@ void boundary_values()
     check(!r_map.contains(65537));
     check(!r_map.contains(UINT32_MAX - 1));
 }
+
 void union_container_ids()
 {
     RoaringBitmap empty, left, right;

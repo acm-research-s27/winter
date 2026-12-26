@@ -3,6 +3,8 @@
 #include <type_traits>
 #include <utility>
 
+namespace roaring
+{
 namespace
 {
 // largest cardinality stored as a sorted array, anything above it is a bitmap
@@ -286,3 +288,4 @@ AdaptingContainer operator|(const AdaptingContainer& l, const AdaptingContainer&
 
     return adapting_container;
 }
+} // namespace roaring
