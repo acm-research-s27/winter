@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
 #include <vector>
 
@@ -16,11 +17,6 @@ class ArrayContainer
 
     void reserve(size_t n);
 
-    uint16_t operator[](size_t i)
-    {
-        return m_vec[i];
-    }
-
     uint16_t operator[](size_t i) const
     {
         return m_vec[i];
@@ -31,6 +27,7 @@ class ArrayContainer
     {
         return m_vec.begin();
     }
+
     auto end() const
     {
         return m_vec.end();
