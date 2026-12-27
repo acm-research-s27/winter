@@ -1,47 +1,44 @@
 ![ACM Research Banner Light](https://github.com/ACM-Research/paperImplementations/assets/108421238/467a89e3-72db-41d7-9a25-51d2c589bfd9)
 
-# Spring 2027 Paper Implementations
-
-Hello leads! Find your branch and update it with all your files and README.md (template below). Let us know if run into any access issues.
-
-Use the below README template as you work through your implementations! 
-
-<!--Remove text above the '---' -->
----
-
-# Headliner
+# Roaring Bitmaps from Scratch
 
 ## 📌 Project Summary
-Talk about what this research is.
+A C++26 implementation of the core ideas in [*Better Bitmap Performance with Roaring Bitmaps*](https://arxiv.org/abs/1402.6407) (Chambi, Lemire, Kaser, Godin), written by hand with no external dependencies.
+
+A Roaring bitmap stores a set of 32-bit integers. It supports insert, remove, lookup and union, and picks a storage format for each part of the set based on how full that part is.
 
 ## 🎯 Motivation
-Talk about your motivation.
+A plain bitmap wastes memory when its values are spread out: storing only the number 4 billion takes about 500 MB. A sorted array is small for a few values, but grows large and slow to update as the set fills up. Roaring uses each one where it works best.
+
+This project is also a starting point for MorphBook.
 
 ## 🧩 Novelty
-- **Something**: Sentence
-- **Something else**: Another sentence
+The design comes from the paper. Its key ideas are:
+- **Two container types**: sparse chunks are sorted arrays, and dense chunks are bitmaps.
+- **Automatic switching**: a chunk changes format as values are added or removed.
 
 ## 🧠 Methodology
-1. **Dataset**: Uses the [X](link here) dataset of x+
-2. **Architecture**: Specific model used
-   - 
-   - 
-   - 
-3. **Evaluation**:
-   - 
-   - 
-   - 
-4. **Metrics**:
-   - 
+1. **Split**: The high 16 bits of each value choose a container, and the low 16 bits are stored inside it.
+2. **Store**: A container with up to 4096 values is a sorted array. Above that, it becomes a 65,536-bit (8 KB) bitmap.
+3. **Union**: Containers are matched by their high bits, then combined with a method suited to their formats.
+4. **Evaluation**: Tests cover duplicates, removals, format switching, boundary values and unions. There are no published benchmarks yet.
 
-#### Additional Methodology:
-- **Something optional**: Sentence
+## 🚀 Try It
+Requires CMake 3.25+ and a C++26 compiler (tested with GCC 15.2 and Clang 21.1).
+
+```sh
+cd roaring_bitmap
+cmake -S . -B build/debug
+cmake --build build/debug
+./build/debug/main                                  # example program
+ctest --test-dir build/debug --output-on-failure    # tests
+```
+
+See the [library README](roaring_bitmap/README.md) for release builds and code layout.
 
 ## 🌍 Impact
-What is the impact of your research project?
+Compressed bitmaps help databases and search engines filter and combine large sets quickly. This version aims to be small enough to read and learn from.
 
 #### Future Work
-- **Something optional**: Sentence
-
-**Additional Sources:**
-- Optional
+- Add intersection, the paper's other main set operation
+- Benchmark memory use and speed against plain bitmaps and sorted arrays
