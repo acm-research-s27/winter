@@ -37,10 +37,14 @@ ctest --test-dir build/debug --output-on-failure    # tests
 See the [library README](roaring_bitmap/README.md) for release builds and code layout.
 
 ## 🌍 Impact
-Compressed bitmaps help databases and search engines filter and combine large sets quickly. This version aims to be small enough to read and learn from.
+Most programs pick a data structure once and keep it. That works while the data stays predictable, but as it grows or gets noisy, a poor fit can waste memory and slow things down.
+
+Adaptive structures adjust instead. A self-balancing tree is a familiar example: it reshapes itself as values arrive so that lookups stay fast. Roaring bitmaps go a step further and change the storage format itself, which helps databases and search engines filter and combine large sets quickly.
+
+MorphBook aims to bring this to live market data, where activity can surge without warning. The goal is to avoid the bottlenecks and overhead of a fixed design, possibly with a machine learning model helping to decide when to adapt.
 
 #### Future Work
-- Add intersection, the paper's other main set operation
-- Benchmark memory use and speed against plain bitmaps and sorted arrays
+- Add intersection, the paper's other main set operation.
+- Benchmark memory use and speed against plain bitmaps and sorted arrays.
 - Carry the idea into MorphBook. Roaring switches formats at a fixed 4096 values, the point where an array and a bitmap use the same memory. MorphBook will store orders instead of integers, and explore switching on other signals, such as market volatility over time. Unlike a simple count, these signals are noisy and hard to predict.
 - Explore a machine learning model that predicts when MorphBook should switch structures. It would need to be fast enough that predicting costs less time than switching saves.
