@@ -37,3 +37,6 @@ if(TARGET test_roaring)
   add_test(NAME test_roaring COMMAND test_roaring)
 endif()
 add_optional_executable(benchmark benchmarks/benchmark.cpp)
+
+add_executable(main main.cpp)
+target_link_libraries(main PRIVATE roaring)
