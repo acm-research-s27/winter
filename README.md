@@ -10,7 +10,7 @@ A Roaring bitmap stores a set of 32-bit integers. It supports insert, remove, lo
 ## 🎯 Motivation
 A plain bitmap wastes memory when its values are spread out: storing only the number 4 billion takes about 500 MB. A sorted array is small for a few values, but grows large and slow to update as the set fills up. Roaring uses each one where it works best.
 
-This project is also a starting point for MorphBook.
+This project is also a starting point for MorphBook, an adaptive order book for high-frequency trading. Both rest on the same idea: change the data structure as the data changes.
 
 ## 🧩 Novelty
 The design comes from the paper. Its key ideas are:
@@ -42,3 +42,5 @@ Compressed bitmaps help databases and search engines filter and combine large se
 #### Future Work
 - Add intersection, the paper's other main set operation
 - Benchmark memory use and speed against plain bitmaps and sorted arrays
+- Carry the idea into MorphBook. Roaring switches formats at a fixed 4096 values, the point where an array and a bitmap use the same memory. MorphBook will store orders instead of integers, and explore switching on other signals, such as market volatility over time. Unlike a simple count, these signals are noisy and hard to predict.
+- Explore a machine learning model that predicts when MorphBook should switch structures. It would need to be fast enough that predicting costs less time than switching saves.
