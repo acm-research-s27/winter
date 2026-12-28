@@ -1,0 +1,282 @@
+{
+  "data": {
+    "runs": 45,
+    "patients": 32,
+    "hours": 391.4,
+    "seizures": 47
+  },
+  "results": {
+    "Motion + heart rate + EMG": {
+      "1": {
+        "fa_per_24h": 0.30655364866255336,
+        "sensitivity": 0.851063829787234,
+        "found": 40,
+        "total": 47,
+        "median_delay_s": 54.0,
+        "threshold": 0.9033898305084745
+      },
+      "5": {
+        "fa_per_24h": 4.353061811008257,
+        "sensitivity": 0.9148936170212766,
+        "found": 43,
+        "total": 47,
+        "median_delay_s": 45.0,
+        "threshold": 0.726271186440678
+      },
+      "10": {
+        "fa_per_24h": 8.951366540946557,
+        "sensitivity": 0.9361702127659575,
+        "found": 44,
+        "total": 47,
+        "median_delay_s": 42.0,
+        "threshold": 0.6422774478665347
+      },
+      "24": {
+        "fa_per_24h": 8.951366540946557,
+        "sensitivity": 0.9361702127659575,
+        "found": 44,
+        "total": 47,
+        "median_delay_s": 42.0,
+        "threshold": 0.6422774478665347
+      }
+    },
+    "Motion + heart rate": {
+      "1": {
+        "fa_per_24h": 0.8583502162551493,
+        "sensitivity": 0.8936170212765957,
+        "found": 42,
+        "total": 47,
+        "median_delay_s": 54.0,
+        "threshold": 0.854275979317224
+      },
+      "5": {
+        "fa_per_24h": 2.636361378497959,
+        "sensitivity": 0.9148936170212766,
+        "found": 43,
+        "total": 47,
+        "median_delay_s": 48.0,
+        "threshold": 0.7974814916637554
+      },
+      "10": {
+        "fa_per_24h": 6.37631589218111,
+        "sensitivity": 0.9574468085106383,
+        "found": 45,
+        "total": 47,
+        "median_delay_s": 43.0,
+        "threshold": 0.7139947583140733
+      },
+      "24": {
+        "fa_per_24h": 6.37631589218111,
+        "sensitivity": 0.9574468085106383,
+        "found": 45,
+        "total": 47,
+        "median_delay_s": 43.0,
+        "threshold": 0.7139947583140733
+      }
+    },
+    "Motion only": {
+      "1": {
+        "fa_per_24h": 0.9196609459876601,
+        "sensitivity": 0.851063829787234,
+        "found": 40,
+        "total": 47,
+        "median_delay_s": 51.5,
+        "threshold": 0.8656180765967157
+      },
+      "5": {
+        "fa_per_24h": 3.0655364866255335,
+        "sensitivity": 0.9574468085106383,
+        "found": 45,
+        "total": 47,
+        "median_delay_s": 54.0,
+        "threshold": 0.7745762711864407
+      },
+      "10": {
+        "fa_per_24h": 6.805491000308684,
+        "sensitivity": 0.9787234042553191,
+        "found": 46,
+        "total": 47,
+        "median_delay_s": 49.0,
+        "threshold": 0.7057397587027355
+      },
+      "24": {
+        "fa_per_24h": 17.35093651430052,
+        "sensitivity": 1.0,
+        "found": 47,
+        "total": 47,
+        "median_delay_s": 41.0,
+        "threshold": 0.5892909276669285
+      }
+    },
+    "Heart rate only": {
+      "1": {
+        "fa_per_24h": 0.7970394865226388,
+        "sensitivity": 0.44680851063829785,
+        "found": 21,
+        "total": 47,
+        "median_delay_s": 70.0,
+        "threshold": 0.9339888326263213
+      },
+      "5": {
+        "fa_per_24h": 3.372090135288087,
+        "sensitivity": 0.5957446808510638,
+        "found": 28,
+        "total": 47,
+        "median_delay_s": 87.5,
+        "threshold": 0.8949984242656105
+      },
+      "10": {
+        "fa_per_24h": 8.399569973353962,
+        "sensitivity": 0.7872340425531915,
+        "found": 37,
+        "total": 47,
+        "median_delay_s": 65.0,
+        "threshold": 0.859115323689501
+      },
+      "24": {
+        "fa_per_24h": 22.562348541563928,
+        "sensitivity": 0.9148936170212766,
+        "found": 43,
+        "total": 47,
+        "median_delay_s": 56.0,
+        "threshold": 0.7431761713322077
+      }
+    },
+    "EMG only": {
+      "1": {
+        "fa_per_24h": 0.8583502162551493,
+        "sensitivity": 0.10638297872340426,
+        "found": 5,
+        "total": 47,
+        "median_delay_s": 50.0,
+        "threshold": 0.9925599864614266
+      },
+      "5": {
+        "fa_per_24h": 4.53699400020579,
+        "sensitivity": 0.46808510638297873,
+        "found": 22,
+        "total": 47,
+        "median_delay_s": 64.5,
+        "threshold": 0.9443636981197169
+      },
+      "10": {
+        "fa_per_24h": 9.196609459876601,
+        "sensitivity": 0.6382978723404256,
+        "found": 30,
+        "total": 47,
+        "median_delay_s": 51.0,
+        "threshold": 0.8628359924935224
+      },
+      "24": {
+        "fa_per_24h": 22.86890219022648,
+        "sensitivity": 0.7872340425531915,
+        "found": 37,
+        "total": 47,
+        "median_delay_s": 44.0,
+        "threshold": 0.726271186440678
+      }
+    },
+    "Accelerometer 25 Hz + heart rate": {
+      "1": {
+        "fa_per_24h": 0.30655364866255336,
+        "sensitivity": 0.8085106382978723,
+        "found": 38,
+        "total": 47,
+        "median_delay_s": 53.5,
+        "threshold": 0.9215673018962914
+      },
+      "5": {
+        "fa_per_24h": 3.188157946090555,
+        "sensitivity": 0.8936170212765957,
+        "found": 42,
+        "total": 47,
+        "median_delay_s": 53.5,
+        "threshold": 0.8389830508474576
+      },
+      "10": {
+        "fa_per_24h": 9.196609459876601,
+        "sensitivity": 0.9361702127659575,
+        "found": 44,
+        "total": 47,
+        "median_delay_s": 42.5,
+        "threshold": 0.726271186440678
+      },
+      "24": {
+        "fa_per_24h": 11.465106459979495,
+        "sensitivity": 0.9574468085106383,
+        "found": 45,
+        "total": 47,
+        "median_delay_s": 36.0,
+        "threshold": 0.6940677966101695
+      }
+    },
+    "Accelerometer 10 Hz + heart rate": {
+      "1": {
+        "fa_per_24h": 0.9196609459876601,
+        "sensitivity": 0.8297872340425532,
+        "found": 39,
+        "total": 47,
+        "median_delay_s": 60.0,
+        "threshold": 0.9033898305084745
+      },
+      "5": {
+        "fa_per_24h": 1.9619433514403413,
+        "sensitivity": 0.8936170212765957,
+        "found": 42,
+        "total": 47,
+        "median_delay_s": 60.0,
+        "threshold": 0.8711864406779661
+      },
+      "10": {
+        "fa_per_24h": 6.498937351646131,
+        "sensitivity": 0.9361702127659575,
+        "found": 44,
+        "total": 47,
+        "median_delay_s": 49.0,
+        "threshold": 0.7824444471727489
+      },
+      "24": {
+        "fa_per_24h": 11.342485000514474,
+        "sensitivity": 0.9574468085106383,
+        "found": 45,
+        "total": 47,
+        "median_delay_s": 35.0,
+        "threshold": 0.7009510876099045
+      }
+    },
+    "Accelerometer 5 Hz + heart rate": {
+      "1": {
+        "fa_per_24h": 0.9196609459876601,
+        "sensitivity": 0.5957446808510638,
+        "found": 28,
+        "total": 47,
+        "median_delay_s": 70.5,
+        "threshold": 0.9128900363908908
+      },
+      "5": {
+        "fa_per_24h": 4.046508162345704,
+        "sensitivity": 0.8085106382978723,
+        "found": 38,
+        "total": 47,
+        "median_delay_s": 65.0,
+        "threshold": 0.8357226751983878
+      },
+      "10": {
+        "fa_per_24h": 9.564473838271663,
+        "sensitivity": 0.851063829787234,
+        "found": 40,
+        "total": 47,
+        "median_delay_s": 49.0,
+        "threshold": 0.7609263136754185
+      },
+      "24": {
+        "fa_per_24h": 13.120496162757284,
+        "sensitivity": 0.9148936170212766,
+        "found": 43,
+        "total": 47,
+        "median_delay_s": 42.0,
+        "threshold": 0.7155577117202669
+      }
+    }
+  }
+}
