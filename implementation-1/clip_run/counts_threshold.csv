@@ -1,0 +1,3501 @@
+row,prompt,threshold,tp,fp,fn
+6705,sand,0.0,0,902007,0
+6705,sand,0.05,0,902007,0
+6705,sand,0.1,0,902007,0
+6705,sand,0.15,0,901927,0
+6705,sand,0.2,0,901665,0
+6705,sand,0.25,0,901224,0
+6705,sand,0.3,0,900607,0
+6705,sand,0.35,0,899687,0
+6705,sand,0.4,0,898576,0
+6705,sand,0.45,0,897138,0
+6705,sand,0.5,0,895499,0
+6705,sand,0.55,0,893377,0
+6705,sand,0.6,0,890768,0
+6705,sand,0.65,0,887155,0
+6705,sand,0.7,0,872858,0
+6705,sand,0.75,0,786069,0
+6705,sand,0.8,0,579090,0
+6705,sand,0.85,0,216368,0
+6705,sand,0.9,0,0,0
+6705,sand,0.95,0,0,0
+6705,loose sand,0.0,0,902007,0
+6705,loose sand,0.05,0,902007,0
+6705,loose sand,0.1,0,901958,0
+6705,loose sand,0.15,0,901655,0
+6705,loose sand,0.2,0,900940,0
+6705,loose sand,0.25,0,899846,0
+6705,loose sand,0.3,0,898129,0
+6705,loose sand,0.35,0,895986,0
+6705,loose sand,0.4,0,893038,0
+6705,loose sand,0.45,0,887974,0
+6705,loose sand,0.5,0,835272,0
+6705,loose sand,0.55,0,772286,0
+6705,loose sand,0.6,0,600081,0
+6705,loose sand,0.65,0,316259,0
+6705,loose sand,0.7,0,59339,0
+6705,loose sand,0.75,0,0,0
+6705,loose sand,0.8,0,0,0
+6705,loose sand,0.85,0,0,0
+6705,loose sand,0.9,0,0,0
+6705,loose sand,0.95,0,0,0
+6705,smooth wind-blown sand,0.0,0,902007,0
+6705,smooth wind-blown sand,0.05,0,902007,0
+6705,smooth wind-blown sand,0.1,0,901943,0
+6705,smooth wind-blown sand,0.15,0,901593,0
+6705,smooth wind-blown sand,0.2,0,900646,0
+6705,smooth wind-blown sand,0.25,0,898691,0
+6705,smooth wind-blown sand,0.3,0,895767,0
+6705,smooth wind-blown sand,0.35,0,889848,0
+6705,smooth wind-blown sand,0.4,0,879884,0
+6705,smooth wind-blown sand,0.45,0,818362,0
+6705,smooth wind-blown sand,0.5,0,708466,0
+6705,smooth wind-blown sand,0.55,0,523141,0
+6705,smooth wind-blown sand,0.6,0,211671,0
+6705,smooth wind-blown sand,0.65,0,1671,0
+6705,smooth wind-blown sand,0.7,0,0,0
+6705,smooth wind-blown sand,0.75,0,0,0
+6705,smooth wind-blown sand,0.8,0,0,0
+6705,smooth wind-blown sand,0.85,0,0,0
+6705,smooth wind-blown sand,0.9,0,0,0
+6705,smooth wind-blown sand,0.95,0,0,0
+6705,sand with rippled ridges,0.0,0,902007,0
+6705,sand with rippled ridges,0.05,0,902007,0
+6705,sand with rippled ridges,0.1,0,901874,0
+6705,sand with rippled ridges,0.15,0,901196,0
+6705,sand with rippled ridges,0.2,0,899497,0
+6705,sand with rippled ridges,0.25,0,896365,0
+6705,sand with rippled ridges,0.3,0,891190,0
+6705,sand with rippled ridges,0.35,0,881454,0
+6705,sand with rippled ridges,0.4,0,854387,0
+6705,sand with rippled ridges,0.45,0,799005,0
+6705,sand with rippled ridges,0.5,0,615982,0
+6705,sand with rippled ridges,0.55,0,393991,0
+6705,sand with rippled ridges,0.6,0,162898,0
+6705,sand with rippled ridges,0.65,0,0,0
+6705,sand with rippled ridges,0.7,0,0,0
+6705,sand with rippled ridges,0.75,0,0,0
+6705,sand with rippled ridges,0.8,0,0,0
+6705,sand with rippled ridges,0.85,0,0,0
+6705,sand with rippled ridges,0.9,0,0,0
+6705,sand with rippled ridges,0.95,0,0,0
+6705,bedrock,0.0,902007,0,0
+6705,bedrock,0.05,902007,0,0
+6705,bedrock,0.1,902007,0,0
+6705,bedrock,0.15,901783,0,224
+6705,bedrock,0.2,901250,0,757
+6705,bedrock,0.25,900024,0,1983
+6705,bedrock,0.3,898142,0,3865
+6705,bedrock,0.35,895226,0,6781
+6705,bedrock,0.4,891705,0,10302
+6705,bedrock,0.45,880898,0,21109
+6705,bedrock,0.5,861838,0,40169
+6705,bedrock,0.55,833005,0,69002
+6705,bedrock,0.6,775808,0,126199
+6705,bedrock,0.65,667940,0,234067
+6705,bedrock,0.7,527138,0,374869
+6705,bedrock,0.75,340686,0,561321
+6705,bedrock,0.8,93452,0,808555
+6705,bedrock,0.85,0,0,902007
+6705,bedrock,0.9,0,0,902007
+6705,bedrock,0.95,0,0,902007
+6705,flat layered rock slabs,0.0,902007,0,0
+6705,flat layered rock slabs,0.05,902004,0,3
+6705,flat layered rock slabs,0.1,900680,0,1327
+6705,flat layered rock slabs,0.15,894085,0,7922
+6705,flat layered rock slabs,0.2,878087,0,23920
+6705,flat layered rock slabs,0.25,860845,0,41162
+6705,flat layered rock slabs,0.3,815197,0,86810
+6705,flat layered rock slabs,0.35,721773,0,180234
+6705,flat layered rock slabs,0.4,616556,0,285451
+6705,flat layered rock slabs,0.45,505147,0,396860
+6705,flat layered rock slabs,0.5,404947,0,497060
+6705,flat layered rock slabs,0.55,312690,0,589317
+6705,flat layered rock slabs,0.6,220998,0,681009
+6705,flat layered rock slabs,0.65,156922,0,745085
+6705,flat layered rock slabs,0.7,90681,0,811326
+6705,flat layered rock slabs,0.75,36468,0,865539
+6705,flat layered rock slabs,0.8,0,0,902007
+6705,flat layered rock slabs,0.85,0,0,902007
+6705,flat layered rock slabs,0.9,0,0,902007
+6705,flat layered rock slabs,0.95,0,0,902007
+6705,soil,0.0,0,902007,0
+6705,soil,0.05,0,902007,0
+6705,soil,0.1,0,902007,0
+6705,soil,0.15,0,901907,0
+6705,soil,0.2,0,901576,0
+6705,soil,0.25,0,900975,0
+6705,soil,0.3,0,900101,0
+6705,soil,0.35,0,898637,0
+6705,soil,0.4,0,897005,0
+6705,soil,0.45,0,894837,0
+6705,soil,0.5,0,891937,0
+6705,soil,0.55,0,887922,0
+6705,soil,0.6,0,878736,0
+6705,soil,0.65,0,791998,0
+6705,soil,0.7,0,623161,0
+6705,soil,0.75,0,250083,0
+6705,soil,0.8,0,3331,0
+6705,soil,0.85,0,0,0
+6705,soil,0.9,0,0,0
+6705,soil,0.95,0,0,0
+9025,sand,0.0,0,967047,0
+9025,sand,0.05,0,967047,0
+9025,sand,0.1,0,967047,0
+9025,sand,0.15,0,966971,0
+9025,sand,0.2,0,966697,0
+9025,sand,0.25,0,966423,0
+9025,sand,0.3,0,966140,0
+9025,sand,0.35,0,965809,0
+9025,sand,0.4,0,965270,0
+9025,sand,0.45,0,964351,0
+9025,sand,0.5,0,962758,0
+9025,sand,0.55,0,960497,0
+9025,sand,0.6,0,956909,0
+9025,sand,0.65,0,950904,0
+9025,sand,0.7,0,937137,0
+9025,sand,0.75,0,890492,0
+9025,sand,0.8,0,829943,0
+9025,sand,0.85,0,737891,0
+9025,sand,0.9,0,483162,0
+9025,sand,0.95,0,1661,0
+9025,loose sand,0.0,0,967047,0
+9025,loose sand,0.05,0,967047,0
+9025,loose sand,0.1,0,967046,0
+9025,loose sand,0.15,0,966830,0
+9025,loose sand,0.2,0,966466,0
+9025,loose sand,0.25,0,966121,0
+9025,loose sand,0.3,0,965581,0
+9025,loose sand,0.35,0,964305,0
+9025,loose sand,0.4,0,961469,0
+9025,loose sand,0.45,0,956503,0
+9025,loose sand,0.5,0,947014,0
+9025,loose sand,0.55,0,915239,0
+9025,loose sand,0.6,0,871250,0
+9025,loose sand,0.65,0,835988,0
+9025,loose sand,0.7,0,754888,0
+9025,loose sand,0.75,0,611317,0
+9025,loose sand,0.8,0,423923,0
+9025,loose sand,0.85,0,14265,0
+9025,loose sand,0.9,0,0,0
+9025,loose sand,0.95,0,0,0
+9025,smooth wind-blown sand,0.0,0,967047,0
+9025,smooth wind-blown sand,0.05,0,967047,0
+9025,smooth wind-blown sand,0.1,0,967047,0
+9025,smooth wind-blown sand,0.15,0,966789,0
+9025,smooth wind-blown sand,0.2,0,966537,0
+9025,smooth wind-blown sand,0.25,0,966014,0
+9025,smooth wind-blown sand,0.3,0,965149,0
+9025,smooth wind-blown sand,0.35,0,962385,0
+9025,smooth wind-blown sand,0.4,0,956587,0
+9025,smooth wind-blown sand,0.45,0,948655,0
+9025,smooth wind-blown sand,0.5,0,932329,0
+9025,smooth wind-blown sand,0.55,0,891274,0
+9025,smooth wind-blown sand,0.6,0,840109,0
+9025,smooth wind-blown sand,0.65,0,761387,0
+9025,smooth wind-blown sand,0.7,0,594157,0
+9025,smooth wind-blown sand,0.75,0,349866,0
+9025,smooth wind-blown sand,0.8,0,10341,0
+9025,smooth wind-blown sand,0.85,0,0,0
+9025,smooth wind-blown sand,0.9,0,0,0
+9025,smooth wind-blown sand,0.95,0,0,0
+9025,sand with rippled ridges,0.0,0,967047,0
+9025,sand with rippled ridges,0.05,0,967047,0
+9025,sand with rippled ridges,0.1,0,967044,0
+9025,sand with rippled ridges,0.15,0,966797,0
+9025,sand with rippled ridges,0.2,0,966517,0
+9025,sand with rippled ridges,0.25,0,966066,0
+9025,sand with rippled ridges,0.3,0,965456,0
+9025,sand with rippled ridges,0.35,0,963247,0
+9025,sand with rippled ridges,0.4,0,958713,0
+9025,sand with rippled ridges,0.45,0,952940,0
+9025,sand with rippled ridges,0.5,0,941860,0
+9025,sand with rippled ridges,0.55,0,915268,0
+9025,sand with rippled ridges,0.6,0,859267,0
+9025,sand with rippled ridges,0.65,0,778931,0
+9025,sand with rippled ridges,0.7,0,599153,0
+9025,sand with rippled ridges,0.75,0,345731,0
+9025,sand with rippled ridges,0.8,0,5948,0
+9025,sand with rippled ridges,0.85,0,0,0
+9025,sand with rippled ridges,0.9,0,0,0
+9025,sand with rippled ridges,0.95,0,0,0
+9025,bedrock,0.0,967047,0,0
+9025,bedrock,0.05,967047,0,0
+9025,bedrock,0.1,967047,0,0
+9025,bedrock,0.15,966905,0,142
+9025,bedrock,0.2,966606,0,441
+9025,bedrock,0.25,966174,0,873
+9025,bedrock,0.3,965463,0,1584
+9025,bedrock,0.35,964302,0,2745
+9025,bedrock,0.4,962225,0,4822
+9025,bedrock,0.45,957971,0,9076
+9025,bedrock,0.5,950462,0,16585
+9025,bedrock,0.55,933581,0,33466
+9025,bedrock,0.6,891666,0,75381
+9025,bedrock,0.65,799099,0,167948
+9025,bedrock,0.7,507513,0,459534
+9025,bedrock,0.75,84501,0,882546
+9025,bedrock,0.8,0,0,967047
+9025,bedrock,0.85,0,0,967047
+9025,bedrock,0.9,0,0,967047
+9025,bedrock,0.95,0,0,967047
+9025,flat layered rock slabs,0.0,967047,0,0
+9025,flat layered rock slabs,0.05,967047,0,0
+9025,flat layered rock slabs,0.1,966890,0,157
+9025,flat layered rock slabs,0.15,966370,0,677
+9025,flat layered rock slabs,0.2,964742,0,2305
+9025,flat layered rock slabs,0.25,956734,0,10313
+9025,flat layered rock slabs,0.3,933800,0,33247
+9025,flat layered rock slabs,0.35,884407,0,82640
+9025,flat layered rock slabs,0.4,811156,0,155891
+9025,flat layered rock slabs,0.45,684733,0,282314
+9025,flat layered rock slabs,0.5,406428,0,560619
+9025,flat layered rock slabs,0.55,188662,0,778385
+9025,flat layered rock slabs,0.6,55322,0,911725
+9025,flat layered rock slabs,0.65,5662,0,961385
+9025,flat layered rock slabs,0.7,0,0,967047
+9025,flat layered rock slabs,0.75,0,0,967047
+9025,flat layered rock slabs,0.8,0,0,967047
+9025,flat layered rock slabs,0.85,0,0,967047
+9025,flat layered rock slabs,0.9,0,0,967047
+9025,flat layered rock slabs,0.95,0,0,967047
+9025,soil,0.0,0,967047,0
+9025,soil,0.05,0,967047,0
+9025,soil,0.1,0,967047,0
+9025,soil,0.15,0,967041,0
+9025,soil,0.2,0,966837,0
+9025,soil,0.25,0,966525,0
+9025,soil,0.3,0,966226,0
+9025,soil,0.35,0,965872,0
+9025,soil,0.4,0,965343,0
+9025,soil,0.45,0,964427,0
+9025,soil,0.5,0,963025,0
+9025,soil,0.55,0,960933,0
+9025,soil,0.6,0,957352,0
+9025,soil,0.65,0,951158,0
+9025,soil,0.7,0,938351,0
+9025,soil,0.75,0,895853,0
+9025,soil,0.8,0,797208,0
+9025,soil,0.85,0,633551,0
+9025,soil,0.9,0,73334,0
+9025,soil,0.95,0,0,0
+16501,sand,0.0,0,261438,0
+16501,sand,0.05,0,261438,0
+16501,sand,0.1,0,261438,0
+16501,sand,0.15,0,261438,0
+16501,sand,0.2,0,261438,0
+16501,sand,0.25,0,261438,0
+16501,sand,0.3,0,261438,0
+16501,sand,0.35,0,261438,0
+16501,sand,0.4,0,261438,0
+16501,sand,0.45,0,261438,0
+16501,sand,0.5,0,261438,0
+16501,sand,0.55,0,261438,0
+16501,sand,0.6,0,261433,0
+16501,sand,0.65,0,261386,0
+16501,sand,0.7,0,261013,0
+16501,sand,0.75,0,259671,0
+16501,sand,0.8,0,257253,0
+16501,sand,0.85,0,246250,0
+16501,sand,0.9,0,213803,0
+16501,sand,0.95,0,0,0
+16501,loose sand,0.0,0,261438,0
+16501,loose sand,0.05,0,261438,0
+16501,loose sand,0.1,0,261438,0
+16501,loose sand,0.15,0,261438,0
+16501,loose sand,0.2,0,261438,0
+16501,loose sand,0.25,0,261438,0
+16501,loose sand,0.3,0,261438,0
+16501,loose sand,0.35,0,261438,0
+16501,loose sand,0.4,0,261438,0
+16501,loose sand,0.45,0,261438,0
+16501,loose sand,0.5,0,261433,0
+16501,loose sand,0.55,0,261208,0
+16501,loose sand,0.6,0,260305,0
+16501,loose sand,0.65,0,258671,0
+16501,loose sand,0.7,0,252671,0
+16501,loose sand,0.75,0,240210,0
+16501,loose sand,0.8,0,211406,0
+16501,loose sand,0.85,0,83608,0
+16501,loose sand,0.9,0,0,0
+16501,loose sand,0.95,0,0,0
+16501,smooth wind-blown sand,0.0,0,261438,0
+16501,smooth wind-blown sand,0.05,0,261438,0
+16501,smooth wind-blown sand,0.1,0,261438,0
+16501,smooth wind-blown sand,0.15,0,261438,0
+16501,smooth wind-blown sand,0.2,0,261438,0
+16501,smooth wind-blown sand,0.25,0,261438,0
+16501,smooth wind-blown sand,0.3,0,261438,0
+16501,smooth wind-blown sand,0.35,0,261438,0
+16501,smooth wind-blown sand,0.4,0,261315,0
+16501,smooth wind-blown sand,0.45,0,260980,0
+16501,smooth wind-blown sand,0.5,0,259642,0
+16501,smooth wind-blown sand,0.55,0,254387,0
+16501,smooth wind-blown sand,0.6,0,248186,0
+16501,smooth wind-blown sand,0.65,0,237665,0
+16501,smooth wind-blown sand,0.7,0,219918,0
+16501,smooth wind-blown sand,0.75,0,164270,0
+16501,smooth wind-blown sand,0.8,0,45112,0
+16501,smooth wind-blown sand,0.85,0,0,0
+16501,smooth wind-blown sand,0.9,0,0,0
+16501,smooth wind-blown sand,0.95,0,0,0
+16501,sand with rippled ridges,0.0,0,261438,0
+16501,sand with rippled ridges,0.05,0,261438,0
+16501,sand with rippled ridges,0.1,0,261438,0
+16501,sand with rippled ridges,0.15,0,261438,0
+16501,sand with rippled ridges,0.2,0,261082,0
+16501,sand with rippled ridges,0.25,0,251907,0
+16501,sand with rippled ridges,0.3,0,241097,0
+16501,sand with rippled ridges,0.35,0,215198,0
+16501,sand with rippled ridges,0.4,0,166783,0
+16501,sand with rippled ridges,0.45,0,116843,0
+16501,sand with rippled ridges,0.5,0,44575,0
+16501,sand with rippled ridges,0.55,0,23188,0
+16501,sand with rippled ridges,0.6,0,3998,0
+16501,sand with rippled ridges,0.65,0,0,0
+16501,sand with rippled ridges,0.7,0,0,0
+16501,sand with rippled ridges,0.75,0,0,0
+16501,sand with rippled ridges,0.8,0,0,0
+16501,sand with rippled ridges,0.85,0,0,0
+16501,sand with rippled ridges,0.9,0,0,0
+16501,sand with rippled ridges,0.95,0,0,0
+16501,bedrock,0.0,0,261438,0
+16501,bedrock,0.05,0,261438,0
+16501,bedrock,0.1,0,261438,0
+16501,bedrock,0.15,0,261431,0
+16501,bedrock,0.2,0,242312,0
+16501,bedrock,0.25,0,158647,0
+16501,bedrock,0.3,0,85194,0
+16501,bedrock,0.35,0,4440,0
+16501,bedrock,0.4,0,0,0
+16501,bedrock,0.45,0,0,0
+16501,bedrock,0.5,0,0,0
+16501,bedrock,0.55,0,0,0
+16501,bedrock,0.6,0,0,0
+16501,bedrock,0.65,0,0,0
+16501,bedrock,0.7,0,0,0
+16501,bedrock,0.75,0,0,0
+16501,bedrock,0.8,0,0,0
+16501,bedrock,0.85,0,0,0
+16501,bedrock,0.9,0,0,0
+16501,bedrock,0.95,0,0,0
+16501,flat layered rock slabs,0.0,0,261438,0
+16501,flat layered rock slabs,0.05,0,0,0
+16501,flat layered rock slabs,0.1,0,0,0
+16501,flat layered rock slabs,0.15,0,0,0
+16501,flat layered rock slabs,0.2,0,0,0
+16501,flat layered rock slabs,0.25,0,0,0
+16501,flat layered rock slabs,0.3,0,0,0
+16501,flat layered rock slabs,0.35,0,0,0
+16501,flat layered rock slabs,0.4,0,0,0
+16501,flat layered rock slabs,0.45,0,0,0
+16501,flat layered rock slabs,0.5,0,0,0
+16501,flat layered rock slabs,0.55,0,0,0
+16501,flat layered rock slabs,0.6,0,0,0
+16501,flat layered rock slabs,0.65,0,0,0
+16501,flat layered rock slabs,0.7,0,0,0
+16501,flat layered rock slabs,0.75,0,0,0
+16501,flat layered rock slabs,0.8,0,0,0
+16501,flat layered rock slabs,0.85,0,0,0
+16501,flat layered rock slabs,0.9,0,0,0
+16501,flat layered rock slabs,0.95,0,0,0
+16501,soil,0.0,261438,0,0
+16501,soil,0.05,261438,0,0
+16501,soil,0.1,261438,0,0
+16501,soil,0.15,261438,0,0
+16501,soil,0.2,261438,0,0
+16501,soil,0.25,258738,0,2700
+16501,soil,0.3,231844,0,29594
+16501,soil,0.35,143182,0,118256
+16501,soil,0.4,93329,0,168109
+16501,soil,0.45,3807,0,257631
+16501,soil,0.5,0,0,261438
+16501,soil,0.55,0,0,261438
+16501,soil,0.6,0,0,261438
+16501,soil,0.65,0,0,261438
+16501,soil,0.7,0,0,261438
+16501,soil,0.75,0,0,261438
+16501,soil,0.8,0,0,261438
+16501,soil,0.85,0,0,261438
+16501,soil,0.9,0,0,261438
+16501,soil,0.95,0,0,261438
+598,sand,0.0,0,463363,0
+598,sand,0.05,0,463363,0
+598,sand,0.1,0,463363,0
+598,sand,0.15,0,463363,0
+598,sand,0.2,0,463363,0
+598,sand,0.25,0,463363,0
+598,sand,0.3,0,463363,0
+598,sand,0.35,0,463363,0
+598,sand,0.4,0,463363,0
+598,sand,0.45,0,463363,0
+598,sand,0.5,0,463363,0
+598,sand,0.55,0,463363,0
+598,sand,0.6,0,463363,0
+598,sand,0.65,0,463363,0
+598,sand,0.7,0,463363,0
+598,sand,0.75,0,462676,0
+598,sand,0.8,0,460180,0
+598,sand,0.85,0,445050,0
+598,sand,0.9,0,370952,0
+598,sand,0.95,0,999,0
+598,loose sand,0.0,0,463363,0
+598,loose sand,0.05,0,463363,0
+598,loose sand,0.1,0,463363,0
+598,loose sand,0.15,0,463363,0
+598,loose sand,0.2,0,463363,0
+598,loose sand,0.25,0,463363,0
+598,loose sand,0.3,0,463363,0
+598,loose sand,0.35,0,463363,0
+598,loose sand,0.4,0,463363,0
+598,loose sand,0.45,0,463363,0
+598,loose sand,0.5,0,463363,0
+598,loose sand,0.55,0,462695,0
+598,loose sand,0.6,0,460954,0
+598,loose sand,0.65,0,457591,0
+598,loose sand,0.7,0,442401,0
+598,loose sand,0.75,0,379760,0
+598,loose sand,0.8,0,291042,0
+598,loose sand,0.85,0,4542,0
+598,loose sand,0.9,0,0,0
+598,loose sand,0.95,0,0,0
+598,smooth wind-blown sand,0.0,0,463363,0
+598,smooth wind-blown sand,0.05,0,463363,0
+598,smooth wind-blown sand,0.1,0,463363,0
+598,smooth wind-blown sand,0.15,0,463363,0
+598,smooth wind-blown sand,0.2,0,463363,0
+598,smooth wind-blown sand,0.25,0,463363,0
+598,smooth wind-blown sand,0.3,0,463363,0
+598,smooth wind-blown sand,0.35,0,463363,0
+598,smooth wind-blown sand,0.4,0,463363,0
+598,smooth wind-blown sand,0.45,0,463363,0
+598,smooth wind-blown sand,0.5,0,463363,0
+598,smooth wind-blown sand,0.55,0,460893,0
+598,smooth wind-blown sand,0.6,0,452212,0
+598,smooth wind-blown sand,0.65,0,409254,0
+598,smooth wind-blown sand,0.7,0,343840,0
+598,smooth wind-blown sand,0.75,0,97319,0
+598,smooth wind-blown sand,0.8,0,0,0
+598,smooth wind-blown sand,0.85,0,0,0
+598,smooth wind-blown sand,0.9,0,0,0
+598,smooth wind-blown sand,0.95,0,0,0
+598,sand with rippled ridges,0.0,0,463363,0
+598,sand with rippled ridges,0.05,0,463363,0
+598,sand with rippled ridges,0.1,0,463363,0
+598,sand with rippled ridges,0.15,0,463363,0
+598,sand with rippled ridges,0.2,0,463363,0
+598,sand with rippled ridges,0.25,0,463363,0
+598,sand with rippled ridges,0.3,0,463363,0
+598,sand with rippled ridges,0.35,0,463363,0
+598,sand with rippled ridges,0.4,0,463363,0
+598,sand with rippled ridges,0.45,0,463363,0
+598,sand with rippled ridges,0.5,0,463363,0
+598,sand with rippled ridges,0.55,0,463330,0
+598,sand with rippled ridges,0.6,0,463167,0
+598,sand with rippled ridges,0.65,0,459829,0
+598,sand with rippled ridges,0.7,0,432450,0
+598,sand with rippled ridges,0.75,0,371087,0
+598,sand with rippled ridges,0.8,0,187018,0
+598,sand with rippled ridges,0.85,0,0,0
+598,sand with rippled ridges,0.9,0,0,0
+598,sand with rippled ridges,0.95,0,0,0
+598,bedrock,0.0,86852,376511,0
+598,bedrock,0.05,86852,376511,0
+598,bedrock,0.1,86852,376511,0
+598,bedrock,0.15,86852,376511,0
+598,bedrock,0.2,86852,376511,0
+598,bedrock,0.25,86852,376511,0
+598,bedrock,0.3,86852,376511,0
+598,bedrock,0.35,86852,376511,0
+598,bedrock,0.4,86852,376511,0
+598,bedrock,0.45,86852,375441,0
+598,bedrock,0.5,86852,360911,0
+598,bedrock,0.55,86852,346611,0
+598,bedrock,0.6,86780,328182,72
+598,bedrock,0.65,83370,266894,3482
+598,bedrock,0.7,58085,152630,28767
+598,bedrock,0.75,1595,13734,85257
+598,bedrock,0.8,0,0,86852
+598,bedrock,0.85,0,0,86852
+598,bedrock,0.9,0,0,86852
+598,bedrock,0.95,0,0,86852
+598,flat layered rock slabs,0.0,86852,376511,0
+598,flat layered rock slabs,0.05,86852,376511,0
+598,flat layered rock slabs,0.1,86852,376511,0
+598,flat layered rock slabs,0.15,86852,376511,0
+598,flat layered rock slabs,0.2,86852,376225,0
+598,flat layered rock slabs,0.25,86852,354403,0
+598,flat layered rock slabs,0.3,86852,316530,0
+598,flat layered rock slabs,0.35,86852,237336,0
+598,flat layered rock slabs,0.4,83419,128891,3433
+598,flat layered rock slabs,0.45,69921,31462,16931
+598,flat layered rock slabs,0.5,39147,1477,47705
+598,flat layered rock slabs,0.55,17929,0,68923
+598,flat layered rock slabs,0.6,115,0,86737
+598,flat layered rock slabs,0.65,0,0,86852
+598,flat layered rock slabs,0.7,0,0,86852
+598,flat layered rock slabs,0.75,0,0,86852
+598,flat layered rock slabs,0.8,0,0,86852
+598,flat layered rock slabs,0.85,0,0,86852
+598,flat layered rock slabs,0.9,0,0,86852
+598,flat layered rock slabs,0.95,0,0,86852
+598,soil,0.0,376511,86852,0
+598,soil,0.05,376511,86852,0
+598,soil,0.1,376511,86852,0
+598,soil,0.15,376511,86852,0
+598,soil,0.2,376511,86852,0
+598,soil,0.25,376511,86852,0
+598,soil,0.3,376511,86852,0
+598,soil,0.35,376511,86852,0
+598,soil,0.4,376511,86852,0
+598,soil,0.45,376511,86852,0
+598,soil,0.5,376453,86852,58
+598,soil,0.55,375330,86852,1181
+598,soil,0.6,362883,85437,13628
+598,soil,0.65,331735,78897,44776
+598,soil,0.7,228750,24897,147761
+598,soil,0.75,10828,0,365683
+598,soil,0.8,0,0,376511
+598,soil,0.85,0,0,376511
+598,soil,0.9,0,0,376511
+598,soil,0.95,0,0,376511
+17551,sand,0.0,0,637108,0
+17551,sand,0.05,0,637108,0
+17551,sand,0.1,0,636877,0
+17551,sand,0.15,0,634559,0
+17551,sand,0.2,0,614807,0
+17551,sand,0.25,0,563787,0
+17551,sand,0.3,0,469539,0
+17551,sand,0.35,0,407298,0
+17551,sand,0.4,0,359614,0
+17551,sand,0.45,0,328884,0
+17551,sand,0.5,0,305466,0
+17551,sand,0.55,0,280323,0
+17551,sand,0.6,0,253005,0
+17551,sand,0.65,0,212408,0
+17551,sand,0.7,0,155339,0
+17551,sand,0.75,0,94368,0
+17551,sand,0.8,0,39231,0
+17551,sand,0.85,0,0,0
+17551,sand,0.9,0,0,0
+17551,sand,0.95,0,0,0
+17551,loose sand,0.0,0,637108,0
+17551,loose sand,0.05,0,637108,0
+17551,loose sand,0.1,0,637001,0
+17551,loose sand,0.15,0,634349,0
+17551,loose sand,0.2,0,614158,0
+17551,loose sand,0.25,0,550400,0
+17551,loose sand,0.3,0,455984,0
+17551,loose sand,0.35,0,393910,0
+17551,loose sand,0.4,0,337860,0
+17551,loose sand,0.45,0,299195,0
+17551,loose sand,0.5,0,248269,0
+17551,loose sand,0.55,0,172736,0
+17551,loose sand,0.6,0,112509,0
+17551,loose sand,0.65,0,44835,0
+17551,loose sand,0.7,0,0,0
+17551,loose sand,0.75,0,0,0
+17551,loose sand,0.8,0,0,0
+17551,loose sand,0.85,0,0,0
+17551,loose sand,0.9,0,0,0
+17551,loose sand,0.95,0,0,0
+17551,smooth wind-blown sand,0.0,0,637108,0
+17551,smooth wind-blown sand,0.05,0,637108,0
+17551,smooth wind-blown sand,0.1,0,632015,0
+17551,smooth wind-blown sand,0.15,0,526181,0
+17551,smooth wind-blown sand,0.2,0,400456,0
+17551,smooth wind-blown sand,0.25,0,305437,0
+17551,smooth wind-blown sand,0.3,0,229634,0
+17551,smooth wind-blown sand,0.35,0,128931,0
+17551,smooth wind-blown sand,0.4,0,69461,0
+17551,smooth wind-blown sand,0.45,0,13866,0
+17551,smooth wind-blown sand,0.5,0,0,0
+17551,smooth wind-blown sand,0.55,0,0,0
+17551,smooth wind-blown sand,0.6,0,0,0
+17551,smooth wind-blown sand,0.65,0,0,0
+17551,smooth wind-blown sand,0.7,0,0,0
+17551,smooth wind-blown sand,0.75,0,0,0
+17551,smooth wind-blown sand,0.8,0,0,0
+17551,smooth wind-blown sand,0.85,0,0,0
+17551,smooth wind-blown sand,0.9,0,0,0
+17551,smooth wind-blown sand,0.95,0,0,0
+17551,sand with rippled ridges,0.0,0,637108,0
+17551,sand with rippled ridges,0.05,0,637108,0
+17551,sand with rippled ridges,0.1,0,635868,0
+17551,sand with rippled ridges,0.15,0,621580,0
+17551,sand with rippled ridges,0.2,0,518088,0
+17551,sand with rippled ridges,0.25,0,366150,0
+17551,sand with rippled ridges,0.3,0,281706,0
+17551,sand with rippled ridges,0.35,0,175527,0
+17551,sand with rippled ridges,0.4,0,92490,0
+17551,sand with rippled ridges,0.45,0,9104,0
+17551,sand with rippled ridges,0.5,0,0,0
+17551,sand with rippled ridges,0.55,0,0,0
+17551,sand with rippled ridges,0.6,0,0,0
+17551,sand with rippled ridges,0.65,0,0,0
+17551,sand with rippled ridges,0.7,0,0,0
+17551,sand with rippled ridges,0.75,0,0,0
+17551,sand with rippled ridges,0.8,0,0,0
+17551,sand with rippled ridges,0.85,0,0,0
+17551,sand with rippled ridges,0.9,0,0,0
+17551,sand with rippled ridges,0.95,0,0,0
+17551,bedrock,0.0,623517,13591,0
+17551,bedrock,0.05,623517,13591,0
+17551,bedrock,0.1,623517,13591,0
+17551,bedrock,0.15,623517,13591,0
+17551,bedrock,0.2,623517,13591,0
+17551,bedrock,0.25,623308,13591,209
+17551,bedrock,0.3,622862,13591,655
+17551,bedrock,0.35,621524,13591,1993
+17551,bedrock,0.4,618050,13591,5467
+17551,bedrock,0.45,612024,13591,11493
+17551,bedrock,0.5,598421,13453,25096
+17551,bedrock,0.55,560596,10423,62921
+17551,bedrock,0.6,470268,8012,153249
+17551,bedrock,0.65,277023,1536,346494
+17551,bedrock,0.7,77627,0,545890
+17551,bedrock,0.75,0,0,623517
+17551,bedrock,0.8,0,0,623517
+17551,bedrock,0.85,0,0,623517
+17551,bedrock,0.9,0,0,623517
+17551,bedrock,0.95,0,0,623517
+17551,flat layered rock slabs,0.0,623517,13591,0
+17551,flat layered rock slabs,0.05,623441,13591,76
+17551,flat layered rock slabs,0.1,619416,13591,4101
+17551,flat layered rock slabs,0.15,540816,13591,82701
+17551,flat layered rock slabs,0.2,363571,13543,259946
+17551,flat layered rock slabs,0.25,108402,12972,515115
+17551,flat layered rock slabs,0.3,19339,11384,604178
+17551,flat layered rock slabs,0.35,2415,8595,621102
+17551,flat layered rock slabs,0.4,143,4713,623374
+17551,flat layered rock slabs,0.45,0,1418,623517
+17551,flat layered rock slabs,0.5,0,0,623517
+17551,flat layered rock slabs,0.55,0,0,623517
+17551,flat layered rock slabs,0.6,0,0,623517
+17551,flat layered rock slabs,0.65,0,0,623517
+17551,flat layered rock slabs,0.7,0,0,623517
+17551,flat layered rock slabs,0.75,0,0,623517
+17551,flat layered rock slabs,0.8,0,0,623517
+17551,flat layered rock slabs,0.85,0,0,623517
+17551,flat layered rock slabs,0.9,0,0,623517
+17551,flat layered rock slabs,0.95,0,0,623517
+17551,soil,0.0,0,637108,0
+17551,soil,0.05,0,637108,0
+17551,soil,0.1,0,636932,0
+17551,soil,0.15,0,634380,0
+17551,soil,0.2,0,608339,0
+17551,soil,0.25,0,519330,0
+17551,soil,0.3,0,398834,0
+17551,soil,0.35,0,324850,0
+17551,soil,0.4,0,271167,0
+17551,soil,0.45,0,202420,0
+17551,soil,0.5,0,113622,0
+17551,soil,0.55,0,75450,0
+17551,soil,0.6,0,9964,0
+17551,soil,0.65,0,0,0
+17551,soil,0.7,0,0,0
+17551,soil,0.75,0,0,0
+17551,soil,0.8,0,0,0
+17551,soil,0.85,0,0,0
+17551,soil,0.9,0,0,0
+17551,soil,0.95,0,0,0
+8882,sand,0.0,0,832443,0
+8882,sand,0.05,0,832443,0
+8882,sand,0.1,0,832443,0
+8882,sand,0.15,0,832443,0
+8882,sand,0.2,0,832443,0
+8882,sand,0.25,0,832436,0
+8882,sand,0.3,0,832328,0
+8882,sand,0.35,0,831798,0
+8882,sand,0.4,0,830857,0
+8882,sand,0.45,0,829580,0
+8882,sand,0.5,0,828159,0
+8882,sand,0.55,0,826234,0
+8882,sand,0.6,0,823195,0
+8882,sand,0.65,0,819467,0
+8882,sand,0.7,0,814111,0
+8882,sand,0.75,0,806093,0
+8882,sand,0.8,0,792014,0
+8882,sand,0.85,0,759948,0
+8882,sand,0.9,0,613351,0
+8882,sand,0.95,0,93882,0
+8882,loose sand,0.0,0,832443,0
+8882,loose sand,0.05,0,832443,0
+8882,loose sand,0.1,0,832443,0
+8882,loose sand,0.15,0,832443,0
+8882,loose sand,0.2,0,832443,0
+8882,loose sand,0.25,0,832357,0
+8882,loose sand,0.3,0,831798,0
+8882,loose sand,0.35,0,830635,0
+8882,loose sand,0.4,0,829164,0
+8882,loose sand,0.45,0,827342,0
+8882,loose sand,0.5,0,824335,0
+8882,loose sand,0.55,0,820585,0
+8882,loose sand,0.6,0,815826,0
+8882,loose sand,0.65,0,809278,0
+8882,loose sand,0.7,0,798701,0
+8882,loose sand,0.75,0,777240,0
+8882,loose sand,0.8,0,716459,0
+8882,loose sand,0.85,0,546169,0
+8882,loose sand,0.9,0,39757,0
+8882,loose sand,0.95,0,0,0
+8882,smooth wind-blown sand,0.0,0,832443,0
+8882,smooth wind-blown sand,0.05,0,832443,0
+8882,smooth wind-blown sand,0.1,0,832443,0
+8882,smooth wind-blown sand,0.15,0,832443,0
+8882,smooth wind-blown sand,0.2,0,832438,0
+8882,smooth wind-blown sand,0.25,0,832022,0
+8882,smooth wind-blown sand,0.3,0,830740,0
+8882,smooth wind-blown sand,0.35,0,828879,0
+8882,smooth wind-blown sand,0.4,0,826230,0
+8882,smooth wind-blown sand,0.45,0,822005,0
+8882,smooth wind-blown sand,0.5,0,815934,0
+8882,smooth wind-blown sand,0.55,0,808346,0
+8882,smooth wind-blown sand,0.6,0,796407,0
+8882,smooth wind-blown sand,0.65,0,752497,0
+8882,smooth wind-blown sand,0.7,0,682403,0
+8882,smooth wind-blown sand,0.75,0,492600,0
+8882,smooth wind-blown sand,0.8,0,104286,0
+8882,smooth wind-blown sand,0.85,0,0,0
+8882,smooth wind-blown sand,0.9,0,0,0
+8882,smooth wind-blown sand,0.95,0,0,0
+8882,sand with rippled ridges,0.0,0,832443,0
+8882,sand with rippled ridges,0.05,0,832443,0
+8882,sand with rippled ridges,0.1,0,832443,0
+8882,sand with rippled ridges,0.15,0,832443,0
+8882,sand with rippled ridges,0.2,0,832391,0
+8882,sand with rippled ridges,0.25,0,831227,0
+8882,sand with rippled ridges,0.3,0,829054,0
+8882,sand with rippled ridges,0.35,0,826307,0
+8882,sand with rippled ridges,0.4,0,821100,0
+8882,sand with rippled ridges,0.45,0,813490,0
+8882,sand with rippled ridges,0.5,0,802230,0
+8882,sand with rippled ridges,0.55,0,768027,0
+8882,sand with rippled ridges,0.6,0,683815,0
+8882,sand with rippled ridges,0.65,0,526162,0
+8882,sand with rippled ridges,0.7,0,161383,0
+8882,sand with rippled ridges,0.75,0,0,0
+8882,sand with rippled ridges,0.8,0,0,0
+8882,sand with rippled ridges,0.85,0,0,0
+8882,sand with rippled ridges,0.9,0,0,0
+8882,sand with rippled ridges,0.95,0,0,0
+8882,bedrock,0.0,0,832443,0
+8882,bedrock,0.05,0,832443,0
+8882,bedrock,0.1,0,832443,0
+8882,bedrock,0.15,0,832443,0
+8882,bedrock,0.2,0,832388,0
+8882,bedrock,0.25,0,831178,0
+8882,bedrock,0.3,0,829172,0
+8882,bedrock,0.35,0,826594,0
+8882,bedrock,0.4,0,821563,0
+8882,bedrock,0.45,0,813716,0
+8882,bedrock,0.5,0,803541,0
+8882,bedrock,0.55,0,780503,0
+8882,bedrock,0.6,0,598804,0
+8882,bedrock,0.65,0,222022,0
+8882,bedrock,0.7,0,4206,0
+8882,bedrock,0.75,0,0,0
+8882,bedrock,0.8,0,0,0
+8882,bedrock,0.85,0,0,0
+8882,bedrock,0.9,0,0,0
+8882,bedrock,0.95,0,0,0
+8882,flat layered rock slabs,0.0,0,832443,0
+8882,flat layered rock slabs,0.05,0,832443,0
+8882,flat layered rock slabs,0.1,0,832223,0
+8882,flat layered rock slabs,0.15,0,828262,0
+8882,flat layered rock slabs,0.2,0,818676,0
+8882,flat layered rock slabs,0.25,0,780582,0
+8882,flat layered rock slabs,0.3,0,529598,0
+8882,flat layered rock slabs,0.35,0,89109,0
+8882,flat layered rock slabs,0.4,0,24,0
+8882,flat layered rock slabs,0.45,0,0,0
+8882,flat layered rock slabs,0.5,0,0,0
+8882,flat layered rock slabs,0.55,0,0,0
+8882,flat layered rock slabs,0.6,0,0,0
+8882,flat layered rock slabs,0.65,0,0,0
+8882,flat layered rock slabs,0.7,0,0,0
+8882,flat layered rock slabs,0.75,0,0,0
+8882,flat layered rock slabs,0.8,0,0,0
+8882,flat layered rock slabs,0.85,0,0,0
+8882,flat layered rock slabs,0.9,0,0,0
+8882,flat layered rock slabs,0.95,0,0,0
+8882,soil,0.0,832443,0,0
+8882,soil,0.05,832443,0,0
+8882,soil,0.1,832443,0,0
+8882,soil,0.15,832443,0,0
+8882,soil,0.2,832443,0,0
+8882,soil,0.25,832427,0,16
+8882,soil,0.3,832109,0,334
+8882,soil,0.35,831020,0,1423
+8882,soil,0.4,829543,0,2900
+8882,soil,0.45,827680,0,4763
+8882,soil,0.5,824506,0,7937
+8882,soil,0.55,820161,0,12282
+8882,soil,0.6,814283,0,18160
+8882,soil,0.65,806667,0,25776
+8882,soil,0.7,792878,0,39565
+8882,soil,0.75,752460,0,79983
+8882,soil,0.8,642730,0,189713
+8882,soil,0.85,346901,0,485542
+8882,soil,0.9,0,0,832443
+8882,soil,0.95,0,0,832443
+7247,sand,0.0,0,422340,0
+7247,sand,0.05,0,422340,0
+7247,sand,0.1,0,422340,0
+7247,sand,0.15,0,422340,0
+7247,sand,0.2,0,422339,0
+7247,sand,0.25,0,422288,0
+7247,sand,0.3,0,421884,0
+7247,sand,0.35,0,421479,0
+7247,sand,0.4,0,420887,0
+7247,sand,0.45,0,420020,0
+7247,sand,0.5,0,418760,0
+7247,sand,0.55,0,416385,0
+7247,sand,0.6,0,412949,0
+7247,sand,0.65,0,408208,0
+7247,sand,0.7,0,400723,0
+7247,sand,0.75,0,388036,0
+7247,sand,0.8,0,354554,0
+7247,sand,0.85,0,278971,0
+7247,sand,0.9,0,3036,0
+7247,sand,0.95,0,0,0
+7247,loose sand,0.0,0,422340,0
+7247,loose sand,0.05,0,422340,0
+7247,loose sand,0.1,0,422340,0
+7247,loose sand,0.15,0,422340,0
+7247,loose sand,0.2,0,422227,0
+7247,loose sand,0.25,0,421689,0
+7247,loose sand,0.3,0,421051,0
+7247,loose sand,0.35,0,420099,0
+7247,loose sand,0.4,0,418581,0
+7247,loose sand,0.45,0,415996,0
+7247,loose sand,0.5,0,411779,0
+7247,loose sand,0.55,0,404388,0
+7247,loose sand,0.6,0,398773,0
+7247,loose sand,0.65,0,384556,0
+7247,loose sand,0.7,0,354432,0
+7247,loose sand,0.75,0,323177,0
+7247,loose sand,0.8,0,120113,0
+7247,loose sand,0.85,0,0,0
+7247,loose sand,0.9,0,0,0
+7247,loose sand,0.95,0,0,0
+7247,smooth wind-blown sand,0.0,0,422340,0
+7247,smooth wind-blown sand,0.05,0,422340,0
+7247,smooth wind-blown sand,0.1,0,422340,0
+7247,smooth wind-blown sand,0.15,0,422316,0
+7247,smooth wind-blown sand,0.2,0,421811,0
+7247,smooth wind-blown sand,0.25,0,420907,0
+7247,smooth wind-blown sand,0.3,0,419606,0
+7247,smooth wind-blown sand,0.35,0,417070,0
+7247,smooth wind-blown sand,0.4,0,412318,0
+7247,smooth wind-blown sand,0.45,0,403947,0
+7247,smooth wind-blown sand,0.5,0,391691,0
+7247,smooth wind-blown sand,0.55,0,361015,0
+7247,smooth wind-blown sand,0.6,0,296679,0
+7247,smooth wind-blown sand,0.65,0,190039,0
+7247,smooth wind-blown sand,0.7,0,24111,0
+7247,smooth wind-blown sand,0.75,0,5,0
+7247,smooth wind-blown sand,0.8,0,0,0
+7247,smooth wind-blown sand,0.85,0,0,0
+7247,smooth wind-blown sand,0.9,0,0,0
+7247,smooth wind-blown sand,0.95,0,0,0
+7247,sand with rippled ridges,0.0,0,422340,0
+7247,sand with rippled ridges,0.05,0,422340,0
+7247,sand with rippled ridges,0.1,0,422249,0
+7247,sand with rippled ridges,0.15,0,421165,0
+7247,sand with rippled ridges,0.2,0,419548,0
+7247,sand with rippled ridges,0.25,0,417325,0
+7247,sand with rippled ridges,0.3,0,412383,0
+7247,sand with rippled ridges,0.35,0,400177,0
+7247,sand with rippled ridges,0.4,0,371768,0
+7247,sand with rippled ridges,0.45,0,355264,0
+7247,sand with rippled ridges,0.5,0,329763,0
+7247,sand with rippled ridges,0.55,0,224139,0
+7247,sand with rippled ridges,0.6,0,87211,0
+7247,sand with rippled ridges,0.65,0,1515,0
+7247,sand with rippled ridges,0.7,0,0,0
+7247,sand with rippled ridges,0.75,0,0,0
+7247,sand with rippled ridges,0.8,0,0,0
+7247,sand with rippled ridges,0.85,0,0,0
+7247,sand with rippled ridges,0.9,0,0,0
+7247,sand with rippled ridges,0.95,0,0,0
+7247,bedrock,0.0,0,422340,0
+7247,bedrock,0.05,0,422340,0
+7247,bedrock,0.1,0,422337,0
+7247,bedrock,0.15,0,422016,0
+7247,bedrock,0.2,0,421152,0
+7247,bedrock,0.25,0,419979,0
+7247,bedrock,0.3,0,418165,0
+7247,bedrock,0.35,0,410781,0
+7247,bedrock,0.4,0,394413,0
+7247,bedrock,0.45,0,360313,0
+7247,bedrock,0.5,0,260541,0
+7247,bedrock,0.55,0,148362,0
+7247,bedrock,0.6,0,62343,0
+7247,bedrock,0.65,0,12917,0
+7247,bedrock,0.7,0,0,0
+7247,bedrock,0.75,0,0,0
+7247,bedrock,0.8,0,0,0
+7247,bedrock,0.85,0,0,0
+7247,bedrock,0.9,0,0,0
+7247,bedrock,0.95,0,0,0
+7247,flat layered rock slabs,0.0,0,422340,0
+7247,flat layered rock slabs,0.05,0,307232,0
+7247,flat layered rock slabs,0.1,0,38621,0
+7247,flat layered rock slabs,0.15,0,2035,0
+7247,flat layered rock slabs,0.2,0,548,0
+7247,flat layered rock slabs,0.25,0,0,0
+7247,flat layered rock slabs,0.3,0,0,0
+7247,flat layered rock slabs,0.35,0,0,0
+7247,flat layered rock slabs,0.4,0,0,0
+7247,flat layered rock slabs,0.45,0,0,0
+7247,flat layered rock slabs,0.5,0,0,0
+7247,flat layered rock slabs,0.55,0,0,0
+7247,flat layered rock slabs,0.6,0,0,0
+7247,flat layered rock slabs,0.65,0,0,0
+7247,flat layered rock slabs,0.7,0,0,0
+7247,flat layered rock slabs,0.75,0,0,0
+7247,flat layered rock slabs,0.8,0,0,0
+7247,flat layered rock slabs,0.85,0,0,0
+7247,flat layered rock slabs,0.9,0,0,0
+7247,flat layered rock slabs,0.95,0,0,0
+7247,soil,0.0,422340,0,0
+7247,soil,0.05,422340,0,0
+7247,soil,0.1,422340,0,0
+7247,soil,0.15,422199,0,141
+7247,soil,0.2,421281,0,1059
+7247,soil,0.25,419971,0,2369
+7247,soil,0.3,418138,0,4202
+7247,soil,0.35,414455,0,7885
+7247,soil,0.4,409426,0,12914
+7247,soil,0.45,397991,0,24349
+7247,soil,0.5,374040,0,48300
+7247,soil,0.55,355578,0,66762
+7247,soil,0.6,319520,0,102820
+7247,soil,0.65,207356,0,214984
+7247,soil,0.7,1924,0,420416
+7247,soil,0.75,0,0,422340
+7247,soil,0.8,0,0,422340
+7247,soil,0.85,0,0,422340
+7247,soil,0.9,0,0,422340
+7247,soil,0.95,0,0,422340
+10509,sand,0.0,365168,113356,0
+10509,sand,0.05,365168,113356,0
+10509,sand,0.1,365168,113356,0
+10509,sand,0.15,365168,113356,0
+10509,sand,0.2,365168,113191,0
+10509,sand,0.25,365166,112469,2
+10509,sand,0.3,365150,111345,18
+10509,sand,0.35,365120,106941,48
+10509,sand,0.4,364978,96526,190
+10509,sand,0.45,364842,85463,326
+10509,sand,0.5,364514,69918,654
+10509,sand,0.55,362238,57255,2930
+10509,sand,0.6,349920,40139,15248
+10509,sand,0.65,304179,13533,60989
+10509,sand,0.7,219613,2830,145555
+10509,sand,0.75,117022,1402,248146
+10509,sand,0.8,26311,5,338857
+10509,sand,0.85,0,0,365168
+10509,sand,0.9,0,0,365168
+10509,sand,0.95,0,0,365168
+10509,loose sand,0.0,365168,113356,0
+10509,loose sand,0.05,365168,113356,0
+10509,loose sand,0.1,365164,113356,4
+10509,loose sand,0.15,365097,113061,71
+10509,loose sand,0.2,364743,111927,425
+10509,loose sand,0.25,360999,107987,4169
+10509,loose sand,0.3,334509,91618,30659
+10509,loose sand,0.35,260212,66765,104956
+10509,loose sand,0.4,203967,41863,161201
+10509,loose sand,0.45,146810,9363,218358
+10509,loose sand,0.5,93133,2283,272035
+10509,loose sand,0.55,58860,1391,306308
+10509,loose sand,0.6,31871,480,333297
+10509,loose sand,0.65,4597,1,360571
+10509,loose sand,0.7,0,0,365168
+10509,loose sand,0.75,0,0,365168
+10509,loose sand,0.8,0,0,365168
+10509,loose sand,0.85,0,0,365168
+10509,loose sand,0.9,0,0,365168
+10509,loose sand,0.95,0,0,365168
+10509,smooth wind-blown sand,0.0,365168,113356,0
+10509,smooth wind-blown sand,0.05,365168,112918,0
+10509,smooth wind-blown sand,0.1,365078,91008,90
+10509,smooth wind-blown sand,0.15,363786,42295,1382
+10509,smooth wind-blown sand,0.2,327939,9378,37229
+10509,smooth wind-blown sand,0.25,242927,4637,122241
+10509,smooth wind-blown sand,0.3,196889,2643,168279
+10509,smooth wind-blown sand,0.35,168621,2037,196547
+10509,smooth wind-blown sand,0.4,141668,157,223500
+10509,smooth wind-blown sand,0.45,102170,31,262998
+10509,smooth wind-blown sand,0.5,63713,0,301455
+10509,smooth wind-blown sand,0.55,24526,0,340642
+10509,smooth wind-blown sand,0.6,6502,0,358666
+10509,smooth wind-blown sand,0.65,0,0,365168
+10509,smooth wind-blown sand,0.7,0,0,365168
+10509,smooth wind-blown sand,0.75,0,0,365168
+10509,smooth wind-blown sand,0.8,0,0,365168
+10509,smooth wind-blown sand,0.85,0,0,365168
+10509,smooth wind-blown sand,0.9,0,0,365168
+10509,smooth wind-blown sand,0.95,0,0,365168
+10509,sand with rippled ridges,0.0,365168,113356,0
+10509,sand with rippled ridges,0.05,365135,113356,33
+10509,sand with rippled ridges,0.1,361472,113322,3696
+10509,sand with rippled ridges,0.15,310743,112756,54425
+10509,sand with rippled ridges,0.2,210719,110790,154449
+10509,sand with rippled ridges,0.25,156498,107792,208670
+10509,sand with rippled ridges,0.3,95364,102326,269804
+10509,sand with rippled ridges,0.35,53565,77360,311603
+10509,sand with rippled ridges,0.4,28973,23754,336195
+10509,sand with rippled ridges,0.45,6745,16,358423
+10509,sand with rippled ridges,0.5,0,0,365168
+10509,sand with rippled ridges,0.55,0,0,365168
+10509,sand with rippled ridges,0.6,0,0,365168
+10509,sand with rippled ridges,0.65,0,0,365168
+10509,sand with rippled ridges,0.7,0,0,365168
+10509,sand with rippled ridges,0.75,0,0,365168
+10509,sand with rippled ridges,0.8,0,0,365168
+10509,sand with rippled ridges,0.85,0,0,365168
+10509,sand with rippled ridges,0.9,0,0,365168
+10509,sand with rippled ridges,0.95,0,0,365168
+10509,bedrock,0.0,62482,416042,0
+10509,bedrock,0.05,62482,415723,0
+10509,bedrock,0.1,62482,264722,0
+10509,bedrock,0.15,62448,108102,34
+10509,bedrock,0.2,61991,80984,491
+10509,bedrock,0.25,60780,55129,1702
+10509,bedrock,0.3,59074,47621,3408
+10509,bedrock,0.35,56958,44506,5524
+10509,bedrock,0.4,52149,41427,10333
+10509,bedrock,0.45,42469,38441,20013
+10509,bedrock,0.5,32798,34118,29684
+10509,bedrock,0.55,26460,26685,36022
+10509,bedrock,0.6,16963,25884,45519
+10509,bedrock,0.65,5094,24254,57388
+10509,bedrock,0.7,17,21176,62465
+10509,bedrock,0.75,0,5351,62482
+10509,bedrock,0.8,0,0,62482
+10509,bedrock,0.85,0,0,62482
+10509,bedrock,0.9,0,0,62482
+10509,bedrock,0.95,0,0,62482
+10509,flat layered rock slabs,0.0,62482,416042,0
+10509,flat layered rock slabs,0.05,62482,104119,0
+10509,flat layered rock slabs,0.1,62090,53708,392
+10509,flat layered rock slabs,0.15,59984,50660,2498
+10509,flat layered rock slabs,0.2,55291,48234,7191
+10509,flat layered rock slabs,0.25,50002,45163,12480
+10509,flat layered rock slabs,0.3,42928,43100,19554
+10509,flat layered rock slabs,0.35,35237,40320,27245
+10509,flat layered rock slabs,0.4,24844,36526,37638
+10509,flat layered rock slabs,0.45,21255,32171,41227
+10509,flat layered rock slabs,0.5,11104,29269,51378
+10509,flat layered rock slabs,0.55,6191,26691,56291
+10509,flat layered rock slabs,0.6,2720,26050,59762
+10509,flat layered rock slabs,0.65,17,25012,62465
+10509,flat layered rock slabs,0.7,0,22836,62482
+10509,flat layered rock slabs,0.75,0,9665,62482
+10509,flat layered rock slabs,0.8,0,1992,62482
+10509,flat layered rock slabs,0.85,0,0,62482
+10509,flat layered rock slabs,0.9,0,0,62482
+10509,flat layered rock slabs,0.95,0,0,62482
+10509,soil,0.0,3230,475294,0
+10509,soil,0.05,3230,475294,0
+10509,soil,0.1,3230,475273,0
+10509,soil,0.15,3204,475136,26
+10509,soil,0.2,3170,474340,60
+10509,soil,0.25,2906,468060,324
+10509,soil,0.3,2347,448533,883
+10509,soil,0.35,2291,354410,939
+10509,soil,0.4,2291,262109,939
+10509,soil,0.45,2291,157618,939
+10509,soil,0.5,830,113811,2400
+10509,soil,0.55,0,50267,3230
+10509,soil,0.6,0,0,3230
+10509,soil,0.65,0,0,3230
+10509,soil,0.7,0,0,3230
+10509,soil,0.75,0,0,3230
+10509,soil,0.8,0,0,3230
+10509,soil,0.85,0,0,3230
+10509,soil,0.9,0,0,3230
+10509,soil,0.95,0,0,3230
+18083,sand,0.0,648324,0,0
+18083,sand,0.05,648314,0,10
+18083,sand,0.1,647774,0,550
+18083,sand,0.15,645694,0,2630
+18083,sand,0.2,643589,0,4735
+18083,sand,0.25,640249,0,8075
+18083,sand,0.3,636417,0,11907
+18083,sand,0.35,631420,0,16904
+18083,sand,0.4,623075,0,25249
+18083,sand,0.45,612000,0,36324
+18083,sand,0.5,595686,0,52638
+18083,sand,0.55,573313,0,75011
+18083,sand,0.6,532272,0,116052
+18083,sand,0.65,480687,0,167637
+18083,sand,0.7,430983,0,217341
+18083,sand,0.75,368933,0,279391
+18083,sand,0.8,168247,0,480077
+18083,sand,0.85,2364,0,645960
+18083,sand,0.9,0,0,648324
+18083,sand,0.95,0,0,648324
+18083,loose sand,0.0,648324,0,0
+18083,loose sand,0.05,648314,0,10
+18083,loose sand,0.1,647907,0,417
+18083,loose sand,0.15,646074,0,2250
+18083,loose sand,0.2,644255,0,4069
+18083,loose sand,0.25,640893,0,7431
+18083,loose sand,0.3,636191,0,12133
+18083,loose sand,0.35,630162,0,18162
+18083,loose sand,0.4,618465,0,29859
+18083,loose sand,0.45,604048,0,44276
+18083,loose sand,0.5,582102,0,66222
+18083,loose sand,0.55,547186,0,101138
+18083,loose sand,0.6,497618,0,150706
+18083,loose sand,0.65,446658,0,201666
+18083,loose sand,0.7,373300,0,275024
+18083,loose sand,0.75,209786,0,438538
+18083,loose sand,0.8,6911,0,641413
+18083,loose sand,0.85,0,0,648324
+18083,loose sand,0.9,0,0,648324
+18083,loose sand,0.95,0,0,648324
+18083,smooth wind-blown sand,0.0,648324,0,0
+18083,smooth wind-blown sand,0.05,648000,0,324
+18083,smooth wind-blown sand,0.1,645583,0,2741
+18083,smooth wind-blown sand,0.15,641544,0,6780
+18083,smooth wind-blown sand,0.2,635260,0,13064
+18083,smooth wind-blown sand,0.25,616396,0,31928
+18083,smooth wind-blown sand,0.3,593308,0,55016
+18083,smooth wind-blown sand,0.35,562558,0,85766
+18083,smooth wind-blown sand,0.4,535851,0,112473
+18083,smooth wind-blown sand,0.45,486956,0,161368
+18083,smooth wind-blown sand,0.5,431279,0,217045
+18083,smooth wind-blown sand,0.55,346634,0,301690
+18083,smooth wind-blown sand,0.6,260157,0,388167
+18083,smooth wind-blown sand,0.65,186932,0,461392
+18083,smooth wind-blown sand,0.7,78448,0,569876
+18083,smooth wind-blown sand,0.75,2380,0,645944
+18083,smooth wind-blown sand,0.8,0,0,648324
+18083,smooth wind-blown sand,0.85,0,0,648324
+18083,smooth wind-blown sand,0.9,0,0,648324
+18083,smooth wind-blown sand,0.95,0,0,648324
+18083,sand with rippled ridges,0.0,648324,0,0
+18083,sand with rippled ridges,0.05,647760,0,564
+18083,sand with rippled ridges,0.1,645447,0,2877
+18083,sand with rippled ridges,0.15,640552,0,7772
+18083,sand with rippled ridges,0.2,628378,0,19946
+18083,sand with rippled ridges,0.25,610019,0,38305
+18083,sand with rippled ridges,0.3,578585,0,69739
+18083,sand with rippled ridges,0.35,551586,0,96738
+18083,sand with rippled ridges,0.4,515248,0,133076
+18083,sand with rippled ridges,0.45,465827,0,182497
+18083,sand with rippled ridges,0.5,405200,0,243124
+18083,sand with rippled ridges,0.55,343609,0,304715
+18083,sand with rippled ridges,0.6,283496,0,364828
+18083,sand with rippled ridges,0.65,208771,0,439553
+18083,sand with rippled ridges,0.7,49999,0,598325
+18083,sand with rippled ridges,0.75,0,0,648324
+18083,sand with rippled ridges,0.8,0,0,648324
+18083,sand with rippled ridges,0.85,0,0,648324
+18083,sand with rippled ridges,0.9,0,0,648324
+18083,sand with rippled ridges,0.95,0,0,648324
+18083,bedrock,0.0,0,648324,0
+18083,bedrock,0.05,0,645874,0
+18083,bedrock,0.1,0,635114,0
+18083,bedrock,0.15,0,538452,0
+18083,bedrock,0.2,0,450032,0
+18083,bedrock,0.25,0,394390,0
+18083,bedrock,0.3,0,342692,0
+18083,bedrock,0.35,0,295395,0
+18083,bedrock,0.4,0,240861,0
+18083,bedrock,0.45,0,144145,0
+18083,bedrock,0.5,0,68708,0
+18083,bedrock,0.55,0,28115,0
+18083,bedrock,0.6,0,0,0
+18083,bedrock,0.65,0,0,0
+18083,bedrock,0.7,0,0,0
+18083,bedrock,0.75,0,0,0
+18083,bedrock,0.8,0,0,0
+18083,bedrock,0.85,0,0,0
+18083,bedrock,0.9,0,0,0
+18083,bedrock,0.95,0,0,0
+18083,flat layered rock slabs,0.0,0,648324,0
+18083,flat layered rock slabs,0.05,0,630166,0
+18083,flat layered rock slabs,0.1,0,522435,0
+18083,flat layered rock slabs,0.15,0,442620,0
+18083,flat layered rock slabs,0.2,0,391014,0
+18083,flat layered rock slabs,0.25,0,351646,0
+18083,flat layered rock slabs,0.3,0,325694,0
+18083,flat layered rock slabs,0.35,0,281714,0
+18083,flat layered rock slabs,0.4,0,228672,0
+18083,flat layered rock slabs,0.45,0,179696,0
+18083,flat layered rock slabs,0.5,0,128780,0
+18083,flat layered rock slabs,0.55,0,70440,0
+18083,flat layered rock slabs,0.6,0,26045,0
+18083,flat layered rock slabs,0.65,0,0,0
+18083,flat layered rock slabs,0.7,0,0,0
+18083,flat layered rock slabs,0.75,0,0,0
+18083,flat layered rock slabs,0.8,0,0,0
+18083,flat layered rock slabs,0.85,0,0,0
+18083,flat layered rock slabs,0.9,0,0,0
+18083,flat layered rock slabs,0.95,0,0,0
+18083,soil,0.0,0,648324,0
+18083,soil,0.05,0,616666,0
+18083,soil,0.1,0,332856,0
+18083,soil,0.15,0,6675,0
+18083,soil,0.2,0,0,0
+18083,soil,0.25,0,0,0
+18083,soil,0.3,0,0,0
+18083,soil,0.35,0,0,0
+18083,soil,0.4,0,0,0
+18083,soil,0.45,0,0,0
+18083,soil,0.5,0,0,0
+18083,soil,0.55,0,0,0
+18083,soil,0.6,0,0,0
+18083,soil,0.65,0,0,0
+18083,soil,0.7,0,0,0
+18083,soil,0.75,0,0,0
+18083,soil,0.8,0,0,0
+18083,soil,0.85,0,0,0
+18083,soil,0.9,0,0,0
+18083,soil,0.95,0,0,0
+8670,sand,0.0,147557,503103,0
+8670,sand,0.05,147557,503103,0
+8670,sand,0.1,147557,503103,0
+8670,sand,0.15,147557,503078,0
+8670,sand,0.2,147557,502809,0
+8670,sand,0.25,147557,502064,0
+8670,sand,0.3,147557,500294,0
+8670,sand,0.35,147557,497799,0
+8670,sand,0.4,147557,494144,0
+8670,sand,0.45,147557,485841,0
+8670,sand,0.5,145609,459880,1948
+8670,sand,0.55,133536,412344,14021
+8670,sand,0.6,113541,364420,34016
+8670,sand,0.65,74629,329196,72928
+8670,sand,0.7,18292,316556,129265
+8670,sand,0.75,0,285926,147557
+8670,sand,0.8,0,101418,147557
+8670,sand,0.85,0,0,147557
+8670,sand,0.9,0,0,147557
+8670,sand,0.95,0,0,147557
+8670,loose sand,0.0,147557,503103,0
+8670,loose sand,0.05,147557,503103,0
+8670,loose sand,0.1,147557,503085,0
+8670,loose sand,0.15,147557,502617,0
+8670,loose sand,0.2,147557,500751,0
+8670,loose sand,0.25,146939,496871,618
+8670,loose sand,0.3,144203,489899,3354
+8670,loose sand,0.35,124457,471348,23100
+8670,loose sand,0.4,97883,414189,49674
+8670,loose sand,0.45,12191,376568,135366
+8670,loose sand,0.5,68,327153,147489
+8670,loose sand,0.55,0,235498,147557
+8670,loose sand,0.6,0,62774,147557
+8670,loose sand,0.65,0,0,147557
+8670,loose sand,0.7,0,0,147557
+8670,loose sand,0.75,0,0,147557
+8670,loose sand,0.8,0,0,147557
+8670,loose sand,0.85,0,0,147557
+8670,loose sand,0.9,0,0,147557
+8670,loose sand,0.95,0,0,147557
+8670,smooth wind-blown sand,0.0,147557,503103,0
+8670,smooth wind-blown sand,0.05,147557,503103,0
+8670,smooth wind-blown sand,0.1,147557,503012,0
+8670,smooth wind-blown sand,0.15,147557,502025,0
+8670,smooth wind-blown sand,0.2,147557,498266,0
+8670,smooth wind-blown sand,0.25,147557,489728,0
+8670,smooth wind-blown sand,0.3,147540,452745,17
+8670,smooth wind-blown sand,0.35,146904,411948,653
+8670,smooth wind-blown sand,0.4,107428,368584,40129
+8670,smooth wind-blown sand,0.45,44734,327855,102823
+8670,smooth wind-blown sand,0.5,53,219841,147504
+8670,smooth wind-blown sand,0.55,0,123085,147557
+8670,smooth wind-blown sand,0.6,0,7448,147557
+8670,smooth wind-blown sand,0.65,0,0,147557
+8670,smooth wind-blown sand,0.7,0,0,147557
+8670,smooth wind-blown sand,0.75,0,0,147557
+8670,smooth wind-blown sand,0.8,0,0,147557
+8670,smooth wind-blown sand,0.85,0,0,147557
+8670,smooth wind-blown sand,0.9,0,0,147557
+8670,smooth wind-blown sand,0.95,0,0,147557
+8670,sand with rippled ridges,0.0,147557,503103,0
+8670,sand with rippled ridges,0.05,147557,503103,0
+8670,sand with rippled ridges,0.1,147557,503091,0
+8670,sand with rippled ridges,0.15,147557,502368,0
+8670,sand with rippled ridges,0.2,147557,499633,0
+8670,sand with rippled ridges,0.25,147557,493218,0
+8670,sand with rippled ridges,0.3,147398,474179,159
+8670,sand with rippled ridges,0.35,122768,420590,24789
+8670,sand with rippled ridges,0.4,77046,374638,70511
+8670,sand with rippled ridges,0.45,8915,277454,138642
+8670,sand with rippled ridges,0.5,39,153692,147518
+8670,sand with rippled ridges,0.55,0,74034,147557
+8670,sand with rippled ridges,0.6,0,2204,147557
+8670,sand with rippled ridges,0.65,0,0,147557
+8670,sand with rippled ridges,0.7,0,0,147557
+8670,sand with rippled ridges,0.75,0,0,147557
+8670,sand with rippled ridges,0.8,0,0,147557
+8670,sand with rippled ridges,0.85,0,0,147557
+8670,sand with rippled ridges,0.9,0,0,147557
+8670,sand with rippled ridges,0.95,0,0,147557
+8670,bedrock,0.0,419031,231629,0
+8670,bedrock,0.05,419031,231629,0
+8670,bedrock,0.1,419031,231629,0
+8670,bedrock,0.15,418894,231177,137
+8670,bedrock,0.2,417751,227873,1280
+8670,bedrock,0.25,415105,209995,3926
+8670,bedrock,0.3,409174,185029,9857
+8670,bedrock,0.35,394882,139229,24149
+8670,bedrock,0.4,365975,98989,53056
+8670,bedrock,0.45,320310,69344,98721
+8670,bedrock,0.5,251131,52006,167900
+8670,bedrock,0.55,173745,37047,245286
+8670,bedrock,0.6,76420,27197,342611
+8670,bedrock,0.65,5092,11816,413939
+8670,bedrock,0.7,0,0,419031
+8670,bedrock,0.75,0,0,419031
+8670,bedrock,0.8,0,0,419031
+8670,bedrock,0.85,0,0,419031
+8670,bedrock,0.9,0,0,419031
+8670,bedrock,0.95,0,0,419031
+8670,flat layered rock slabs,0.0,419031,231629,0
+8670,flat layered rock slabs,0.05,419031,231629,0
+8670,flat layered rock slabs,0.1,419030,231629,1
+8670,flat layered rock slabs,0.15,418723,230079,308
+8670,flat layered rock slabs,0.2,416764,214826,2267
+8670,flat layered rock slabs,0.25,410707,161317,8324
+8670,flat layered rock slabs,0.3,381135,83613,37896
+8670,flat layered rock slabs,0.35,285329,46291,133702
+8670,flat layered rock slabs,0.4,200270,28341,218761
+8670,flat layered rock slabs,0.45,116725,25388,302306
+8670,flat layered rock slabs,0.5,36372,10555,382659
+8670,flat layered rock slabs,0.55,2724,2316,416307
+8670,flat layered rock slabs,0.6,0,0,419031
+8670,flat layered rock slabs,0.65,0,0,419031
+8670,flat layered rock slabs,0.7,0,0,419031
+8670,flat layered rock slabs,0.75,0,0,419031
+8670,flat layered rock slabs,0.8,0,0,419031
+8670,flat layered rock slabs,0.85,0,0,419031
+8670,flat layered rock slabs,0.9,0,0,419031
+8670,flat layered rock slabs,0.95,0,0,419031
+8670,soil,0.0,55685,594975,0
+8670,soil,0.05,55685,594975,0
+8670,soil,0.1,55685,594818,0
+8670,soil,0.15,55685,593667,0
+8670,soil,0.2,55685,585892,0
+8670,soil,0.25,54718,464671,967
+8670,soil,0.3,37186,275594,18499
+8670,soil,0.35,11892,136265,43793
+8670,soil,0.4,0,18682,55685
+8670,soil,0.45,0,0,55685
+8670,soil,0.5,0,0,55685
+8670,soil,0.55,0,0,55685
+8670,soil,0.6,0,0,55685
+8670,soil,0.65,0,0,55685
+8670,soil,0.7,0,0,55685
+8670,soil,0.75,0,0,55685
+8670,soil,0.8,0,0,55685
+8670,soil,0.85,0,0,55685
+8670,soil,0.9,0,0,55685
+8670,soil,0.95,0,0,55685
+4096,sand,0.0,371364,233066,0
+4096,sand,0.05,371364,233066,0
+4096,sand,0.1,371364,233066,0
+4096,sand,0.15,371364,233066,0
+4096,sand,0.2,371364,233066,0
+4096,sand,0.25,371364,233066,0
+4096,sand,0.3,371364,233064,0
+4096,sand,0.35,371359,233053,5
+4096,sand,0.4,371279,232974,85
+4096,sand,0.45,370992,232834,372
+4096,sand,0.5,370386,232689,978
+4096,sand,0.55,369678,232296,1686
+4096,sand,0.6,368865,231221,2499
+4096,sand,0.65,367810,230213,3554
+4096,sand,0.7,366290,229977,5074
+4096,sand,0.75,359867,228222,11497
+4096,sand,0.8,348208,217060,23156
+4096,sand,0.85,234190,160408,137174
+4096,sand,0.9,29075,11709,342289
+4096,sand,0.95,0,0,371364
+4096,loose sand,0.0,371364,233066,0
+4096,loose sand,0.05,371364,233066,0
+4096,loose sand,0.1,371364,233066,0
+4096,loose sand,0.15,371364,233066,0
+4096,loose sand,0.2,371364,233066,0
+4096,loose sand,0.25,371364,233063,0
+4096,loose sand,0.3,371342,232959,22
+4096,loose sand,0.35,370949,232836,415
+4096,loose sand,0.4,369970,232551,1394
+4096,loose sand,0.45,368753,231476,2611
+4096,loose sand,0.5,367498,230298,3866
+4096,loose sand,0.55,361404,230076,9960
+4096,loose sand,0.6,352906,229106,18458
+4096,loose sand,0.65,320676,213263,50688
+4096,loose sand,0.7,238661,170845,132703
+4096,loose sand,0.75,113113,47958,258251
+4096,loose sand,0.8,4,3036,371360
+4096,loose sand,0.85,0,0,371364
+4096,loose sand,0.9,0,0,371364
+4096,loose sand,0.95,0,0,371364
+4096,smooth wind-blown sand,0.0,371364,233066,0
+4096,smooth wind-blown sand,0.05,371364,233066,0
+4096,smooth wind-blown sand,0.1,371364,233066,0
+4096,smooth wind-blown sand,0.15,371364,233064,0
+4096,smooth wind-blown sand,0.2,371364,232925,0
+4096,smooth wind-blown sand,0.25,371364,232179,0
+4096,smooth wind-blown sand,0.3,370886,230629,478
+4096,smooth wind-blown sand,0.35,369437,229721,1927
+4096,smooth wind-blown sand,0.4,367516,217391,3848
+4096,smooth wind-blown sand,0.45,364139,186629,7225
+4096,smooth wind-blown sand,0.5,356375,114529,14989
+4096,smooth wind-blown sand,0.55,324457,53380,46907
+4096,smooth wind-blown sand,0.6,268683,29169,102681
+4096,smooth wind-blown sand,0.65,157177,14769,214187
+4096,smooth wind-blown sand,0.7,21889,0,349475
+4096,smooth wind-blown sand,0.75,0,0,371364
+4096,smooth wind-blown sand,0.8,0,0,371364
+4096,smooth wind-blown sand,0.85,0,0,371364
+4096,smooth wind-blown sand,0.9,0,0,371364
+4096,smooth wind-blown sand,0.95,0,0,371364
+4096,sand with rippled ridges,0.0,371364,233066,0
+4096,sand with rippled ridges,0.05,371364,233066,0
+4096,sand with rippled ridges,0.1,371364,233066,0
+4096,sand with rippled ridges,0.15,371364,233064,0
+4096,sand with rippled ridges,0.2,371364,232960,0
+4096,sand with rippled ridges,0.25,371356,232478,8
+4096,sand with rippled ridges,0.3,370767,230876,597
+4096,sand with rippled ridges,0.35,369352,230238,2012
+4096,sand with rippled ridges,0.4,367573,223929,3791
+4096,sand with rippled ridges,0.45,364564,201706,6800
+4096,sand with rippled ridges,0.5,353811,158925,17553
+4096,sand with rippled ridges,0.55,332997,105142,38367
+4096,sand with rippled ridges,0.6,278862,51876,92502
+4096,sand with rippled ridges,0.65,172987,20856,198377
+4096,sand with rippled ridges,0.7,38608,0,332756
+4096,sand with rippled ridges,0.75,36,0,371328
+4096,sand with rippled ridges,0.8,0,0,371364
+4096,sand with rippled ridges,0.85,0,0,371364
+4096,sand with rippled ridges,0.9,0,0,371364
+4096,sand with rippled ridges,0.95,0,0,371364
+4096,bedrock,0.0,0,604430,0
+4096,bedrock,0.05,0,604430,0
+4096,bedrock,0.1,0,604430,0
+4096,bedrock,0.15,0,604401,0
+4096,bedrock,0.2,0,603757,0
+4096,bedrock,0.25,0,601158,0
+4096,bedrock,0.3,0,593302,0
+4096,bedrock,0.35,0,558098,0
+4096,bedrock,0.4,0,452666,0
+4096,bedrock,0.45,0,336854,0
+4096,bedrock,0.5,0,162956,0
+4096,bedrock,0.55,0,73557,0
+4096,bedrock,0.6,0,7679,0
+4096,bedrock,0.65,0,0,0
+4096,bedrock,0.7,0,0,0
+4096,bedrock,0.75,0,0,0
+4096,bedrock,0.8,0,0,0
+4096,bedrock,0.85,0,0,0
+4096,bedrock,0.9,0,0,0
+4096,bedrock,0.95,0,0,0
+4096,flat layered rock slabs,0.0,0,604430,0
+4096,flat layered rock slabs,0.05,0,452921,0
+4096,flat layered rock slabs,0.1,0,38011,0
+4096,flat layered rock slabs,0.15,0,2852,0
+4096,flat layered rock slabs,0.2,0,624,0
+4096,flat layered rock slabs,0.25,0,0,0
+4096,flat layered rock slabs,0.3,0,0,0
+4096,flat layered rock slabs,0.35,0,0,0
+4096,flat layered rock slabs,0.4,0,0,0
+4096,flat layered rock slabs,0.45,0,0,0
+4096,flat layered rock slabs,0.5,0,0,0
+4096,flat layered rock slabs,0.55,0,0,0
+4096,flat layered rock slabs,0.6,0,0,0
+4096,flat layered rock slabs,0.65,0,0,0
+4096,flat layered rock slabs,0.7,0,0,0
+4096,flat layered rock slabs,0.75,0,0,0
+4096,flat layered rock slabs,0.8,0,0,0
+4096,flat layered rock slabs,0.85,0,0,0
+4096,flat layered rock slabs,0.9,0,0,0
+4096,flat layered rock slabs,0.95,0,0,0
+4096,soil,0.0,233066,371364,0
+4096,soil,0.05,233066,371364,0
+4096,soil,0.1,233066,371364,0
+4096,soil,0.15,233066,371364,0
+4096,soil,0.2,233066,371364,0
+4096,soil,0.25,233063,371364,3
+4096,soil,0.3,233029,371361,37
+4096,soil,0.35,232884,371149,182
+4096,soil,0.4,232614,370253,452
+4096,soil,0.45,231487,369201,1579
+4096,soil,0.5,230141,368308,2925
+4096,soil,0.55,229917,366718,3149
+4096,soil,0.6,226378,363558,6688
+4096,soil,0.65,198674,358500,34392
+4096,soil,0.7,104538,337701,128528
+4096,soil,0.75,16403,130737,216663
+4096,soil,0.8,0,0,233066
+4096,soil,0.85,0,0,233066
+4096,soil,0.9,0,0,233066
+4096,soil,0.95,0,0,233066
+17228,sand,0.0,720058,169370,0
+17228,sand,0.05,720058,169370,0
+17228,sand,0.1,720029,169370,29
+17228,sand,0.15,719731,169370,327
+17228,sand,0.2,719011,169370,1047
+17228,sand,0.25,718285,169370,1773
+17228,sand,0.3,716292,169370,3766
+17228,sand,0.35,712857,169370,7201
+17228,sand,0.4,707894,169103,12164
+17228,sand,0.45,696572,166296,23486
+17228,sand,0.5,667735,160694,52323
+17228,sand,0.55,612524,155919,107534
+17228,sand,0.6,535574,152131,184484
+17228,sand,0.65,452542,149224,267516
+17228,sand,0.7,357809,143974,362249
+17228,sand,0.75,223916,135380,496142
+17228,sand,0.8,140219,90108,579839
+17228,sand,0.85,16103,2399,703955
+17228,sand,0.9,0,0,720058
+17228,sand,0.95,0,0,720058
+17228,loose sand,0.0,720058,169370,0
+17228,loose sand,0.05,719984,169370,74
+17228,loose sand,0.1,717809,169370,2249
+17228,loose sand,0.15,704219,169370,15839
+17228,loose sand,0.2,606332,169370,113726
+17228,loose sand,0.25,485682,169237,234376
+17228,loose sand,0.3,350206,167961,369852
+17228,loose sand,0.35,235523,165606,484535
+17228,loose sand,0.4,181428,155456,538630
+17228,loose sand,0.45,130452,148583,589606
+17228,loose sand,0.5,61234,139465,658824
+17228,loose sand,0.55,38455,127363,681603
+17228,loose sand,0.6,9260,106713,710798
+17228,loose sand,0.65,0,61604,720058
+17228,loose sand,0.7,0,338,720058
+17228,loose sand,0.75,0,0,720058
+17228,loose sand,0.8,0,0,720058
+17228,loose sand,0.85,0,0,720058
+17228,loose sand,0.9,0,0,720058
+17228,loose sand,0.95,0,0,720058
+17228,smooth wind-blown sand,0.0,720058,169370,0
+17228,smooth wind-blown sand,0.05,720026,169370,32
+17228,smooth wind-blown sand,0.1,718397,169370,1661
+17228,smooth wind-blown sand,0.15,711771,169370,8287
+17228,smooth wind-blown sand,0.2,684843,169370,35215
+17228,smooth wind-blown sand,0.25,546256,169370,173802
+17228,smooth wind-blown sand,0.3,406343,169039,313715
+17228,smooth wind-blown sand,0.35,309102,167099,410956
+17228,smooth wind-blown sand,0.4,262879,158834,457179
+17228,smooth wind-blown sand,0.45,220659,116190,499399
+17228,smooth wind-blown sand,0.5,195107,57692,524951
+17228,smooth wind-blown sand,0.55,153501,20390,566557
+17228,smooth wind-blown sand,0.6,111503,1837,608555
+17228,smooth wind-blown sand,0.65,0,0,720058
+17228,smooth wind-blown sand,0.7,0,0,720058
+17228,smooth wind-blown sand,0.75,0,0,720058
+17228,smooth wind-blown sand,0.8,0,0,720058
+17228,smooth wind-blown sand,0.85,0,0,720058
+17228,smooth wind-blown sand,0.9,0,0,720058
+17228,smooth wind-blown sand,0.95,0,0,720058
+17228,sand with rippled ridges,0.0,720058,169370,0
+17228,sand with rippled ridges,0.05,719959,169370,99
+17228,sand with rippled ridges,0.1,717840,169370,2218
+17228,sand with rippled ridges,0.15,706218,169370,13840
+17228,sand with rippled ridges,0.2,663860,169370,56198
+17228,sand with rippled ridges,0.25,535936,169370,184122
+17228,sand with rippled ridges,0.3,357248,169013,362810
+17228,sand with rippled ridges,0.35,267755,163023,452303
+17228,sand with rippled ridges,0.4,214374,141372,505684
+17228,sand with rippled ridges,0.45,161461,97582,558597
+17228,sand with rippled ridges,0.5,41766,25334,678292
+17228,sand with rippled ridges,0.55,8002,4583,712056
+17228,sand with rippled ridges,0.6,46,208,720012
+17228,sand with rippled ridges,0.65,0,0,720058
+17228,sand with rippled ridges,0.7,0,0,720058
+17228,sand with rippled ridges,0.75,0,0,720058
+17228,sand with rippled ridges,0.8,0,0,720058
+17228,sand with rippled ridges,0.85,0,0,720058
+17228,sand with rippled ridges,0.9,0,0,720058
+17228,sand with rippled ridges,0.95,0,0,720058
+17228,bedrock,0.0,0,889428,0
+17228,bedrock,0.05,0,838172,0
+17228,bedrock,0.1,0,508171,0
+17228,bedrock,0.15,0,298671,0
+17228,bedrock,0.2,0,221694,0
+17228,bedrock,0.25,0,181610,0
+17228,bedrock,0.3,0,153667,0
+17228,bedrock,0.35,0,129681,0
+17228,bedrock,0.4,0,104075,0
+17228,bedrock,0.45,0,71925,0
+17228,bedrock,0.5,0,43373,0
+17228,bedrock,0.55,0,24718,0
+17228,bedrock,0.6,0,6414,0
+17228,bedrock,0.65,0,0,0
+17228,bedrock,0.7,0,0,0
+17228,bedrock,0.75,0,0,0
+17228,bedrock,0.8,0,0,0
+17228,bedrock,0.85,0,0,0
+17228,bedrock,0.9,0,0,0
+17228,bedrock,0.95,0,0,0
+17228,flat layered rock slabs,0.0,0,889428,0
+17228,flat layered rock slabs,0.05,0,101363,0
+17228,flat layered rock slabs,0.1,0,59763,0
+17228,flat layered rock slabs,0.15,0,43018,0
+17228,flat layered rock slabs,0.2,0,33299,0
+17228,flat layered rock slabs,0.25,0,26736,0
+17228,flat layered rock slabs,0.3,0,23017,0
+17228,flat layered rock slabs,0.35,0,19313,0
+17228,flat layered rock slabs,0.4,0,16442,0
+17228,flat layered rock slabs,0.45,0,14468,0
+17228,flat layered rock slabs,0.5,0,12587,0
+17228,flat layered rock slabs,0.55,0,10533,0
+17228,flat layered rock slabs,0.6,0,8179,0
+17228,flat layered rock slabs,0.65,0,5736,0
+17228,flat layered rock slabs,0.7,0,3504,0
+17228,flat layered rock slabs,0.75,0,663,0
+17228,flat layered rock slabs,0.8,0,0,0
+17228,flat layered rock slabs,0.85,0,0,0
+17228,flat layered rock slabs,0.9,0,0,0
+17228,flat layered rock slabs,0.95,0,0,0
+17228,soil,0.0,139031,750397,0
+17228,soil,0.05,139031,748897,0
+17228,soil,0.1,139031,670202,0
+17228,soil,0.15,139031,431020,0
+17228,soil,0.2,138891,229681,140
+17228,soil,0.25,133478,114932,5553
+17228,soil,0.3,114337,59570,24694
+17228,soil,0.35,89631,28439,49400
+17228,soil,0.4,49682,9612,89349
+17228,soil,0.45,15398,15,123633
+17228,soil,0.5,40,0,138991
+17228,soil,0.55,0,0,139031
+17228,soil,0.6,0,0,139031
+17228,soil,0.65,0,0,139031
+17228,soil,0.7,0,0,139031
+17228,soil,0.75,0,0,139031
+17228,soil,0.8,0,0,139031
+17228,soil,0.85,0,0,139031
+17228,soil,0.9,0,0,139031
+17228,soil,0.95,0,0,139031
+5167,sand,0.0,630212,166260,0
+5167,sand,0.05,630212,166260,0
+5167,sand,0.1,630212,166260,0
+5167,sand,0.15,630212,166260,0
+5167,sand,0.2,630212,166260,0
+5167,sand,0.25,630212,166260,0
+5167,sand,0.3,630189,166260,23
+5167,sand,0.35,630085,166260,127
+5167,sand,0.4,629888,166129,324
+5167,sand,0.45,629673,165859,539
+5167,sand,0.5,629330,165051,882
+5167,sand,0.55,628727,164245,1485
+5167,sand,0.6,627940,163087,2272
+5167,sand,0.65,626976,161548,3236
+5167,sand,0.7,625490,159331,4722
+5167,sand,0.75,623265,155998,6947
+5167,sand,0.8,619015,149305,11197
+5167,sand,0.85,610571,132315,19641
+5167,sand,0.9,578449,69761,51763
+5167,sand,0.95,241584,0,388628
+5167,loose sand,0.0,630212,166260,0
+5167,loose sand,0.05,630212,166260,0
+5167,loose sand,0.1,630212,166260,0
+5167,loose sand,0.15,630212,166260,0
+5167,loose sand,0.2,630212,166260,0
+5167,loose sand,0.25,630208,166260,4
+5167,loose sand,0.3,630149,166225,63
+5167,loose sand,0.35,629971,166033,241
+5167,loose sand,0.4,629617,165621,595
+5167,loose sand,0.45,628999,164688,1213
+5167,loose sand,0.5,628198,163684,2014
+5167,loose sand,0.55,627200,162089,3012
+5167,loose sand,0.6,625831,159871,4381
+5167,loose sand,0.65,624053,156856,6159
+5167,loose sand,0.7,621231,150822,8981
+5167,loose sand,0.75,615892,138558,14320
+5167,loose sand,0.8,602622,96691,27590
+5167,loose sand,0.85,552113,19006,78099
+5167,loose sand,0.9,201432,0,428780
+5167,loose sand,0.95,0,0,630212
+5167,smooth wind-blown sand,0.0,630212,166260,0
+5167,smooth wind-blown sand,0.05,630212,166260,0
+5167,smooth wind-blown sand,0.1,630212,166260,0
+5167,smooth wind-blown sand,0.15,630212,166260,0
+5167,smooth wind-blown sand,0.2,630180,166260,32
+5167,smooth wind-blown sand,0.25,630048,166039,164
+5167,smooth wind-blown sand,0.3,629769,165284,443
+5167,smooth wind-blown sand,0.35,629461,164004,751
+5167,smooth wind-blown sand,0.4,628842,161960,1370
+5167,smooth wind-blown sand,0.45,627774,159101,2438
+5167,smooth wind-blown sand,0.5,626447,154457,3765
+5167,smooth wind-blown sand,0.55,624867,142752,5345
+5167,smooth wind-blown sand,0.6,622468,116374,7744
+5167,smooth wind-blown sand,0.65,618036,79978,12176
+5167,smooth wind-blown sand,0.7,609160,40017,21052
+5167,smooth wind-blown sand,0.75,589621,13957,40591
+5167,smooth wind-blown sand,0.8,516380,866,113832
+5167,smooth wind-blown sand,0.85,294839,0,335373
+5167,smooth wind-blown sand,0.9,36,0,630176
+5167,smooth wind-blown sand,0.95,0,0,630212
+5167,sand with rippled ridges,0.0,630212,166260,0
+5167,sand with rippled ridges,0.05,630212,166260,0
+5167,sand with rippled ridges,0.1,630212,166260,0
+5167,sand with rippled ridges,0.15,630212,166260,0
+5167,sand with rippled ridges,0.2,630174,166155,38
+5167,sand with rippled ridges,0.25,629987,165312,225
+5167,sand with rippled ridges,0.3,629651,163668,561
+5167,sand with rippled ridges,0.35,628864,159624,1348
+5167,sand with rippled ridges,0.4,627610,147420,2602
+5167,sand with rippled ridges,0.45,626210,128122,4002
+5167,sand with rippled ridges,0.5,624090,98453,6122
+5167,sand with rippled ridges,0.55,621531,66540,8681
+5167,sand with rippled ridges,0.6,616163,36896,14049
+5167,sand with rippled ridges,0.65,599068,15358,31144
+5167,sand with rippled ridges,0.7,566094,6146,64118
+5167,sand with rippled ridges,0.75,503378,266,126834
+5167,sand with rippled ridges,0.8,360348,0,269864
+5167,sand with rippled ridges,0.85,57315,0,572897
+5167,sand with rippled ridges,0.9,0,0,630212
+5167,sand with rippled ridges,0.95,0,0,630212
+5167,bedrock,0.0,0,796472,0
+5167,bedrock,0.05,0,796472,0
+5167,bedrock,0.1,0,796406,0
+5167,bedrock,0.15,0,795050,0
+5167,bedrock,0.2,0,790040,0
+5167,bedrock,0.25,0,729915,0
+5167,bedrock,0.3,0,386057,0
+5167,bedrock,0.35,0,127181,0
+5167,bedrock,0.4,0,34108,0
+5167,bedrock,0.45,0,727,0
+5167,bedrock,0.5,0,0,0
+5167,bedrock,0.55,0,0,0
+5167,bedrock,0.6,0,0,0
+5167,bedrock,0.65,0,0,0
+5167,bedrock,0.7,0,0,0
+5167,bedrock,0.75,0,0,0
+5167,bedrock,0.8,0,0,0
+5167,bedrock,0.85,0,0,0
+5167,bedrock,0.9,0,0,0
+5167,bedrock,0.95,0,0,0
+5167,flat layered rock slabs,0.0,0,796472,0
+5167,flat layered rock slabs,0.05,0,775886,0
+5167,flat layered rock slabs,0.1,0,545423,0
+5167,flat layered rock slabs,0.15,0,226927,0
+5167,flat layered rock slabs,0.2,0,26271,0
+5167,flat layered rock slabs,0.25,0,6676,0
+5167,flat layered rock slabs,0.3,0,4701,0
+5167,flat layered rock slabs,0.35,0,3089,0
+5167,flat layered rock slabs,0.4,0,1586,0
+5167,flat layered rock slabs,0.45,0,192,0
+5167,flat layered rock slabs,0.5,0,0,0
+5167,flat layered rock slabs,0.55,0,0,0
+5167,flat layered rock slabs,0.6,0,0,0
+5167,flat layered rock slabs,0.65,0,0,0
+5167,flat layered rock slabs,0.7,0,0,0
+5167,flat layered rock slabs,0.75,0,0,0
+5167,flat layered rock slabs,0.8,0,0,0
+5167,flat layered rock slabs,0.85,0,0,0
+5167,flat layered rock slabs,0.9,0,0,0
+5167,flat layered rock slabs,0.95,0,0,0
+5167,soil,0.0,166260,630212,0
+5167,soil,0.05,166260,630212,0
+5167,soil,0.1,166260,630212,0
+5167,soil,0.15,166260,630212,0
+5167,soil,0.2,166260,630212,0
+5167,soil,0.25,166260,630209,0
+5167,soil,0.3,166256,630130,4
+5167,soil,0.35,166025,629850,235
+5167,soil,0.4,165246,629238,1014
+5167,soil,0.45,164069,628231,2191
+5167,soil,0.5,162394,626958,3866
+5167,soil,0.55,159899,625234,6361
+5167,soil,0.6,156504,622650,9756
+5167,soil,0.65,149511,618819,16749
+5167,soil,0.7,121445,610035,44815
+5167,soil,0.75,26932,574415,139328
+5167,soil,0.8,0,465160,166260
+5167,soil,0.85,0,10400,166260
+5167,soil,0.9,0,0,166260
+5167,soil,0.95,0,0,166260
+10376,sand,0.0,160629,374238,0
+10376,sand,0.05,160629,374238,0
+10376,sand,0.1,160629,374238,0
+10376,sand,0.15,160629,374238,0
+10376,sand,0.2,160629,374238,0
+10376,sand,0.25,160629,374238,0
+10376,sand,0.3,160629,374238,0
+10376,sand,0.35,160629,374238,0
+10376,sand,0.4,160629,374238,0
+10376,sand,0.45,160618,374238,11
+10376,sand,0.5,160280,374224,349
+10376,sand,0.55,158893,367951,1736
+10376,sand,0.6,156193,357874,4436
+10376,sand,0.65,154640,335214,5989
+10376,sand,0.7,149486,305590,11143
+10376,sand,0.75,135790,276732,24839
+10376,sand,0.8,101370,148302,59259
+10376,sand,0.85,1380,0,159249
+10376,sand,0.9,0,0,160629
+10376,sand,0.95,0,0,160629
+10376,loose sand,0.0,160629,374238,0
+10376,loose sand,0.05,160629,374238,0
+10376,loose sand,0.1,160629,374238,0
+10376,loose sand,0.15,160629,374238,0
+10376,loose sand,0.2,160629,374238,0
+10376,loose sand,0.25,160629,374238,0
+10376,loose sand,0.3,160099,374238,530
+10376,loose sand,0.35,156963,370467,3666
+10376,loose sand,0.4,152138,360544,8491
+10376,loose sand,0.45,140194,317928,20435
+10376,loose sand,0.5,98801,287674,61828
+10376,loose sand,0.55,47535,270232,113094
+10376,loose sand,0.6,1995,122121,158634
+10376,loose sand,0.65,0,0,160629
+10376,loose sand,0.7,0,0,160629
+10376,loose sand,0.75,0,0,160629
+10376,loose sand,0.8,0,0,160629
+10376,loose sand,0.85,0,0,160629
+10376,loose sand,0.9,0,0,160629
+10376,loose sand,0.95,0,0,160629
+10376,smooth wind-blown sand,0.0,160629,374238,0
+10376,smooth wind-blown sand,0.05,160629,374238,0
+10376,smooth wind-blown sand,0.1,160629,374238,0
+10376,smooth wind-blown sand,0.15,160629,374238,0
+10376,smooth wind-blown sand,0.2,160629,374238,0
+10376,smooth wind-blown sand,0.25,160629,374238,0
+10376,smooth wind-blown sand,0.3,160629,374237,0
+10376,smooth wind-blown sand,0.35,160415,372126,214
+10376,smooth wind-blown sand,0.4,158255,367193,2374
+10376,smooth wind-blown sand,0.45,155872,359158,4757
+10376,smooth wind-blown sand,0.5,153634,327284,6995
+10376,smooth wind-blown sand,0.55,149489,250831,11140
+10376,smooth wind-blown sand,0.6,138433,164093,22196
+10376,smooth wind-blown sand,0.65,104283,64455,56346
+10376,smooth wind-blown sand,0.7,5310,1827,155319
+10376,smooth wind-blown sand,0.75,0,0,160629
+10376,smooth wind-blown sand,0.8,0,0,160629
+10376,smooth wind-blown sand,0.85,0,0,160629
+10376,smooth wind-blown sand,0.9,0,0,160629
+10376,smooth wind-blown sand,0.95,0,0,160629
+10376,sand with rippled ridges,0.0,160629,374238,0
+10376,sand with rippled ridges,0.05,160629,374238,0
+10376,sand with rippled ridges,0.1,160629,374238,0
+10376,sand with rippled ridges,0.15,160629,374238,0
+10376,sand with rippled ridges,0.2,160629,374238,0
+10376,sand with rippled ridges,0.25,160629,374238,0
+10376,sand with rippled ridges,0.3,160594,374238,35
+10376,sand with rippled ridges,0.35,159259,373660,1370
+10376,sand with rippled ridges,0.4,157372,369472,3257
+10376,sand with rippled ridges,0.45,154522,359482,6107
+10376,sand with rippled ridges,0.5,150602,332545,10027
+10376,sand with rippled ridges,0.55,138417,275514,22212
+10376,sand with rippled ridges,0.6,96156,214192,64473
+10376,sand with rippled ridges,0.65,7948,46544,152681
+10376,sand with rippled ridges,0.7,0,0,160629
+10376,sand with rippled ridges,0.75,0,0,160629
+10376,sand with rippled ridges,0.8,0,0,160629
+10376,sand with rippled ridges,0.85,0,0,160629
+10376,sand with rippled ridges,0.9,0,0,160629
+10376,sand with rippled ridges,0.95,0,0,160629
+10376,bedrock,0.0,374238,160629,0
+10376,bedrock,0.05,374238,160629,0
+10376,bedrock,0.1,374238,160629,0
+10376,bedrock,0.15,374238,160359,0
+10376,bedrock,0.2,374132,147247,106
+10376,bedrock,0.25,373240,102472,998
+10376,bedrock,0.3,369349,51102,4889
+10376,bedrock,0.35,349725,6005,24513
+10376,bedrock,0.4,243855,204,130383
+10376,bedrock,0.45,111404,0,262834
+10376,bedrock,0.5,36439,0,337799
+10376,bedrock,0.55,9915,0,364323
+10376,bedrock,0.6,0,0,374238
+10376,bedrock,0.65,0,0,374238
+10376,bedrock,0.7,0,0,374238
+10376,bedrock,0.75,0,0,374238
+10376,bedrock,0.8,0,0,374238
+10376,bedrock,0.85,0,0,374238
+10376,bedrock,0.9,0,0,374238
+10376,bedrock,0.95,0,0,374238
+10376,flat layered rock slabs,0.0,374238,160629,0
+10376,flat layered rock slabs,0.05,374238,160629,0
+10376,flat layered rock slabs,0.1,374238,158884,0
+10376,flat layered rock slabs,0.15,374030,126192,208
+10376,flat layered rock slabs,0.2,368813,68253,5425
+10376,flat layered rock slabs,0.25,320563,16893,53675
+10376,flat layered rock slabs,0.3,213268,2024,160970
+10376,flat layered rock slabs,0.35,136915,438,237323
+10376,flat layered rock slabs,0.4,80769,29,293469
+10376,flat layered rock slabs,0.45,42087,0,332151
+10376,flat layered rock slabs,0.5,19425,0,354813
+10376,flat layered rock slabs,0.55,4750,0,369488
+10376,flat layered rock slabs,0.6,511,0,373727
+10376,flat layered rock slabs,0.65,0,0,374238
+10376,flat layered rock slabs,0.7,0,0,374238
+10376,flat layered rock slabs,0.75,0,0,374238
+10376,flat layered rock slabs,0.8,0,0,374238
+10376,flat layered rock slabs,0.85,0,0,374238
+10376,flat layered rock slabs,0.9,0,0,374238
+10376,flat layered rock slabs,0.95,0,0,374238
+10376,soil,0.0,0,534867,0
+10376,soil,0.05,0,534867,0
+10376,soil,0.1,0,534867,0
+10376,soil,0.15,0,534867,0
+10376,soil,0.2,0,534867,0
+10376,soil,0.25,0,534801,0
+10376,soil,0.3,0,523927,0
+10376,soil,0.35,0,437863,0
+10376,soil,0.4,0,168130,0
+10376,soil,0.45,0,3576,0
+10376,soil,0.5,0,0,0
+10376,soil,0.55,0,0,0
+10376,soil,0.6,0,0,0
+10376,soil,0.65,0,0,0
+10376,soil,0.7,0,0,0
+10376,soil,0.75,0,0,0
+10376,soil,0.8,0,0,0
+10376,soil,0.85,0,0,0
+10376,soil,0.9,0,0,0
+10376,soil,0.95,0,0,0
+17108,sand,0.0,547201,143458,0
+17108,sand,0.05,547196,143458,5
+17108,sand,0.1,542693,143458,4508
+17108,sand,0.15,494158,143458,53043
+17108,sand,0.2,350191,143458,197010
+17108,sand,0.25,181664,143392,365537
+17108,sand,0.3,54391,137939,492810
+17108,sand,0.35,3085,122224,544116
+17108,sand,0.4,742,101896,546459
+17108,sand,0.45,29,78485,547172
+17108,sand,0.5,0,59095,547201
+17108,sand,0.55,0,33738,547201
+17108,sand,0.6,0,16598,547201
+17108,sand,0.65,0,6212,547201
+17108,sand,0.7,0,0,547201
+17108,sand,0.75,0,0,547201
+17108,sand,0.8,0,0,547201
+17108,sand,0.85,0,0,547201
+17108,sand,0.9,0,0,547201
+17108,sand,0.95,0,0,547201
+17108,loose sand,0.0,547201,143458,0
+17108,loose sand,0.05,546924,143458,277
+17108,loose sand,0.1,523061,143458,24140
+17108,loose sand,0.15,364012,143458,183189
+17108,loose sand,0.2,131057,143420,416144
+17108,loose sand,0.25,3264,130236,543937
+17108,loose sand,0.3,0,60769,547201
+17108,loose sand,0.35,0,13404,547201
+17108,loose sand,0.4,0,51,547201
+17108,loose sand,0.45,0,0,547201
+17108,loose sand,0.5,0,0,547201
+17108,loose sand,0.55,0,0,547201
+17108,loose sand,0.6,0,0,547201
+17108,loose sand,0.65,0,0,547201
+17108,loose sand,0.7,0,0,547201
+17108,loose sand,0.75,0,0,547201
+17108,loose sand,0.8,0,0,547201
+17108,loose sand,0.85,0,0,547201
+17108,loose sand,0.9,0,0,547201
+17108,loose sand,0.95,0,0,547201
+17108,smooth wind-blown sand,0.0,547201,143458,0
+17108,smooth wind-blown sand,0.05,547201,143458,0
+17108,smooth wind-blown sand,0.1,547115,143458,86
+17108,smooth wind-blown sand,0.15,543446,143458,3755
+17108,smooth wind-blown sand,0.2,525360,143458,21841
+17108,smooth wind-blown sand,0.25,438611,143458,108590
+17108,smooth wind-blown sand,0.3,258424,143452,288777
+17108,smooth wind-blown sand,0.35,77153,142506,470048
+17108,smooth wind-blown sand,0.4,3452,124139,543749
+17108,smooth wind-blown sand,0.45,0,78783,547201
+17108,smooth wind-blown sand,0.5,0,17,547201
+17108,smooth wind-blown sand,0.55,0,0,547201
+17108,smooth wind-blown sand,0.6,0,0,547201
+17108,smooth wind-blown sand,0.65,0,0,547201
+17108,smooth wind-blown sand,0.7,0,0,547201
+17108,smooth wind-blown sand,0.75,0,0,547201
+17108,smooth wind-blown sand,0.8,0,0,547201
+17108,smooth wind-blown sand,0.85,0,0,547201
+17108,smooth wind-blown sand,0.9,0,0,547201
+17108,smooth wind-blown sand,0.95,0,0,547201
+17108,sand with rippled ridges,0.0,547201,143458,0
+17108,sand with rippled ridges,0.05,547201,143458,0
+17108,sand with rippled ridges,0.1,547201,143458,0
+17108,sand with rippled ridges,0.15,546983,143458,218
+17108,sand with rippled ridges,0.2,544261,143458,2940
+17108,sand with rippled ridges,0.25,534799,143458,12402
+17108,sand with rippled ridges,0.3,480539,143307,66662
+17108,sand with rippled ridges,0.35,340131,142065,207070
+17108,sand with rippled ridges,0.4,166510,134470,380691
+17108,sand with rippled ridges,0.45,20223,69592,526978
+17108,sand with rippled ridges,0.5,0,488,547201
+17108,sand with rippled ridges,0.55,0,0,547201
+17108,sand with rippled ridges,0.6,0,0,547201
+17108,sand with rippled ridges,0.65,0,0,547201
+17108,sand with rippled ridges,0.7,0,0,547201
+17108,sand with rippled ridges,0.75,0,0,547201
+17108,sand with rippled ridges,0.8,0,0,547201
+17108,sand with rippled ridges,0.85,0,0,547201
+17108,sand with rippled ridges,0.9,0,0,547201
+17108,sand with rippled ridges,0.95,0,0,547201
+17108,bedrock,0.0,143458,547201,0
+17108,bedrock,0.05,143458,547111,0
+17108,bedrock,0.1,143458,533739,0
+17108,bedrock,0.15,143458,477336,0
+17108,bedrock,0.2,143458,318660,0
+17108,bedrock,0.25,143335,185193,123
+17108,bedrock,0.3,142955,74011,503
+17108,bedrock,0.35,136135,17967,7323
+17108,bedrock,0.4,104942,3777,38516
+17108,bedrock,0.45,44936,348,98522
+17108,bedrock,0.5,6891,0,136567
+17108,bedrock,0.55,0,0,143458
+17108,bedrock,0.6,0,0,143458
+17108,bedrock,0.65,0,0,143458
+17108,bedrock,0.7,0,0,143458
+17108,bedrock,0.75,0,0,143458
+17108,bedrock,0.8,0,0,143458
+17108,bedrock,0.85,0,0,143458
+17108,bedrock,0.9,0,0,143458
+17108,bedrock,0.95,0,0,143458
+17108,flat layered rock slabs,0.0,143458,547201,0
+17108,flat layered rock slabs,0.05,143458,496454,0
+17108,flat layered rock slabs,0.1,136036,82330,7422
+17108,flat layered rock slabs,0.15,29678,4232,113780
+17108,flat layered rock slabs,0.2,1236,676,142222
+17108,flat layered rock slabs,0.25,67,106,143391
+17108,flat layered rock slabs,0.3,0,9,143458
+17108,flat layered rock slabs,0.35,0,0,143458
+17108,flat layered rock slabs,0.4,0,0,143458
+17108,flat layered rock slabs,0.45,0,0,143458
+17108,flat layered rock slabs,0.5,0,0,143458
+17108,flat layered rock slabs,0.55,0,0,143458
+17108,flat layered rock slabs,0.6,0,0,143458
+17108,flat layered rock slabs,0.65,0,0,143458
+17108,flat layered rock slabs,0.7,0,0,143458
+17108,flat layered rock slabs,0.75,0,0,143458
+17108,flat layered rock slabs,0.8,0,0,143458
+17108,flat layered rock slabs,0.85,0,0,143458
+17108,flat layered rock slabs,0.9,0,0,143458
+17108,flat layered rock slabs,0.95,0,0,143458
+17108,soil,0.0,0,690659,0
+17108,soil,0.05,0,649079,0
+17108,soil,0.1,0,141545,0
+17108,soil,0.15,0,13914,0
+17108,soil,0.2,0,0,0
+17108,soil,0.25,0,0,0
+17108,soil,0.3,0,0,0
+17108,soil,0.35,0,0,0
+17108,soil,0.4,0,0,0
+17108,soil,0.45,0,0,0
+17108,soil,0.5,0,0,0
+17108,soil,0.55,0,0,0
+17108,soil,0.6,0,0,0
+17108,soil,0.65,0,0,0
+17108,soil,0.7,0,0,0
+17108,soil,0.75,0,0,0
+17108,soil,0.8,0,0,0
+17108,soil,0.85,0,0,0
+17108,soil,0.9,0,0,0
+17108,soil,0.95,0,0,0
+9703,sand,0.0,75058,256709,0
+9703,sand,0.05,75058,256709,0
+9703,sand,0.1,75058,256709,0
+9703,sand,0.15,75058,256709,0
+9703,sand,0.2,75058,256709,0
+9703,sand,0.25,75058,256709,0
+9703,sand,0.3,75058,256695,0
+9703,sand,0.35,75058,251326,0
+9703,sand,0.4,74600,249028,458
+9703,sand,0.45,65593,238538,9465
+9703,sand,0.5,52205,226313,22853
+9703,sand,0.55,38093,215933,36965
+9703,sand,0.6,17629,204636,57429
+9703,sand,0.65,9175,197722,65883
+9703,sand,0.7,3469,182651,71589
+9703,sand,0.75,928,167895,74130
+9703,sand,0.8,0,139786,75058
+9703,sand,0.85,0,33518,75058
+9703,sand,0.9,0,0,75058
+9703,sand,0.95,0,0,75058
+9703,loose sand,0.0,75058,256709,0
+9703,loose sand,0.05,75058,256709,0
+9703,loose sand,0.1,75058,256709,0
+9703,loose sand,0.15,75058,256709,0
+9703,loose sand,0.2,75058,256709,0
+9703,loose sand,0.25,75058,256709,0
+9703,loose sand,0.3,75058,256705,0
+9703,loose sand,0.35,75058,256518,0
+9703,loose sand,0.4,75056,255385,2
+9703,loose sand,0.45,72998,251335,2060
+9703,loose sand,0.5,54250,245348,20808
+9703,loose sand,0.55,31116,229618,43942
+9703,loose sand,0.6,12444,207806,62614
+9703,loose sand,0.65,3151,180941,71907
+9703,loose sand,0.7,550,155092,74508
+9703,loose sand,0.75,0,54836,75058
+9703,loose sand,0.8,0,31,75058
+9703,loose sand,0.85,0,0,75058
+9703,loose sand,0.9,0,0,75058
+9703,loose sand,0.95,0,0,75058
+9703,smooth wind-blown sand,0.0,75058,256709,0
+9703,smooth wind-blown sand,0.05,75058,256709,0
+9703,smooth wind-blown sand,0.1,75058,256709,0
+9703,smooth wind-blown sand,0.15,75058,256575,0
+9703,smooth wind-blown sand,0.2,75058,255976,0
+9703,smooth wind-blown sand,0.25,75058,247918,0
+9703,smooth wind-blown sand,0.3,75058,235944,0
+9703,smooth wind-blown sand,0.35,75058,213020,0
+9703,smooth wind-blown sand,0.4,75058,182999,0
+9703,smooth wind-blown sand,0.45,75058,165215,0
+9703,smooth wind-blown sand,0.5,74566,119999,492
+9703,smooth wind-blown sand,0.55,59843,69533,15215
+9703,smooth wind-blown sand,0.6,23354,22832,51704
+9703,smooth wind-blown sand,0.65,0,1043,75058
+9703,smooth wind-blown sand,0.7,0,0,75058
+9703,smooth wind-blown sand,0.75,0,0,75058
+9703,smooth wind-blown sand,0.8,0,0,75058
+9703,smooth wind-blown sand,0.85,0,0,75058
+9703,smooth wind-blown sand,0.9,0,0,75058
+9703,smooth wind-blown sand,0.95,0,0,75058
+9703,sand with rippled ridges,0.0,75058,256709,0
+9703,sand with rippled ridges,0.05,75058,256709,0
+9703,sand with rippled ridges,0.1,75058,256605,0
+9703,sand with rippled ridges,0.15,75058,255929,0
+9703,sand with rippled ridges,0.2,75058,251859,0
+9703,sand with rippled ridges,0.25,75058,245524,0
+9703,sand with rippled ridges,0.3,75058,232421,0
+9703,sand with rippled ridges,0.35,75058,222098,0
+9703,sand with rippled ridges,0.4,75058,203376,0
+9703,sand with rippled ridges,0.45,75003,168017,55
+9703,sand with rippled ridges,0.5,74151,73660,907
+9703,sand with rippled ridges,0.55,59562,23448,15496
+9703,sand with rippled ridges,0.6,13911,1973,61147
+9703,sand with rippled ridges,0.65,317,48,74741
+9703,sand with rippled ridges,0.7,0,0,75058
+9703,sand with rippled ridges,0.75,0,0,75058
+9703,sand with rippled ridges,0.8,0,0,75058
+9703,sand with rippled ridges,0.85,0,0,75058
+9703,sand with rippled ridges,0.9,0,0,75058
+9703,sand with rippled ridges,0.95,0,0,75058
+9703,bedrock,0.0,25401,306366,0
+9703,bedrock,0.05,25401,306366,0
+9703,bedrock,0.1,25401,306366,0
+9703,bedrock,0.15,25401,306366,0
+9703,bedrock,0.2,25401,303909,0
+9703,bedrock,0.25,25394,266803,7
+9703,bedrock,0.3,25094,243145,307
+9703,bedrock,0.35,24005,232113,1396
+9703,bedrock,0.4,21847,223628,3554
+9703,bedrock,0.45,10347,195753,15054
+9703,bedrock,0.5,0,31296,25401
+9703,bedrock,0.55,0,0,25401
+9703,bedrock,0.6,0,0,25401
+9703,bedrock,0.65,0,0,25401
+9703,bedrock,0.7,0,0,25401
+9703,bedrock,0.75,0,0,25401
+9703,bedrock,0.8,0,0,25401
+9703,bedrock,0.85,0,0,25401
+9703,bedrock,0.9,0,0,25401
+9703,bedrock,0.95,0,0,25401
+9703,flat layered rock slabs,0.0,25401,306366,0
+9703,flat layered rock slabs,0.05,22760,304912,2641
+9703,flat layered rock slabs,0.1,290,199427,25111
+9703,flat layered rock slabs,0.15,148,124665,25253
+9703,flat layered rock slabs,0.2,0,101008,25401
+9703,flat layered rock slabs,0.25,0,85759,25401
+9703,flat layered rock slabs,0.3,0,74320,25401
+9703,flat layered rock slabs,0.35,0,65159,25401
+9703,flat layered rock slabs,0.4,0,59145,25401
+9703,flat layered rock slabs,0.45,0,54077,25401
+9703,flat layered rock slabs,0.5,0,50086,25401
+9703,flat layered rock slabs,0.55,0,45308,25401
+9703,flat layered rock slabs,0.6,0,39363,25401
+9703,flat layered rock slabs,0.65,0,27113,25401
+9703,flat layered rock slabs,0.7,0,11215,25401
+9703,flat layered rock slabs,0.75,0,0,25401
+9703,flat layered rock slabs,0.8,0,0,25401
+9703,flat layered rock slabs,0.85,0,0,25401
+9703,flat layered rock slabs,0.9,0,0,25401
+9703,flat layered rock slabs,0.95,0,0,25401
+9703,soil,0.0,152711,179056,0
+9703,soil,0.05,152711,179056,0
+9703,soil,0.1,152711,179056,0
+9703,soil,0.15,152711,179056,0
+9703,soil,0.2,152711,179056,0
+9703,soil,0.25,152711,179053,0
+9703,soil,0.3,152711,178953,0
+9703,soil,0.35,152711,178583,0
+9703,soil,0.4,152711,177011,0
+9703,soil,0.45,152679,171138,32
+9703,soil,0.5,152312,155355,399
+9703,soil,0.55,149911,119525,2800
+9703,soil,0.6,138804,82454,13907
+9703,soil,0.65,81189,43026,71522
+9703,soil,0.7,6265,2356,146446
+9703,soil,0.75,0,0,152711
+9703,soil,0.8,0,0,152711
+9703,soil,0.85,0,0,152711
+9703,soil,0.9,0,0,152711
+9703,soil,0.95,0,0,152711
+4517,sand,0.0,154013,256975,0
+4517,sand,0.05,154013,256975,0
+4517,sand,0.1,154013,256975,0
+4517,sand,0.15,151185,256975,2828
+4517,sand,0.2,140494,256846,13519
+4517,sand,0.25,121430,255943,32583
+4517,sand,0.3,81721,255326,72292
+4517,sand,0.35,58500,250975,95513
+4517,sand,0.4,40040,239656,113973
+4517,sand,0.45,25825,224344,128188
+4517,sand,0.5,12185,191123,141828
+4517,sand,0.55,4028,168060,149985
+4517,sand,0.6,0,129443,154013
+4517,sand,0.65,0,87892,154013
+4517,sand,0.7,0,45502,154013
+4517,sand,0.75,0,21560,154013
+4517,sand,0.8,0,481,154013
+4517,sand,0.85,0,0,154013
+4517,sand,0.9,0,0,154013
+4517,sand,0.95,0,0,154013
+4517,loose sand,0.0,154013,256975,0
+4517,loose sand,0.05,154013,256975,0
+4517,loose sand,0.1,151638,256975,2375
+4517,loose sand,0.15,126243,256929,27770
+4517,loose sand,0.2,70014,255987,83999
+4517,loose sand,0.25,41767,252588,112246
+4517,loose sand,0.3,8424,237296,145589
+4517,loose sand,0.35,0,170704,154013
+4517,loose sand,0.4,0,59602,154013
+4517,loose sand,0.45,0,17762,154013
+4517,loose sand,0.5,0,2148,154013
+4517,loose sand,0.55,0,42,154013
+4517,loose sand,0.6,0,0,154013
+4517,loose sand,0.65,0,0,154013
+4517,loose sand,0.7,0,0,154013
+4517,loose sand,0.75,0,0,154013
+4517,loose sand,0.8,0,0,154013
+4517,loose sand,0.85,0,0,154013
+4517,loose sand,0.9,0,0,154013
+4517,loose sand,0.95,0,0,154013
+4517,smooth wind-blown sand,0.0,154013,256975,0
+4517,smooth wind-blown sand,0.05,154013,256975,0
+4517,smooth wind-blown sand,0.1,154013,256975,0
+4517,smooth wind-blown sand,0.15,152581,256975,1432
+4517,smooth wind-blown sand,0.2,146407,256975,7606
+4517,smooth wind-blown sand,0.25,133218,256075,20795
+4517,smooth wind-blown sand,0.3,104406,255248,49607
+4517,smooth wind-blown sand,0.35,62921,252758,91092
+4517,smooth wind-blown sand,0.4,32251,225376,121762
+4517,smooth wind-blown sand,0.45,1142,177719,152871
+4517,smooth wind-blown sand,0.5,0,66434,154013
+4517,smooth wind-blown sand,0.55,0,8001,154013
+4517,smooth wind-blown sand,0.6,0,0,154013
+4517,smooth wind-blown sand,0.65,0,0,154013
+4517,smooth wind-blown sand,0.7,0,0,154013
+4517,smooth wind-blown sand,0.75,0,0,154013
+4517,smooth wind-blown sand,0.8,0,0,154013
+4517,smooth wind-blown sand,0.85,0,0,154013
+4517,smooth wind-blown sand,0.9,0,0,154013
+4517,smooth wind-blown sand,0.95,0,0,154013
+4517,sand with rippled ridges,0.0,154013,256975,0
+4517,sand with rippled ridges,0.05,154013,256975,0
+4517,sand with rippled ridges,0.1,154013,256975,0
+4517,sand with rippled ridges,0.15,153863,256975,150
+4517,sand with rippled ridges,0.2,152091,256975,1922
+4517,sand with rippled ridges,0.25,147405,256975,6608
+4517,sand with rippled ridges,0.3,140568,255603,13445
+4517,sand with rippled ridges,0.35,119292,252640,34721
+4517,sand with rippled ridges,0.4,66346,223637,87667
+4517,sand with rippled ridges,0.45,14139,166545,139874
+4517,sand with rippled ridges,0.5,5431,71848,148582
+4517,sand with rippled ridges,0.55,0,2327,154013
+4517,sand with rippled ridges,0.6,0,0,154013
+4517,sand with rippled ridges,0.65,0,0,154013
+4517,sand with rippled ridges,0.7,0,0,154013
+4517,sand with rippled ridges,0.75,0,0,154013
+4517,sand with rippled ridges,0.8,0,0,154013
+4517,sand with rippled ridges,0.85,0,0,154013
+4517,sand with rippled ridges,0.9,0,0,154013
+4517,sand with rippled ridges,0.95,0,0,154013
+4517,bedrock,0.0,247171,163817,0
+4517,bedrock,0.05,247171,163817,0
+4517,bedrock,0.1,247171,163806,0
+4517,bedrock,0.15,247171,161180,0
+4517,bedrock,0.2,247013,145799,158
+4517,bedrock,0.25,234855,73000,12316
+4517,bedrock,0.3,209842,27093,37329
+4517,bedrock,0.35,183084,20070,64087
+4517,bedrock,0.4,149655,16125,97516
+4517,bedrock,0.45,99602,10110,147569
+4517,bedrock,0.5,36708,8150,210463
+4517,bedrock,0.55,1007,5012,246164
+4517,bedrock,0.6,0,1327,247171
+4517,bedrock,0.65,0,0,247171
+4517,bedrock,0.7,0,0,247171
+4517,bedrock,0.75,0,0,247171
+4517,bedrock,0.8,0,0,247171
+4517,bedrock,0.85,0,0,247171
+4517,bedrock,0.9,0,0,247171
+4517,bedrock,0.95,0,0,247171
+4517,flat layered rock slabs,0.0,247171,163817,0
+4517,flat layered rock slabs,0.05,199543,32690,47628
+4517,flat layered rock slabs,0.1,133216,14457,113955
+4517,flat layered rock slabs,0.15,85746,8139,161425
+4517,flat layered rock slabs,0.2,51695,7409,195476
+4517,flat layered rock slabs,0.25,33460,5861,213711
+4517,flat layered rock slabs,0.3,20746,4371,226425
+4517,flat layered rock slabs,0.35,12667,3862,234504
+4517,flat layered rock slabs,0.4,7268,3520,239903
+4517,flat layered rock slabs,0.45,3592,3273,243579
+4517,flat layered rock slabs,0.5,1936,2969,245235
+4517,flat layered rock slabs,0.55,1133,2588,246038
+4517,flat layered rock slabs,0.6,232,2083,246939
+4517,flat layered rock slabs,0.65,0,1256,247171
+4517,flat layered rock slabs,0.7,0,606,247171
+4517,flat layered rock slabs,0.75,0,111,247171
+4517,flat layered rock slabs,0.8,0,0,247171
+4517,flat layered rock slabs,0.85,0,0,247171
+4517,flat layered rock slabs,0.9,0,0,247171
+4517,flat layered rock slabs,0.95,0,0,247171
+4517,soil,0.0,0,410988,0
+4517,soil,0.05,0,410988,0
+4517,soil,0.1,0,405342,0
+4517,soil,0.15,0,321907,0
+4517,soil,0.2,0,229545,0
+4517,soil,0.25,0,77312,0
+4517,soil,0.3,0,3814,0
+4517,soil,0.35,0,0,0
+4517,soil,0.4,0,0,0
+4517,soil,0.45,0,0,0
+4517,soil,0.5,0,0,0
+4517,soil,0.55,0,0,0
+4517,soil,0.6,0,0,0
+4517,soil,0.65,0,0,0
+4517,soil,0.7,0,0,0
+4517,soil,0.75,0,0,0
+4517,soil,0.8,0,0,0
+4517,soil,0.85,0,0,0
+4517,soil,0.9,0,0,0
+4517,soil,0.95,0,0,0
+15760,sand,0.0,442189,83478,0
+15760,sand,0.05,440751,83478,1438
+15760,sand,0.1,262852,73123,179337
+15760,sand,0.15,68793,51011,373396
+15760,sand,0.2,13305,14687,428884
+15760,sand,0.25,3344,4022,438845
+15760,sand,0.3,614,970,441575
+15760,sand,0.35,0,0,442189
+15760,sand,0.4,0,0,442189
+15760,sand,0.45,0,0,442189
+15760,sand,0.5,0,0,442189
+15760,sand,0.55,0,0,442189
+15760,sand,0.6,0,0,442189
+15760,sand,0.65,0,0,442189
+15760,sand,0.7,0,0,442189
+15760,sand,0.75,0,0,442189
+15760,sand,0.8,0,0,442189
+15760,sand,0.85,0,0,442189
+15760,sand,0.9,0,0,442189
+15760,sand,0.95,0,0,442189
+15760,loose sand,0.0,442189,83478,0
+15760,loose sand,0.05,440744,83478,1445
+15760,loose sand,0.1,245506,82592,196683
+15760,loose sand,0.15,12729,52487,429460
+15760,loose sand,0.2,0,11873,442189
+15760,loose sand,0.25,0,611,442189
+15760,loose sand,0.3,0,0,442189
+15760,loose sand,0.35,0,0,442189
+15760,loose sand,0.4,0,0,442189
+15760,loose sand,0.45,0,0,442189
+15760,loose sand,0.5,0,0,442189
+15760,loose sand,0.55,0,0,442189
+15760,loose sand,0.6,0,0,442189
+15760,loose sand,0.65,0,0,442189
+15760,loose sand,0.7,0,0,442189
+15760,loose sand,0.75,0,0,442189
+15760,loose sand,0.8,0,0,442189
+15760,loose sand,0.85,0,0,442189
+15760,loose sand,0.9,0,0,442189
+15760,loose sand,0.95,0,0,442189
+15760,smooth wind-blown sand,0.0,442189,83478,0
+15760,smooth wind-blown sand,0.05,34575,15254,407614
+15760,smooth wind-blown sand,0.1,0,0,442189
+15760,smooth wind-blown sand,0.15,0,0,442189
+15760,smooth wind-blown sand,0.2,0,0,442189
+15760,smooth wind-blown sand,0.25,0,0,442189
+15760,smooth wind-blown sand,0.3,0,0,442189
+15760,smooth wind-blown sand,0.35,0,0,442189
+15760,smooth wind-blown sand,0.4,0,0,442189
+15760,smooth wind-blown sand,0.45,0,0,442189
+15760,smooth wind-blown sand,0.5,0,0,442189
+15760,smooth wind-blown sand,0.55,0,0,442189
+15760,smooth wind-blown sand,0.6,0,0,442189
+15760,smooth wind-blown sand,0.65,0,0,442189
+15760,smooth wind-blown sand,0.7,0,0,442189
+15760,smooth wind-blown sand,0.75,0,0,442189
+15760,smooth wind-blown sand,0.8,0,0,442189
+15760,smooth wind-blown sand,0.85,0,0,442189
+15760,smooth wind-blown sand,0.9,0,0,442189
+15760,smooth wind-blown sand,0.95,0,0,442189
+15760,sand with rippled ridges,0.0,442189,83478,0
+15760,sand with rippled ridges,0.05,442185,83478,4
+15760,sand with rippled ridges,0.1,391306,83475,50883
+15760,sand with rippled ridges,0.15,165944,78001,276245
+15760,sand with rippled ridges,0.2,7545,48390,434644
+15760,sand with rippled ridges,0.25,963,6184,441226
+15760,sand with rippled ridges,0.3,0,0,442189
+15760,sand with rippled ridges,0.35,0,0,442189
+15760,sand with rippled ridges,0.4,0,0,442189
+15760,sand with rippled ridges,0.45,0,0,442189
+15760,sand with rippled ridges,0.5,0,0,442189
+15760,sand with rippled ridges,0.55,0,0,442189
+15760,sand with rippled ridges,0.6,0,0,442189
+15760,sand with rippled ridges,0.65,0,0,442189
+15760,sand with rippled ridges,0.7,0,0,442189
+15760,sand with rippled ridges,0.75,0,0,442189
+15760,sand with rippled ridges,0.8,0,0,442189
+15760,sand with rippled ridges,0.85,0,0,442189
+15760,sand with rippled ridges,0.9,0,0,442189
+15760,sand with rippled ridges,0.95,0,0,442189
+15760,bedrock,0.0,74616,451051,0
+15760,bedrock,0.05,74616,429824,0
+15760,bedrock,0.1,74616,248582,0
+15760,bedrock,0.15,74616,160226,0
+15760,bedrock,0.2,74616,109143,0
+15760,bedrock,0.25,74447,70798,169
+15760,bedrock,0.3,73575,36338,1041
+15760,bedrock,0.35,70259,18879,4357
+15760,bedrock,0.4,64273,10772,10343
+15760,bedrock,0.45,53997,5057,20619
+15760,bedrock,0.5,38571,1633,36045
+15760,bedrock,0.55,24102,17,50514
+15760,bedrock,0.6,9215,0,65401
+15760,bedrock,0.65,5047,0,69569
+15760,bedrock,0.7,519,0,74097
+15760,bedrock,0.75,0,0,74616
+15760,bedrock,0.8,0,0,74616
+15760,bedrock,0.85,0,0,74616
+15760,bedrock,0.9,0,0,74616
+15760,bedrock,0.95,0,0,74616
+15760,flat layered rock slabs,0.0,74616,451051,0
+15760,flat layered rock slabs,0.05,74616,197019,0
+15760,flat layered rock slabs,0.1,74391,80367,225
+15760,flat layered rock slabs,0.15,71572,32681,3044
+15760,flat layered rock slabs,0.2,62835,17092,11781
+15760,flat layered rock slabs,0.25,47805,11786,26811
+15760,flat layered rock slabs,0.3,30339,8707,44277
+15760,flat layered rock slabs,0.35,16032,7359,58584
+15760,flat layered rock slabs,0.4,8123,5106,66493
+15760,flat layered rock slabs,0.45,5878,2343,68738
+15760,flat layered rock slabs,0.5,3335,20,71281
+15760,flat layered rock slabs,0.55,1330,0,73286
+15760,flat layered rock slabs,0.6,0,0,74616
+15760,flat layered rock slabs,0.65,0,0,74616
+15760,flat layered rock slabs,0.7,0,0,74616
+15760,flat layered rock slabs,0.75,0,0,74616
+15760,flat layered rock slabs,0.8,0,0,74616
+15760,flat layered rock slabs,0.85,0,0,74616
+15760,flat layered rock slabs,0.9,0,0,74616
+15760,flat layered rock slabs,0.95,0,0,74616
+15760,soil,0.0,0,525667,0
+15760,soil,0.05,0,486565,0
+15760,soil,0.1,0,175485,0
+15760,soil,0.15,0,60118,0
+15760,soil,0.2,0,10221,0
+15760,soil,0.25,0,3983,0
+15760,soil,0.3,0,35,0
+15760,soil,0.35,0,0,0
+15760,soil,0.4,0,0,0
+15760,soil,0.45,0,0,0
+15760,soil,0.5,0,0,0
+15760,soil,0.55,0,0,0
+15760,soil,0.6,0,0,0
+15760,soil,0.65,0,0,0
+15760,soil,0.7,0,0,0
+15760,soil,0.75,0,0,0
+15760,soil,0.8,0,0,0
+15760,soil,0.85,0,0,0
+15760,soil,0.9,0,0,0
+15760,soil,0.95,0,0,0
+6240,sand,0.0,228569,573419,0
+6240,sand,0.05,227267,573152,1302
+6240,sand,0.1,34660,554174,193909
+6240,sand,0.15,313,375041,228256
+6240,sand,0.2,0,143895,228569
+6240,sand,0.25,0,13124,228569
+6240,sand,0.3,0,27,228569
+6240,sand,0.35,0,0,228569
+6240,sand,0.4,0,0,228569
+6240,sand,0.45,0,0,228569
+6240,sand,0.5,0,0,228569
+6240,sand,0.55,0,0,228569
+6240,sand,0.6,0,0,228569
+6240,sand,0.65,0,0,228569
+6240,sand,0.7,0,0,228569
+6240,sand,0.75,0,0,228569
+6240,sand,0.8,0,0,228569
+6240,sand,0.85,0,0,228569
+6240,sand,0.9,0,0,228569
+6240,sand,0.95,0,0,228569
+6240,loose sand,0.0,228569,573419,0
+6240,loose sand,0.05,228484,573215,85
+6240,loose sand,0.1,180751,571488,47818
+6240,loose sand,0.15,27024,559195,201545
+6240,loose sand,0.2,7510,449834,221059
+6240,loose sand,0.25,1822,310324,226747
+6240,loose sand,0.3,530,174374,228039
+6240,loose sand,0.35,28,81527,228541
+6240,loose sand,0.4,0,37472,228569
+6240,loose sand,0.45,0,14403,228569
+6240,loose sand,0.5,0,194,228569
+6240,loose sand,0.55,0,0,228569
+6240,loose sand,0.6,0,0,228569
+6240,loose sand,0.65,0,0,228569
+6240,loose sand,0.7,0,0,228569
+6240,loose sand,0.75,0,0,228569
+6240,loose sand,0.8,0,0,228569
+6240,loose sand,0.85,0,0,228569
+6240,loose sand,0.9,0,0,228569
+6240,loose sand,0.95,0,0,228569
+6240,smooth wind-blown sand,0.0,228569,573419,0
+6240,smooth wind-blown sand,0.05,228569,573131,0
+6240,smooth wind-blown sand,0.1,223858,570941,4711
+6240,smooth wind-blown sand,0.15,54795,542274,173774
+6240,smooth wind-blown sand,0.2,0,333769,228569
+6240,smooth wind-blown sand,0.25,0,93877,228569
+6240,smooth wind-blown sand,0.3,0,309,228569
+6240,smooth wind-blown sand,0.35,0,0,228569
+6240,smooth wind-blown sand,0.4,0,0,228569
+6240,smooth wind-blown sand,0.45,0,0,228569
+6240,smooth wind-blown sand,0.5,0,0,228569
+6240,smooth wind-blown sand,0.55,0,0,228569
+6240,smooth wind-blown sand,0.6,0,0,228569
+6240,smooth wind-blown sand,0.65,0,0,228569
+6240,smooth wind-blown sand,0.7,0,0,228569
+6240,smooth wind-blown sand,0.75,0,0,228569
+6240,smooth wind-blown sand,0.8,0,0,228569
+6240,smooth wind-blown sand,0.85,0,0,228569
+6240,smooth wind-blown sand,0.9,0,0,228569
+6240,smooth wind-blown sand,0.95,0,0,228569
+6240,sand with rippled ridges,0.0,228569,573419,0
+6240,sand with rippled ridges,0.05,228557,573288,12
+6240,sand with rippled ridges,0.1,206126,565330,22443
+6240,sand with rippled ridges,0.15,11815,478940,216754
+6240,sand with rippled ridges,0.2,0,314613,228569
+6240,sand with rippled ridges,0.25,0,143208,228569
+6240,sand with rippled ridges,0.3,0,52724,228569
+6240,sand with rippled ridges,0.35,0,15083,228569
+6240,sand with rippled ridges,0.4,0,4840,228569
+6240,sand with rippled ridges,0.45,0,125,228569
+6240,sand with rippled ridges,0.5,0,0,228569
+6240,sand with rippled ridges,0.55,0,0,228569
+6240,sand with rippled ridges,0.6,0,0,228569
+6240,sand with rippled ridges,0.65,0,0,228569
+6240,sand with rippled ridges,0.7,0,0,228569
+6240,sand with rippled ridges,0.75,0,0,228569
+6240,sand with rippled ridges,0.8,0,0,228569
+6240,sand with rippled ridges,0.85,0,0,228569
+6240,sand with rippled ridges,0.9,0,0,228569
+6240,sand with rippled ridges,0.95,0,0,228569
+6240,bedrock,0.0,573419,228569,0
+6240,bedrock,0.05,573405,228569,14
+6240,bedrock,0.1,573175,228516,244
+6240,bedrock,0.15,572836,214309,583
+6240,bedrock,0.2,572012,133314,1407
+6240,bedrock,0.25,569623,74735,3796
+6240,bedrock,0.3,563280,44407,10139
+6240,bedrock,0.35,543774,20523,29645
+6240,bedrock,0.4,518619,7532,54800
+6240,bedrock,0.45,481151,1792,92268
+6240,bedrock,0.5,423390,44,150029
+6240,bedrock,0.55,332297,0,241122
+6240,bedrock,0.6,228395,0,345024
+6240,bedrock,0.65,104078,0,469341
+6240,bedrock,0.7,24565,0,548854
+6240,bedrock,0.75,0,0,573419
+6240,bedrock,0.8,0,0,573419
+6240,bedrock,0.85,0,0,573419
+6240,bedrock,0.9,0,0,573419
+6240,bedrock,0.95,0,0,573419
+6240,flat layered rock slabs,0.0,573419,228569,0
+6240,flat layered rock slabs,0.05,573225,228501,194
+6240,flat layered rock slabs,0.1,571771,121133,1648
+6240,flat layered rock slabs,0.15,553496,31256,19923
+6240,flat layered rock slabs,0.2,482320,4896,91099
+6240,flat layered rock slabs,0.25,346267,1161,227152
+6240,flat layered rock slabs,0.3,242403,40,331016
+6240,flat layered rock slabs,0.35,148558,0,424861
+6240,flat layered rock slabs,0.4,79581,0,493838
+6240,flat layered rock slabs,0.45,42814,0,530605
+6240,flat layered rock slabs,0.5,25972,0,547447
+6240,flat layered rock slabs,0.55,16473,0,556946
+6240,flat layered rock slabs,0.6,11069,0,562350
+6240,flat layered rock slabs,0.65,3203,0,570216
+6240,flat layered rock slabs,0.7,0,0,573419
+6240,flat layered rock slabs,0.75,0,0,573419
+6240,flat layered rock slabs,0.8,0,0,573419
+6240,flat layered rock slabs,0.85,0,0,573419
+6240,flat layered rock slabs,0.9,0,0,573419
+6240,flat layered rock slabs,0.95,0,0,573419
+6240,soil,0.0,0,801988,0
+6240,soil,0.05,0,778654,0
+6240,soil,0.1,0,535720,0
+6240,soil,0.15,0,337344,0
+6240,soil,0.2,0,98591,0
+6240,soil,0.25,0,22009,0
+6240,soil,0.3,0,0,0
+6240,soil,0.35,0,0,0
+6240,soil,0.4,0,0,0
+6240,soil,0.45,0,0,0
+6240,soil,0.5,0,0,0
+6240,soil,0.55,0,0,0
+6240,soil,0.6,0,0,0
+6240,soil,0.65,0,0,0
+6240,soil,0.7,0,0,0
+6240,soil,0.75,0,0,0
+6240,soil,0.8,0,0,0
+6240,soil,0.85,0,0,0
+6240,soil,0.9,0,0,0
+6240,soil,0.95,0,0,0
+17926,sand,0.0,394053,0,0
+17926,sand,0.05,42014,0,352039
+17926,sand,0.1,14263,0,379790
+17926,sand,0.15,11460,0,382593
+17926,sand,0.2,35,0,394018
+17926,sand,0.25,0,0,394053
+17926,sand,0.3,0,0,394053
+17926,sand,0.35,0,0,394053
+17926,sand,0.4,0,0,394053
+17926,sand,0.45,0,0,394053
+17926,sand,0.5,0,0,394053
+17926,sand,0.55,0,0,394053
+17926,sand,0.6,0,0,394053
+17926,sand,0.65,0,0,394053
+17926,sand,0.7,0,0,394053
+17926,sand,0.75,0,0,394053
+17926,sand,0.8,0,0,394053
+17926,sand,0.85,0,0,394053
+17926,sand,0.9,0,0,394053
+17926,sand,0.95,0,0,394053
+17926,loose sand,0.0,394053,0,0
+17926,loose sand,0.05,13935,0,380118
+17926,loose sand,0.1,1728,0,392325
+17926,loose sand,0.15,0,0,394053
+17926,loose sand,0.2,0,0,394053
+17926,loose sand,0.25,0,0,394053
+17926,loose sand,0.3,0,0,394053
+17926,loose sand,0.35,0,0,394053
+17926,loose sand,0.4,0,0,394053
+17926,loose sand,0.45,0,0,394053
+17926,loose sand,0.5,0,0,394053
+17926,loose sand,0.55,0,0,394053
+17926,loose sand,0.6,0,0,394053
+17926,loose sand,0.65,0,0,394053
+17926,loose sand,0.7,0,0,394053
+17926,loose sand,0.75,0,0,394053
+17926,loose sand,0.8,0,0,394053
+17926,loose sand,0.85,0,0,394053
+17926,loose sand,0.9,0,0,394053
+17926,loose sand,0.95,0,0,394053
+17926,smooth wind-blown sand,0.0,394053,0,0
+17926,smooth wind-blown sand,0.05,0,0,394053
+17926,smooth wind-blown sand,0.1,0,0,394053
+17926,smooth wind-blown sand,0.15,0,0,394053
+17926,smooth wind-blown sand,0.2,0,0,394053
+17926,smooth wind-blown sand,0.25,0,0,394053
+17926,smooth wind-blown sand,0.3,0,0,394053
+17926,smooth wind-blown sand,0.35,0,0,394053
+17926,smooth wind-blown sand,0.4,0,0,394053
+17926,smooth wind-blown sand,0.45,0,0,394053
+17926,smooth wind-blown sand,0.5,0,0,394053
+17926,smooth wind-blown sand,0.55,0,0,394053
+17926,smooth wind-blown sand,0.6,0,0,394053
+17926,smooth wind-blown sand,0.65,0,0,394053
+17926,smooth wind-blown sand,0.7,0,0,394053
+17926,smooth wind-blown sand,0.75,0,0,394053
+17926,smooth wind-blown sand,0.8,0,0,394053
+17926,smooth wind-blown sand,0.85,0,0,394053
+17926,smooth wind-blown sand,0.9,0,0,394053
+17926,smooth wind-blown sand,0.95,0,0,394053
+17926,sand with rippled ridges,0.0,394053,0,0
+17926,sand with rippled ridges,0.05,9251,0,384802
+17926,sand with rippled ridges,0.1,0,0,394053
+17926,sand with rippled ridges,0.15,0,0,394053
+17926,sand with rippled ridges,0.2,0,0,394053
+17926,sand with rippled ridges,0.25,0,0,394053
+17926,sand with rippled ridges,0.3,0,0,394053
+17926,sand with rippled ridges,0.35,0,0,394053
+17926,sand with rippled ridges,0.4,0,0,394053
+17926,sand with rippled ridges,0.45,0,0,394053
+17926,sand with rippled ridges,0.5,0,0,394053
+17926,sand with rippled ridges,0.55,0,0,394053
+17926,sand with rippled ridges,0.6,0,0,394053
+17926,sand with rippled ridges,0.65,0,0,394053
+17926,sand with rippled ridges,0.7,0,0,394053
+17926,sand with rippled ridges,0.75,0,0,394053
+17926,sand with rippled ridges,0.8,0,0,394053
+17926,sand with rippled ridges,0.85,0,0,394053
+17926,sand with rippled ridges,0.9,0,0,394053
+17926,sand with rippled ridges,0.95,0,0,394053
+17926,bedrock,0.0,0,394053,0
+17926,bedrock,0.05,0,60635,0
+17926,bedrock,0.1,0,48671,0
+17926,bedrock,0.15,0,46315,0
+17926,bedrock,0.2,0,44217,0
+17926,bedrock,0.25,0,38009,0
+17926,bedrock,0.3,0,15792,0
+17926,bedrock,0.35,0,13030,0
+17926,bedrock,0.4,0,12669,0
+17926,bedrock,0.45,0,12199,0
+17926,bedrock,0.5,0,11526,0
+17926,bedrock,0.55,0,10397,0
+17926,bedrock,0.6,0,4826,0
+17926,bedrock,0.65,0,0,0
+17926,bedrock,0.7,0,0,0
+17926,bedrock,0.75,0,0,0
+17926,bedrock,0.8,0,0,0
+17926,bedrock,0.85,0,0,0
+17926,bedrock,0.9,0,0,0
+17926,bedrock,0.95,0,0,0
+17926,flat layered rock slabs,0.0,0,394053,0
+17926,flat layered rock slabs,0.05,0,48846,0
+17926,flat layered rock slabs,0.1,0,32866,0
+17926,flat layered rock slabs,0.15,0,14807,0
+17926,flat layered rock slabs,0.2,0,14335,0
+17926,flat layered rock slabs,0.25,0,13950,0
+17926,flat layered rock slabs,0.3,0,13654,0
+17926,flat layered rock slabs,0.35,0,13386,0
+17926,flat layered rock slabs,0.4,0,13143,0
+17926,flat layered rock slabs,0.45,0,12904,0
+17926,flat layered rock slabs,0.5,0,12666,0
+17926,flat layered rock slabs,0.55,0,12411,0
+17926,flat layered rock slabs,0.6,0,12066,0
+17926,flat layered rock slabs,0.65,0,11490,0
+17926,flat layered rock slabs,0.7,0,9941,0
+17926,flat layered rock slabs,0.75,0,4516,0
+17926,flat layered rock slabs,0.8,0,0,0
+17926,flat layered rock slabs,0.85,0,0,0
+17926,flat layered rock slabs,0.9,0,0,0
+17926,flat layered rock slabs,0.95,0,0,0
+17926,soil,0.0,0,394053,0
+17926,soil,0.05,0,49435,0
+17926,soil,0.1,0,38037,0
+17926,soil,0.15,0,15311,0
+17926,soil,0.2,0,14324,0
+17926,soil,0.25,0,13864,0
+17926,soil,0.3,0,13501,0
+17926,soil,0.35,0,13018,0
+17926,soil,0.4,0,11813,0
+17926,soil,0.45,0,7992,0
+17926,soil,0.5,0,833,0
+17926,soil,0.55,0,57,0
+17926,soil,0.6,0,0,0
+17926,soil,0.65,0,0,0
+17926,soil,0.7,0,0,0
+17926,soil,0.75,0,0,0
+17926,soil,0.8,0,0,0
+17926,soil,0.85,0,0,0
+17926,soil,0.9,0,0,0
+17926,soil,0.95,0,0,0
+10056,sand,0.0,100186,127391,0
+10056,sand,0.05,63000,127391,37186
+10056,sand,0.1,42219,79740,57967
+10056,sand,0.15,11795,1953,88391
+10056,sand,0.2,1370,0,98816
+10056,sand,0.25,1,0,100185
+10056,sand,0.3,0,0,100186
+10056,sand,0.35,0,0,100186
+10056,sand,0.4,0,0,100186
+10056,sand,0.45,0,0,100186
+10056,sand,0.5,0,0,100186
+10056,sand,0.55,0,0,100186
+10056,sand,0.6,0,0,100186
+10056,sand,0.65,0,0,100186
+10056,sand,0.7,0,0,100186
+10056,sand,0.75,0,0,100186
+10056,sand,0.8,0,0,100186
+10056,sand,0.85,0,0,100186
+10056,sand,0.9,0,0,100186
+10056,sand,0.95,0,0,100186
+10056,loose sand,0.0,100186,127391,0
+10056,loose sand,0.05,17832,117991,82354
+10056,loose sand,0.1,871,41480,99315
+10056,loose sand,0.15,0,911,100186
+10056,loose sand,0.2,0,0,100186
+10056,loose sand,0.25,0,0,100186
+10056,loose sand,0.3,0,0,100186
+10056,loose sand,0.35,0,0,100186
+10056,loose sand,0.4,0,0,100186
+10056,loose sand,0.45,0,0,100186
+10056,loose sand,0.5,0,0,100186
+10056,loose sand,0.55,0,0,100186
+10056,loose sand,0.6,0,0,100186
+10056,loose sand,0.65,0,0,100186
+10056,loose sand,0.7,0,0,100186
+10056,loose sand,0.75,0,0,100186
+10056,loose sand,0.8,0,0,100186
+10056,loose sand,0.85,0,0,100186
+10056,loose sand,0.9,0,0,100186
+10056,loose sand,0.95,0,0,100186
+10056,smooth wind-blown sand,0.0,100186,127391,0
+10056,smooth wind-blown sand,0.05,695,46210,99491
+10056,smooth wind-blown sand,0.1,0,0,100186
+10056,smooth wind-blown sand,0.15,0,0,100186
+10056,smooth wind-blown sand,0.2,0,0,100186
+10056,smooth wind-blown sand,0.25,0,0,100186
+10056,smooth wind-blown sand,0.3,0,0,100186
+10056,smooth wind-blown sand,0.35,0,0,100186
+10056,smooth wind-blown sand,0.4,0,0,100186
+10056,smooth wind-blown sand,0.45,0,0,100186
+10056,smooth wind-blown sand,0.5,0,0,100186
+10056,smooth wind-blown sand,0.55,0,0,100186
+10056,smooth wind-blown sand,0.6,0,0,100186
+10056,smooth wind-blown sand,0.65,0,0,100186
+10056,smooth wind-blown sand,0.7,0,0,100186
+10056,smooth wind-blown sand,0.75,0,0,100186
+10056,smooth wind-blown sand,0.8,0,0,100186
+10056,smooth wind-blown sand,0.85,0,0,100186
+10056,smooth wind-blown sand,0.9,0,0,100186
+10056,smooth wind-blown sand,0.95,0,0,100186
+10056,sand with rippled ridges,0.0,100186,127391,0
+10056,sand with rippled ridges,0.05,0,807,100186
+10056,sand with rippled ridges,0.1,0,0,100186
+10056,sand with rippled ridges,0.15,0,0,100186
+10056,sand with rippled ridges,0.2,0,0,100186
+10056,sand with rippled ridges,0.25,0,0,100186
+10056,sand with rippled ridges,0.3,0,0,100186
+10056,sand with rippled ridges,0.35,0,0,100186
+10056,sand with rippled ridges,0.4,0,0,100186
+10056,sand with rippled ridges,0.45,0,0,100186
+10056,sand with rippled ridges,0.5,0,0,100186
+10056,sand with rippled ridges,0.55,0,0,100186
+10056,sand with rippled ridges,0.6,0,0,100186
+10056,sand with rippled ridges,0.65,0,0,100186
+10056,sand with rippled ridges,0.7,0,0,100186
+10056,sand with rippled ridges,0.75,0,0,100186
+10056,sand with rippled ridges,0.8,0,0,100186
+10056,sand with rippled ridges,0.85,0,0,100186
+10056,sand with rippled ridges,0.9,0,0,100186
+10056,sand with rippled ridges,0.95,0,0,100186
+10056,bedrock,0.0,127391,100186,0
+10056,bedrock,0.05,127391,100184,0
+10056,bedrock,0.1,126575,82327,816
+10056,bedrock,0.15,120725,57920,6666
+10056,bedrock,0.2,96089,47348,31302
+10056,bedrock,0.25,48902,17194,78489
+10056,bedrock,0.3,11979,8159,115412
+10056,bedrock,0.35,2417,3548,124974
+10056,bedrock,0.4,0,235,127391
+10056,bedrock,0.45,0,0,127391
+10056,bedrock,0.5,0,0,127391
+10056,bedrock,0.55,0,0,127391
+10056,bedrock,0.6,0,0,127391
+10056,bedrock,0.65,0,0,127391
+10056,bedrock,0.7,0,0,127391
+10056,bedrock,0.75,0,0,127391
+10056,bedrock,0.8,0,0,127391
+10056,bedrock,0.85,0,0,127391
+10056,bedrock,0.9,0,0,127391
+10056,bedrock,0.95,0,0,127391
+10056,flat layered rock slabs,0.0,127391,100186,0
+10056,flat layered rock slabs,0.05,113599,47993,13792
+10056,flat layered rock slabs,0.1,75045,7664,52346
+10056,flat layered rock slabs,0.15,37533,700,89858
+10056,flat layered rock slabs,0.2,16952,0,110439
+10056,flat layered rock slabs,0.25,6741,0,120650
+10056,flat layered rock slabs,0.3,3323,0,124068
+10056,flat layered rock slabs,0.35,989,0,126402
+10056,flat layered rock slabs,0.4,18,0,127373
+10056,flat layered rock slabs,0.45,0,0,127391
+10056,flat layered rock slabs,0.5,0,0,127391
+10056,flat layered rock slabs,0.55,0,0,127391
+10056,flat layered rock slabs,0.6,0,0,127391
+10056,flat layered rock slabs,0.65,0,0,127391
+10056,flat layered rock slabs,0.7,0,0,127391
+10056,flat layered rock slabs,0.75,0,0,127391
+10056,flat layered rock slabs,0.8,0,0,127391
+10056,flat layered rock slabs,0.85,0,0,127391
+10056,flat layered rock slabs,0.9,0,0,127391
+10056,flat layered rock slabs,0.95,0,0,127391
+10056,soil,0.0,0,227577,0
+10056,soil,0.05,0,83883,0
+10056,soil,0.1,0,841,0
+10056,soil,0.15,0,0,0
+10056,soil,0.2,0,0,0
+10056,soil,0.25,0,0,0
+10056,soil,0.3,0,0,0
+10056,soil,0.35,0,0,0
+10056,soil,0.4,0,0,0
+10056,soil,0.45,0,0,0
+10056,soil,0.5,0,0,0
+10056,soil,0.55,0,0,0
+10056,soil,0.6,0,0,0
+10056,soil,0.65,0,0,0
+10056,soil,0.7,0,0,0
+10056,soil,0.75,0,0,0
+10056,soil,0.8,0,0,0
+10056,soil,0.85,0,0,0
+10056,soil,0.9,0,0,0
+10056,soil,0.95,0,0,0
+11485,sand,0.0,294160,0,0
+11485,sand,0.05,294160,0,0
+11485,sand,0.1,294160,0,0
+11485,sand,0.15,294160,0,0
+11485,sand,0.2,294160,0,0
+11485,sand,0.25,294160,0,0
+11485,sand,0.3,294160,0,0
+11485,sand,0.35,294084,0,76
+11485,sand,0.4,293092,0,1068
+11485,sand,0.45,289414,0,4746
+11485,sand,0.5,278611,0,15549
+11485,sand,0.55,259323,0,34837
+11485,sand,0.6,246874,0,47286
+11485,sand,0.65,232949,0,61211
+11485,sand,0.7,206797,0,87363
+11485,sand,0.75,169977,0,124183
+11485,sand,0.8,123389,0,170771
+11485,sand,0.85,3442,0,290718
+11485,sand,0.9,0,0,294160
+11485,sand,0.95,0,0,294160
+11485,loose sand,0.0,294160,0,0
+11485,loose sand,0.05,294160,0,0
+11485,loose sand,0.1,294160,0,0
+11485,loose sand,0.15,294160,0,0
+11485,loose sand,0.2,294160,0,0
+11485,loose sand,0.25,293942,0,218
+11485,loose sand,0.3,289454,0,4706
+11485,loose sand,0.35,272189,0,21971
+11485,loose sand,0.4,245667,0,48493
+11485,loose sand,0.45,205767,0,88393
+11485,loose sand,0.5,164952,0,129208
+11485,loose sand,0.55,131435,0,162725
+11485,loose sand,0.6,85251,0,208909
+11485,loose sand,0.65,17485,0,276675
+11485,loose sand,0.7,0,0,294160
+11485,loose sand,0.75,0,0,294160
+11485,loose sand,0.8,0,0,294160
+11485,loose sand,0.85,0,0,294160
+11485,loose sand,0.9,0,0,294160
+11485,loose sand,0.95,0,0,294160
+11485,smooth wind-blown sand,0.0,294160,0,0
+11485,smooth wind-blown sand,0.05,294160,0,0
+11485,smooth wind-blown sand,0.1,294157,0,3
+11485,smooth wind-blown sand,0.15,272243,0,21917
+11485,smooth wind-blown sand,0.2,226344,0,67816
+11485,smooth wind-blown sand,0.25,215534,0,78626
+11485,smooth wind-blown sand,0.3,190002,0,104158
+11485,smooth wind-blown sand,0.35,130801,0,163359
+11485,smooth wind-blown sand,0.4,77701,0,216459
+11485,smooth wind-blown sand,0.45,30908,0,263252
+11485,smooth wind-blown sand,0.5,18694,0,275466
+11485,smooth wind-blown sand,0.55,413,0,293747
+11485,smooth wind-blown sand,0.6,0,0,294160
+11485,smooth wind-blown sand,0.65,0,0,294160
+11485,smooth wind-blown sand,0.7,0,0,294160
+11485,smooth wind-blown sand,0.75,0,0,294160
+11485,smooth wind-blown sand,0.8,0,0,294160
+11485,smooth wind-blown sand,0.85,0,0,294160
+11485,smooth wind-blown sand,0.9,0,0,294160
+11485,smooth wind-blown sand,0.95,0,0,294160
+11485,sand with rippled ridges,0.0,294160,0,0
+11485,sand with rippled ridges,0.05,294160,0,0
+11485,sand with rippled ridges,0.1,294160,0,0
+11485,sand with rippled ridges,0.15,293815,0,345
+11485,sand with rippled ridges,0.2,275190,0,18970
+11485,sand with rippled ridges,0.25,205648,0,88512
+11485,sand with rippled ridges,0.3,143724,0,150436
+11485,sand with rippled ridges,0.35,88618,0,205542
+11485,sand with rippled ridges,0.4,62591,0,231569
+11485,sand with rippled ridges,0.45,29003,0,265157
+11485,sand with rippled ridges,0.5,2260,0,291900
+11485,sand with rippled ridges,0.55,502,0,293658
+11485,sand with rippled ridges,0.6,0,0,294160
+11485,sand with rippled ridges,0.65,0,0,294160
+11485,sand with rippled ridges,0.7,0,0,294160
+11485,sand with rippled ridges,0.75,0,0,294160
+11485,sand with rippled ridges,0.8,0,0,294160
+11485,sand with rippled ridges,0.85,0,0,294160
+11485,sand with rippled ridges,0.9,0,0,294160
+11485,sand with rippled ridges,0.95,0,0,294160
+11485,bedrock,0.0,0,294160,0
+11485,bedrock,0.05,0,294160,0
+11485,bedrock,0.1,0,294160,0
+11485,bedrock,0.15,0,270795,0
+11485,bedrock,0.2,0,224004,0
+11485,bedrock,0.25,0,205976,0
+11485,bedrock,0.3,0,178252,0
+11485,bedrock,0.35,0,155095,0
+11485,bedrock,0.4,0,139720,0
+11485,bedrock,0.45,0,131322,0
+11485,bedrock,0.5,0,126292,0
+11485,bedrock,0.55,0,111005,0
+11485,bedrock,0.6,0,78930,0
+11485,bedrock,0.65,0,9694,0
+11485,bedrock,0.7,0,264,0
+11485,bedrock,0.75,0,7,0
+11485,bedrock,0.8,0,0,0
+11485,bedrock,0.85,0,0,0
+11485,bedrock,0.9,0,0,0
+11485,bedrock,0.95,0,0,0
+11485,flat layered rock slabs,0.0,0,294160,0
+11485,flat layered rock slabs,0.05,0,232055,0
+11485,flat layered rock slabs,0.1,0,172051,0
+11485,flat layered rock slabs,0.15,0,147193,0
+11485,flat layered rock slabs,0.2,0,137192,0
+11485,flat layered rock slabs,0.25,0,127766,0
+11485,flat layered rock slabs,0.3,0,113185,0
+11485,flat layered rock slabs,0.35,0,89647,0
+11485,flat layered rock slabs,0.4,0,66967,0
+11485,flat layered rock slabs,0.45,0,43331,0
+11485,flat layered rock slabs,0.5,0,29649,0
+11485,flat layered rock slabs,0.55,0,11763,0
+11485,flat layered rock slabs,0.6,0,1752,0
+11485,flat layered rock slabs,0.65,0,223,0
+11485,flat layered rock slabs,0.7,0,16,0
+11485,flat layered rock slabs,0.75,0,0,0
+11485,flat layered rock slabs,0.8,0,0,0
+11485,flat layered rock slabs,0.85,0,0,0
+11485,flat layered rock slabs,0.9,0,0,0
+11485,flat layered rock slabs,0.95,0,0,0
+11485,soil,0.0,0,294160,0
+11485,soil,0.05,0,294160,0
+11485,soil,0.1,0,294160,0
+11485,soil,0.15,0,292942,0
+11485,soil,0.2,0,283817,0
+11485,soil,0.25,0,243425,0
+11485,soil,0.3,0,187502,0
+11485,soil,0.35,0,111442,0
+11485,soil,0.4,0,52962,0
+11485,soil,0.45,0,2840,0
+11485,soil,0.5,0,0,0
+11485,soil,0.55,0,0,0
+11485,soil,0.6,0,0,0
+11485,soil,0.65,0,0,0
+11485,soil,0.7,0,0,0
+11485,soil,0.75,0,0,0
+11485,soil,0.8,0,0,0
+11485,soil,0.85,0,0,0
+11485,soil,0.9,0,0,0
+11485,soil,0.95,0,0,0
+12957,sand,0.0,142135,561777,0
+12957,sand,0.05,142135,561777,0
+12957,sand,0.1,142135,561730,0
+12957,sand,0.15,142135,560358,0
+12957,sand,0.2,142135,556044,0
+12957,sand,0.25,142135,547778,0
+12957,sand,0.3,142135,537303,0
+12957,sand,0.35,142135,523452,0
+12957,sand,0.4,142135,506899,0
+12957,sand,0.45,142135,488596,0
+12957,sand,0.5,142135,473948,0
+12957,sand,0.55,142132,437192,3
+12957,sand,0.6,142021,384450,114
+12957,sand,0.65,136709,312141,5426
+12957,sand,0.7,115029,281353,27106
+12957,sand,0.75,94180,254239,47955
+12957,sand,0.8,66750,207097,75385
+12957,sand,0.85,50582,124027,91553
+12957,sand,0.9,0,0,142135
+12957,sand,0.95,0,0,142135
+12957,loose sand,0.0,142135,561777,0
+12957,loose sand,0.05,142135,561777,0
+12957,loose sand,0.1,142135,561777,0
+12957,loose sand,0.15,142135,559064,0
+12957,loose sand,0.2,142135,552847,0
+12957,loose sand,0.25,142135,534354,0
+12957,loose sand,0.3,142135,493225,0
+12957,loose sand,0.35,141122,438989,1013
+12957,loose sand,0.4,127488,331212,14647
+12957,loose sand,0.45,98928,276639,43207
+12957,loose sand,0.5,67646,237937,74489
+12957,loose sand,0.55,55757,186054,86378
+12957,loose sand,0.6,54642,134890,87493
+12957,loose sand,0.65,42509,74575,99626
+12957,loose sand,0.7,3867,15682,138268
+12957,loose sand,0.75,0,0,142135
+12957,loose sand,0.8,0,0,142135
+12957,loose sand,0.85,0,0,142135
+12957,loose sand,0.9,0,0,142135
+12957,loose sand,0.95,0,0,142135
+12957,smooth wind-blown sand,0.0,142135,561777,0
+12957,smooth wind-blown sand,0.05,142135,561777,0
+12957,smooth wind-blown sand,0.1,142135,561777,0
+12957,smooth wind-blown sand,0.15,142135,559245,0
+12957,smooth wind-blown sand,0.2,142135,553478,0
+12957,smooth wind-blown sand,0.25,142135,538231,0
+12957,smooth wind-blown sand,0.3,142135,512526,0
+12957,smooth wind-blown sand,0.35,142135,477535,0
+12957,smooth wind-blown sand,0.4,142134,439594,1
+12957,smooth wind-blown sand,0.45,135581,387511,6554
+12957,smooth wind-blown sand,0.5,123168,313916,18967
+12957,smooth wind-blown sand,0.55,101268,268240,40867
+12957,smooth wind-blown sand,0.6,80602,240383,61533
+12957,smooth wind-blown sand,0.65,58876,207299,83259
+12957,smooth wind-blown sand,0.7,53608,127844,88527
+12957,smooth wind-blown sand,0.75,5476,5743,136659
+12957,smooth wind-blown sand,0.8,0,0,142135
+12957,smooth wind-blown sand,0.85,0,0,142135
+12957,smooth wind-blown sand,0.9,0,0,142135
+12957,smooth wind-blown sand,0.95,0,0,142135
+12957,sand with rippled ridges,0.0,142135,561777,0
+12957,sand with rippled ridges,0.05,142135,561777,0
+12957,sand with rippled ridges,0.1,142135,561777,0
+12957,sand with rippled ridges,0.15,142135,561391,0
+12957,sand with rippled ridges,0.2,142135,558002,0
+12957,sand with rippled ridges,0.25,142135,552525,0
+12957,sand with rippled ridges,0.3,142135,537563,0
+12957,sand with rippled ridges,0.35,142135,503664,0
+12957,sand with rippled ridges,0.4,140829,447179,1306
+12957,sand with rippled ridges,0.45,126480,335820,15655
+12957,sand with rippled ridges,0.5,89171,258166,52964
+12957,sand with rippled ridges,0.55,60678,210311,81457
+12957,sand with rippled ridges,0.6,54642,151987,87493
+12957,sand with rippled ridges,0.65,27813,23858,114322
+12957,sand with rippled ridges,0.7,0,0,142135
+12957,sand with rippled ridges,0.75,0,0,142135
+12957,sand with rippled ridges,0.8,0,0,142135
+12957,sand with rippled ridges,0.85,0,0,142135
+12957,sand with rippled ridges,0.9,0,0,142135
+12957,sand with rippled ridges,0.95,0,0,142135
+12957,bedrock,0.0,561777,142135,0
+12957,bedrock,0.05,561777,142135,0
+12957,bedrock,0.1,561777,142135,0
+12957,bedrock,0.15,561042,142135,735
+12957,bedrock,0.2,557123,142135,4654
+12957,bedrock,0.25,550505,141325,11272
+12957,bedrock,0.3,514544,133639,47233
+12957,bedrock,0.35,463480,114894,98297
+12957,bedrock,0.4,388435,83190,173342
+12957,bedrock,0.45,291324,62846,270453
+12957,bedrock,0.5,188161,35851,373616
+12957,bedrock,0.55,110214,10806,451563
+12957,bedrock,0.6,4083,0,557694
+12957,bedrock,0.65,0,0,561777
+12957,bedrock,0.7,0,0,561777
+12957,bedrock,0.75,0,0,561777
+12957,bedrock,0.8,0,0,561777
+12957,bedrock,0.85,0,0,561777
+12957,bedrock,0.9,0,0,561777
+12957,bedrock,0.95,0,0,561777
+12957,flat layered rock slabs,0.0,561777,142135,0
+12957,flat layered rock slabs,0.05,561777,142135,0
+12957,flat layered rock slabs,0.1,561240,142135,537
+12957,flat layered rock slabs,0.15,555866,135557,5911
+12957,flat layered rock slabs,0.2,524643,109067,37134
+12957,flat layered rock slabs,0.25,406874,72659,154903
+12957,flat layered rock slabs,0.3,255460,47661,306317
+12957,flat layered rock slabs,0.35,106659,9662,455118
+12957,flat layered rock slabs,0.4,12944,110,548833
+12957,flat layered rock slabs,0.45,133,0,561644
+12957,flat layered rock slabs,0.5,0,0,561777
+12957,flat layered rock slabs,0.55,0,0,561777
+12957,flat layered rock slabs,0.6,0,0,561777
+12957,flat layered rock slabs,0.65,0,0,561777
+12957,flat layered rock slabs,0.7,0,0,561777
+12957,flat layered rock slabs,0.75,0,0,561777
+12957,flat layered rock slabs,0.8,0,0,561777
+12957,flat layered rock slabs,0.85,0,0,561777
+12957,flat layered rock slabs,0.9,0,0,561777
+12957,flat layered rock slabs,0.95,0,0,561777
+12957,soil,0.0,0,703912,0
+12957,soil,0.05,0,703912,0
+12957,soil,0.1,0,703912,0
+12957,soil,0.15,0,702195,0
+12957,soil,0.2,0,697128,0
+12957,soil,0.25,0,683732,0
+12957,soil,0.3,0,638038,0
+12957,soil,0.35,0,562912,0
+12957,soil,0.4,0,411146,0
+12957,soil,0.45,0,293330,0
+12957,soil,0.5,0,211154,0
+12957,soil,0.55,0,154755,0
+12957,soil,0.6,0,69181,0
+12957,soil,0.65,0,144,0
+12957,soil,0.7,0,0,0
+12957,soil,0.75,0,0,0
+12957,soil,0.8,0,0,0
+12957,soil,0.85,0,0,0
+12957,soil,0.9,0,0,0
+12957,soil,0.95,0,0,0
+11277,sand,0.0,147133,585052,0
+11277,sand,0.05,147133,585052,0
+11277,sand,0.1,147125,584829,8
+11277,sand,0.15,146150,579924,983
+11277,sand,0.2,140625,496119,6508
+11277,sand,0.25,117818,327897,29315
+11277,sand,0.3,78859,244010,68274
+11277,sand,0.35,74572,181513,72561
+11277,sand,0.4,54531,132614,92602
+11277,sand,0.45,12158,104709,134975
+11277,sand,0.5,397,69245,146736
+11277,sand,0.55,0,24543,147133
+11277,sand,0.6,0,3524,147133
+11277,sand,0.65,0,0,147133
+11277,sand,0.7,0,0,147133
+11277,sand,0.75,0,0,147133
+11277,sand,0.8,0,0,147133
+11277,sand,0.85,0,0,147133
+11277,sand,0.9,0,0,147133
+11277,sand,0.95,0,0,147133
+11277,loose sand,0.0,147133,585052,0
+11277,loose sand,0.05,147133,585052,0
+11277,loose sand,0.1,147038,585047,95
+11277,loose sand,0.15,144888,584276,2245
+11277,loose sand,0.2,131687,573309,15446
+11277,loose sand,0.25,62900,355600,84233
+11277,loose sand,0.3,289,103082,146844
+11277,loose sand,0.35,0,12971,147133
+11277,loose sand,0.4,0,0,147133
+11277,loose sand,0.45,0,0,147133
+11277,loose sand,0.5,0,0,147133
+11277,loose sand,0.55,0,0,147133
+11277,loose sand,0.6,0,0,147133
+11277,loose sand,0.65,0,0,147133
+11277,loose sand,0.7,0,0,147133
+11277,loose sand,0.75,0,0,147133
+11277,loose sand,0.8,0,0,147133
+11277,loose sand,0.85,0,0,147133
+11277,loose sand,0.9,0,0,147133
+11277,loose sand,0.95,0,0,147133
+11277,smooth wind-blown sand,0.0,147133,585052,0
+11277,smooth wind-blown sand,0.05,147133,585052,0
+11277,smooth wind-blown sand,0.1,147133,585051,0
+11277,smooth wind-blown sand,0.15,147048,584200,85
+11277,smooth wind-blown sand,0.2,146434,578791,699
+11277,smooth wind-blown sand,0.25,143297,551369,3836
+11277,smooth wind-blown sand,0.3,126123,449307,21010
+11277,smooth wind-blown sand,0.35,84272,278324,62861
+11277,smooth wind-blown sand,0.4,73996,197093,73137
+11277,smooth wind-blown sand,0.45,48440,140725,98693
+11277,smooth wind-blown sand,0.5,1577,78219,145556
+11277,smooth wind-blown sand,0.55,0,7923,147133
+11277,smooth wind-blown sand,0.6,0,0,147133
+11277,smooth wind-blown sand,0.65,0,0,147133
+11277,smooth wind-blown sand,0.7,0,0,147133
+11277,smooth wind-blown sand,0.75,0,0,147133
+11277,smooth wind-blown sand,0.8,0,0,147133
+11277,smooth wind-blown sand,0.85,0,0,147133
+11277,smooth wind-blown sand,0.9,0,0,147133
+11277,smooth wind-blown sand,0.95,0,0,147133
+11277,sand with rippled ridges,0.0,147133,585052,0
+11277,sand with rippled ridges,0.05,147133,585052,0
+11277,sand with rippled ridges,0.1,147133,585052,0
+11277,sand with rippled ridges,0.15,147133,585051,0
+11277,sand with rippled ridges,0.2,147024,585001,109
+11277,sand with rippled ridges,0.25,146636,583592,497
+11277,sand with rippled ridges,0.3,144973,580128,2160
+11277,sand with rippled ridges,0.35,140642,569388,6491
+11277,sand with rippled ridges,0.4,118128,524387,29005
+11277,sand with rippled ridges,0.45,68371,382699,78762
+11277,sand with rippled ridges,0.5,17708,89654,129425
+11277,sand with rippled ridges,0.55,99,1540,147034
+11277,sand with rippled ridges,0.6,0,0,147133
+11277,sand with rippled ridges,0.65,0,0,147133
+11277,sand with rippled ridges,0.7,0,0,147133
+11277,sand with rippled ridges,0.75,0,0,147133
+11277,sand with rippled ridges,0.8,0,0,147133
+11277,sand with rippled ridges,0.85,0,0,147133
+11277,sand with rippled ridges,0.9,0,0,147133
+11277,sand with rippled ridges,0.95,0,0,147133
+11277,bedrock,0.0,585052,147133,0
+11277,bedrock,0.05,585052,147133,0
+11277,bedrock,0.1,585052,147133,0
+11277,bedrock,0.15,585052,146881,0
+11277,bedrock,0.2,581854,144645,3198
+11277,bedrock,0.25,565114,134203,19938
+11277,bedrock,0.3,528039,102604,57013
+11277,bedrock,0.35,453225,51651,131827
+11277,bedrock,0.4,335302,19949,249750
+11277,bedrock,0.45,230102,6122,354950
+11277,bedrock,0.5,151542,853,433510
+11277,bedrock,0.55,103206,0,481846
+11277,bedrock,0.6,70934,0,514118
+11277,bedrock,0.65,37482,0,547570
+11277,bedrock,0.7,3222,0,581830
+11277,bedrock,0.75,0,0,585052
+11277,bedrock,0.8,0,0,585052
+11277,bedrock,0.85,0,0,585052
+11277,bedrock,0.9,0,0,585052
+11277,bedrock,0.95,0,0,585052
+11277,flat layered rock slabs,0.0,585052,147133,0
+11277,flat layered rock slabs,0.05,585052,147133,0
+11277,flat layered rock slabs,0.1,585052,147106,0
+11277,flat layered rock slabs,0.15,562657,143714,22395
+11277,flat layered rock slabs,0.2,518474,86281,66578
+11277,flat layered rock slabs,0.25,427827,48765,157225
+11277,flat layered rock slabs,0.3,302494,19185,282558
+11277,flat layered rock slabs,0.35,204004,7495,381048
+11277,flat layered rock slabs,0.4,161584,3300,423468
+11277,flat layered rock slabs,0.45,137613,813,447439
+11277,flat layered rock slabs,0.5,118501,0,466551
+11277,flat layered rock slabs,0.55,100505,0,484547
+11277,flat layered rock slabs,0.6,78943,0,506109
+11277,flat layered rock slabs,0.65,55992,0,529060
+11277,flat layered rock slabs,0.7,31721,0,553331
+11277,flat layered rock slabs,0.75,9234,0,575818
+11277,flat layered rock slabs,0.8,7,0,585045
+11277,flat layered rock slabs,0.85,0,0,585052
+11277,flat layered rock slabs,0.9,0,0,585052
+11277,flat layered rock slabs,0.95,0,0,585052
+11277,soil,0.0,0,732185,0
+11277,soil,0.05,0,722169,0
+11277,soil,0.1,0,120685,0
+11277,soil,0.15,0,1955,0
+11277,soil,0.2,0,0,0
+11277,soil,0.25,0,0,0
+11277,soil,0.3,0,0,0
+11277,soil,0.35,0,0,0
+11277,soil,0.4,0,0,0
+11277,soil,0.45,0,0,0
+11277,soil,0.5,0,0,0
+11277,soil,0.55,0,0,0
+11277,soil,0.6,0,0,0
+11277,soil,0.65,0,0,0
+11277,soil,0.7,0,0,0
+11277,soil,0.75,0,0,0
+11277,soil,0.8,0,0,0
+11277,soil,0.85,0,0,0
+11277,soil,0.9,0,0,0
+11277,soil,0.95,0,0,0
+10650,sand,0.0,209473,234240,0
+10650,sand,0.05,209473,234240,0
+10650,sand,0.1,209356,234240,117
+10650,sand,0.15,209280,234240,193
+10650,sand,0.2,207307,234240,2166
+10650,sand,0.25,205459,234240,4014
+10650,sand,0.3,200700,234012,8773
+10650,sand,0.35,176893,232910,32580
+10650,sand,0.4,147757,230140,61716
+10650,sand,0.45,113777,220824,95696
+10650,sand,0.5,95041,148365,114432
+10650,sand,0.55,85936,88944,123537
+10650,sand,0.6,76251,39050,133222
+10650,sand,0.65,64732,3909,144741
+10650,sand,0.7,58021,428,151452
+10650,sand,0.75,30206,0,179267
+10650,sand,0.8,315,0,209158
+10650,sand,0.85,0,0,209473
+10650,sand,0.9,0,0,209473
+10650,sand,0.95,0,0,209473
+10650,loose sand,0.0,209473,234240,0
+10650,loose sand,0.05,209473,234240,0
+10650,loose sand,0.1,209341,234240,132
+10650,loose sand,0.15,207608,234240,1865
+10650,loose sand,0.2,207127,234240,2346
+10650,loose sand,0.25,205789,234037,3684
+10650,loose sand,0.3,201311,233709,8162
+10650,loose sand,0.35,197666,232033,11807
+10650,loose sand,0.4,189238,229702,20235
+10650,loose sand,0.45,178516,226257,30957
+10650,loose sand,0.5,149082,219539,60391
+10650,loose sand,0.55,110615,198593,98858
+10650,loose sand,0.6,67216,161323,142257
+10650,loose sand,0.65,27985,116028,181488
+10650,loose sand,0.7,472,23304,209001
+10650,loose sand,0.75,0,0,209473
+10650,loose sand,0.8,0,0,209473
+10650,loose sand,0.85,0,0,209473
+10650,loose sand,0.9,0,0,209473
+10650,loose sand,0.95,0,0,209473
+10650,smooth wind-blown sand,0.0,209473,234240,0
+10650,smooth wind-blown sand,0.05,209473,234240,0
+10650,smooth wind-blown sand,0.1,209336,234240,137
+10650,smooth wind-blown sand,0.15,207546,234240,1927
+10650,smooth wind-blown sand,0.2,206819,234240,2654
+10650,smooth wind-blown sand,0.25,202608,234037,6865
+10650,smooth wind-blown sand,0.3,199663,233713,9810
+10650,smooth wind-blown sand,0.35,190098,231322,19375
+10650,smooth wind-blown sand,0.4,174096,228780,35377
+10650,smooth wind-blown sand,0.45,141354,225619,68119
+10650,smooth wind-blown sand,0.5,102285,215667,107188
+10650,smooth wind-blown sand,0.55,69729,191262,139744
+10650,smooth wind-blown sand,0.6,7573,135876,201900
+10650,smooth wind-blown sand,0.65,0,90727,209473
+10650,smooth wind-blown sand,0.7,0,4331,209473
+10650,smooth wind-blown sand,0.75,0,0,209473
+10650,smooth wind-blown sand,0.8,0,0,209473
+10650,smooth wind-blown sand,0.85,0,0,209473
+10650,smooth wind-blown sand,0.9,0,0,209473
+10650,smooth wind-blown sand,0.95,0,0,209473
+10650,sand with rippled ridges,0.0,209473,234240,0
+10650,sand with rippled ridges,0.05,209473,234240,0
+10650,sand with rippled ridges,0.1,207574,234240,1899
+10650,sand with rippled ridges,0.15,206250,234018,3223
+10650,sand with rippled ridges,0.2,202694,233176,6779
+10650,sand with rippled ridges,0.25,191824,229336,17649
+10650,sand with rippled ridges,0.3,177083,224472,32390
+10650,sand with rippled ridges,0.35,129911,213062,79562
+10650,sand with rippled ridges,0.4,71424,189981,138049
+10650,sand with rippled ridges,0.45,45262,149604,164211
+10650,sand with rippled ridges,0.5,2475,57376,206998
+10650,sand with rippled ridges,0.55,0,2,209473
+10650,sand with rippled ridges,0.6,0,0,209473
+10650,sand with rippled ridges,0.65,0,0,209473
+10650,sand with rippled ridges,0.7,0,0,209473
+10650,sand with rippled ridges,0.75,0,0,209473
+10650,sand with rippled ridges,0.8,0,0,209473
+10650,sand with rippled ridges,0.85,0,0,209473
+10650,sand with rippled ridges,0.9,0,0,209473
+10650,sand with rippled ridges,0.95,0,0,209473
+10650,bedrock,0.0,234132,209581,0
+10650,bedrock,0.05,234132,209553,0
+10650,bedrock,0.1,234132,209077,0
+10650,bedrock,0.15,234132,207271,0
+10650,bedrock,0.2,234132,203244,0
+10650,bedrock,0.25,234132,168320,0
+10650,bedrock,0.3,232781,103712,1351
+10650,bedrock,0.35,218408,63427,15724
+10650,bedrock,0.4,183103,33047,51029
+10650,bedrock,0.45,134032,2019,100100
+10650,bedrock,0.5,72862,0,161270
+10650,bedrock,0.55,27181,0,206951
+10650,bedrock,0.6,0,0,234132
+10650,bedrock,0.65,0,0,234132
+10650,bedrock,0.7,0,0,234132
+10650,bedrock,0.75,0,0,234132
+10650,bedrock,0.8,0,0,234132
+10650,bedrock,0.85,0,0,234132
+10650,bedrock,0.9,0,0,234132
+10650,bedrock,0.95,0,0,234132
+10650,flat layered rock slabs,0.0,234132,209581,0
+10650,flat layered rock slabs,0.05,234132,207322,0
+10650,flat layered rock slabs,0.1,233138,140230,994
+10650,flat layered rock slabs,0.15,205071,117457,29061
+10650,flat layered rock slabs,0.2,117624,79898,116508
+10650,flat layered rock slabs,0.25,42535,52293,191597
+10650,flat layered rock slabs,0.3,7920,23816,226212
+10650,flat layered rock slabs,0.35,0,0,234132
+10650,flat layered rock slabs,0.4,0,0,234132
+10650,flat layered rock slabs,0.45,0,0,234132
+10650,flat layered rock slabs,0.5,0,0,234132
+10650,flat layered rock slabs,0.55,0,0,234132
+10650,flat layered rock slabs,0.6,0,0,234132
+10650,flat layered rock slabs,0.65,0,0,234132
+10650,flat layered rock slabs,0.7,0,0,234132
+10650,flat layered rock slabs,0.75,0,0,234132
+10650,flat layered rock slabs,0.8,0,0,234132
+10650,flat layered rock slabs,0.85,0,0,234132
+10650,flat layered rock slabs,0.9,0,0,234132
+10650,flat layered rock slabs,0.95,0,0,234132
+10650,soil,0.0,0,443713,0
+10650,soil,0.05,0,443713,0
+10650,soil,0.1,0,443713,0
+10650,soil,0.15,0,443577,0
+10650,soil,0.2,0,443398,0
+10650,soil,0.25,0,442801,0
+10650,soil,0.3,0,439635,0
+10650,soil,0.35,0,434760,0
+10650,soil,0.4,0,423049,0
+10650,soil,0.45,0,393132,0
+10650,soil,0.5,0,264799,0
+10650,soil,0.55,0,166112,0
+10650,soil,0.6,0,107776,0
+10650,soil,0.65,0,4615,0
+10650,soil,0.7,0,0,0
+10650,soil,0.75,0,0,0
+10650,soil,0.8,0,0,0
+10650,soil,0.85,0,0,0
+10650,soil,0.9,0,0,0
+10650,soil,0.95,0,0,0
