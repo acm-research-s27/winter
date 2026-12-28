@@ -9,17 +9,15 @@
 ## 📌 Project Summary
 This research is a study expanding on previous work on using foundational models for terrain segmentaion on mars. The project explores whether training vision foundation models  on better, more detailed, captions can improve the detection of diverse martian terrain. 
 
-**Does fine-tuning CLIP on detailed captions, compared with simple labels, improve text-prompted segmentation of Martian sand and bedrock?**
+**Does fine-tuning CLIP on detailed captions, compared with simple labels, improve text-prompted segmentation of Martian sand and bedrock, and if so, does any improvement carry over to a terrain feature never named in training?**
 
 ## 🎯 Motivation
 
 Communication delay is a huge issue with Mars rovers, with one way communications taking upto 22 minutes. In this case, it is imperative to find an easy way for hazard detection. 
 
-Although today's rovers have a strong understanding of fundamental terrain features, they lack deep expertise. 
+Although today's rovers have a strong understanding of fundamental terrain features, they lack deep expertise. For example, In the Perserverance Rover, there was 75 m stretch where existing Visual Odometry algorithms failed to identify certain features inducing slipage accounting for 42% of all Visual Odometry failures seen during the mission[1]
 
-In the Perserverance Rover, there was a mere 75 m stretch where existingVisual Odometry algorithms failed to identify certain features inducing slipage accounting for 42% of all Visual Odometry failures seen during the mission[1]
-
-Image based segmentation models do work, but they are not well equipped for handling the diversity of Mars terrain. Text based segmentation is the natural next step to offload the need to extensively train models once new images.
+Image based segmentation models do work, but they are not well equipped for handling the diversity of Mars terrain. Text based segmentation is the natural next step to offload the need to extensively train models once new images. New terrain rarely arrives with labels. A model that responds to text descriptions could, in principle, look for something new without first collecting pixel-level labels and retraining. CLIP supports zero-shot prediction from text, but has been reported to struggle on Martian terrain[2]. We study whether detailed captions can help close that gap.
 
 
 ## 🧩 Novelty
