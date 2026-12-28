@@ -54,7 +54,8 @@ Continuous online adaption also introduces a potential blindspot, that is a slwo
 - **Automatic signal-pair selection**: Automate the discovery of correlated signal pairs instead of picking them by hand.
 - **Excitation-aware estimation**: Pause online model updates whenever the incoming signals lack enough excitation to produce reliable estimates.occurring sensor anomalies, and test resistance to slow spoofing-style drift.
 - **Real anomalies**:Validate the detector against naturally occurring sensor faults and evaluate how well it holds up against slow, spoofing-style drift.
-**Additional Sources:**
+
+#### Additional Sources:
 - Keipour, A., Mousaei, M., Scherer, S. *Automatic Real-time Anomaly Detection for Autonomous Aerial Vehicles.* ICRA 2019.
 - Keipour, A., Mousaei, M., Scherer, S. [*ALFA: A Dataset for UAV Fault and Anomaly Detection.*](https://arxiv.org/abs/1907.06268) IJRR, 2021.
 - Kabaoglu, A., Sariel, S. [*UAV-SEAD: State Estimation Anomaly Dataset for UAVs.*](https://arxiv.org/abs/2602.13900) 2026.
