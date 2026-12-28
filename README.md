@@ -1,4 +1,4 @@
-# CLOCK IT 💅: **C**utting **L**LM **O**verhead by **C**hoosing **K**ey Heads
+# CLOCK IT 💅: **C**utting 🔪 **L**LM 🤖 **O**verhead 🙆 by **C**hoosing 👏 **K**ey 🔑 Heads 💀
 
 ## 📌 Project Summary
 Language models get slow and memory-hungry on long texts because every attention head looks back at every earlier word. Many heads don't need to. If a head only sees a recent window of words (sliding-window attention), the model can forget that head's older words and save memory.
