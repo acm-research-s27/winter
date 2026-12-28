@@ -1,0 +1,12 @@
+{
+  "artifact": {
+    "elf": "reports/patched_poly_clang_O3.o",
+    "sha256": "98c086a1ffa5ab930669badbc3f37968ea95a325cb2f0dcd51f93e82b79d7515",
+    "function": "PQCLEAN_MLKEM768_CLEAN_poly_frommsg",
+    "taint_args": "",
+    "ptr_args": "a1"
+  },
+  "findings": [],
+  "hardware_validation": null,
+  "tool": "ctrl-v v0.1 (function-scoped triage)"
+}

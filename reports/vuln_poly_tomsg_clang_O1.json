@@ -1,0 +1,12 @@
+{
+  "artifact": {
+    "elf": "reports/vuln_poly_clang_O1.o",
+    "sha256": "89a43410bd2b5d4fe8cf56426bedebf8a3c60fad0fc2c5da88d48da78208e574",
+    "function": "PQCLEAN_KYBER768_CLEAN_poly_tomsg",
+    "taint_args": "",
+    "ptr_args": "a1"
+  },
+  "findings": [],
+  "hardware_validation": null,
+  "tool": "ctrl-v v0.1 (function-scoped triage)"
+}

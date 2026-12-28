@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "elf": "reports/vuln_poly_clang_Oz.o",
+    "sha256": "aae459a06659e386435be939582bc6edaa16fbc768d8fbe1fe8e96e06e94ca1b",
+    "function": "PQCLEAN_KYBER768_CLEAN_poly_compress",
+    "taint_args": "",
+    "ptr_args": "a1"
+  },
+  "findings": [
+    {
+      "kind": "variable_latency_insn",
+      "insn": "divuw",
+      "pc": "0x48",
+      "detail": "div on ['t0', 't0']",
+      "present_in_source": true,
+      "source": "kyber768/clean/poly.c:28"
+    }
+  ],
+  "hardware_validation": null,
+  "tool": "ctrl-v v0.1 (function-scoped triage)"
+}

@@ -52,10 +52,11 @@ def find_func(path, name):
                 return s["st_value"], sec.data()[off:off + s["st_size"]]
     sys.exit(f"function {name!r} not found in {path}")
 
-def analyze(path, func, taint_args):
+def analyze(path, func, taint_args, ptr_args=()):
     base, code = find_func(path, func)
     md = Cs(CS_ARCH_RISCV, CS_MODE_RISCV64)
-    taint = {a: "arg" for a in taint_args}
+    taint = {a: "derived" for a in taint_args}
+    taint.update({a: "ptr" for a in ptr_args})
     mem = {}
     out = []
 
@@ -71,7 +72,7 @@ def analyze(path, func, taint_args):
             if b in taint and taint[b] == "derived":
                 out.append(dict(kind="secret_dependent_address", insn=m,
                                 pc=hex(insn.address), detail=f"store base {b}"))
-            mem[(b, d)] = "derived" if data in taint else None
+            mem[(b, d)] = taint.get(data)
             continue
 
         if m in LOAD and mo and rs:
@@ -80,7 +81,9 @@ def analyze(path, func, taint_args):
             if b in taint and taint[b] == "derived":
                 out.append(dict(kind="secret_dependent_address", insn=m,
                                 pc=hex(insn.address), detail=f"load base {b}"))
-            if b in taint or mem.get((b, d)) == "derived":
+            if mem.get((b, d)):
+                taint[dest] = mem[(b, d)]
+            elif b in taint:
                 taint[dest] = "derived"
             else:
                 taint.pop(dest, None)
@@ -91,18 +94,21 @@ def analyze(path, func, taint_args):
                 taint.pop(r, None)
             continue
 
-        any_t = [r for r in rs if r in taint]
+        any_t = [r for r in rs if taint.get(r) == "derived"]
         if m in BRANCH and any_t:
             out.append(dict(kind="secret_dependent_branch", insn=m,
                             pc=hex(insn.address), detail=f"branch on {any_t}"))
+        if m in BRANCH:
+            continue
         if m in DIV and any_t:
             out.append(dict(kind="variable_latency_insn", insn=m,
                             pc=hex(insn.address), detail=f"div on {any_t}"))
 
         if rs:
             dest, srcs = rs[0], rs[1:]
-            if any(r in taint for r in srcs):
-                taint[dest] = "derived"
+            kinds = {taint[r] for r in srcs if r in taint}
+            if kinds:
+                taint[dest] = "derived" if "derived" in kinds else "ptr"
             elif dest in taint:
                 taint.pop(dest, None)
 
@@ -112,16 +118,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--elf", required=True)
     ap.add_argument("--func", required=True)
-    ap.add_argument("--taint-args", default="a0,a1")
+    ap.add_argument("--taint-args", default="")
+    ap.add_argument("--ptr-args", default="")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
 
     findings = analyze(a.elf, a.func,
-                       [x.strip() for x in a.taint_args.split(",") if x.strip()])
+                       [x.strip() for x in a.taint_args.split(",") if x.strip()],
+                       [x.strip() for x in a.ptr_args.split(",") if x.strip()])
     sha = hashlib.sha256(open(a.elf, "rb").read()).hexdigest()
     report = dict(
         artifact=dict(elf=a.elf, sha256=sha, function=a.func,
-                      taint_args=a.taint_args),
+                      taint_args=a.taint_args, ptr_args=a.ptr_args),
         findings=findings,
         hardware_validation=None,
         tool="ctrl-v v0.1 (function-scoped triage)",

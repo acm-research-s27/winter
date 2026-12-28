@@ -3,7 +3,8 @@
     "elf": "repro/leak_clang_O2.o",
     "sha256": "b1489c993b8a0dac9e1c7fe6132fe991cb4795226520e5f9320b2d8ce672add6",
     "function": "div_variable",
-    "taint_args": "a0,a1"
+    "taint_args": "a0,a1",
+    "ptr_args": ""
   },
   "findings": [
     {
