@@ -2,6 +2,7 @@
 
 # Spring 2027 Paper Implementations
 
+**updated readme in each implementation folder**
 Hello leads! Find your branch and update it with all your files and README.md (template below). Let us know if run into any access issues.
 
 Use the below README template as you work through your implementations! 
