@@ -1,0 +1,241 @@
+{
+  "ACC": {
+    "found": 43,
+    "total": 48,
+    "sensitivity": 89.58333333333333,
+    "false_alarms": 706,
+    "fp_per_24h": 4.53165593279898,
+    "hours": 3739.0,
+    "patients": 33,
+    "paper_sensitivity": 95.5,
+    "paper_fp_per_24h": 13.9,
+    "if_alarms_under_60s_apart_are_merged": {
+      "found": 43,
+      "total": 48,
+      "sensitivity": 89.58333333333333,
+      "false_alarms": 516,
+      "fp_per_24h": 3.312088472130699,
+      "hours": 3739.0,
+      "patients": 33
+    }
+  },
+  "EMG": {
+    "found": 39,
+    "total": 48,
+    "sensitivity": 81.25,
+    "false_alarms": 1459,
+    "fp_per_24h": 9.36499434271064,
+    "hours": 3739.0,
+    "patients": 33,
+    "paper_sensitivity": 97.7,
+    "paper_fp_per_24h": 30.9,
+    "if_alarms_under_60s_apart_are_merged": {
+      "found": 39,
+      "total": 48,
+      "sensitivity": 81.25,
+      "false_alarms": 805,
+      "fp_per_24h": 5.167114767568242,
+      "hours": 3739.0,
+      "patients": 33
+    }
+  },
+  "ACC & EMG": {
+    "found": 37,
+    "total": 48,
+    "sensitivity": 77.08333333333333,
+    "false_alarms": 38,
+    "fp_per_24h": 0.24391349213365615,
+    "hours": 3739.0,
+    "patients": 33,
+    "paper_sensitivity": 88.6,
+    "paper_fp_per_24h": 0.8,
+    "if_alarms_under_60s_apart_are_merged": {
+      "found": 37,
+      "total": 48,
+      "sensitivity": 77.08333333333333,
+      "false_alarms": 32,
+      "fp_per_24h": 0.2054008354809736,
+      "hours": 3739.0,
+      "patients": 33
+    }
+  },
+  "single_signal_threshold_sweep": {
+    "ACC": {
+      "10": {
+        "found": 45,
+        "total": 48,
+        "sensitivity": 93.75,
+        "false_alarms": 2526,
+        "fp_per_24h": 16.213828450779353,
+        "hours": 3739.0,
+        "patients": 33
+      },
+      "12": {
+        "found": 45,
+        "total": 48,
+        "sensitivity": 93.75,
+        "false_alarms": 1964,
+        "fp_per_24h": 12.606476277644756,
+        "hours": 3739.0,
+        "patients": 33
+      },
+      "14": {
+        "found": 45,
+        "total": 48,
+        "sensitivity": 93.75,
+        "false_alarms": 1487,
+        "fp_per_24h": 9.544720073756492,
+        "hours": 3739.0,
+        "patients": 33
+      },
+      "16": {
+        "found": 44,
+        "total": 48,
+        "sensitivity": 91.66666666666667,
+        "false_alarms": 1096,
+        "fp_per_24h": 7.034978615223346,
+        "hours": 3739.0,
+        "patients": 33
+      },
+      "18": {
+        "found": 43,
+        "total": 48,
+        "sensitivity": 89.58333333333333,
+        "false_alarms": 706,
+        "fp_per_24h": 4.53165593279898,
+        "hours": 3739.0,
+        "patients": 33
+      },
+      "20": {
+        "found": 41,
+        "total": 48,
+        "sensitivity": 85.41666666666667,
+        "false_alarms": 342,
+        "fp_per_24h": 2.1952214292029053,
+        "hours": 3739.0,
+        "patients": 33
+      }
+    },
+    "EMG": {
+      "10": {
+        "found": 44,
+        "total": 48,
+        "sensitivity": 91.66666666666667,
+        "false_alarms": 3817,
+        "fp_per_24h": 24.500468407214882,
+        "hours": 3739.0,
+        "patients": 33
+      },
+      "12": {
+        "found": 41,
+        "total": 48,
+        "sensitivity": 85.41666666666667,
+        "false_alarms": 3023,
+        "fp_per_24h": 19.403960176843224,
+        "hours": 3739.0,
+        "patients": 33
+      },
+      "14": {
+        "found": 41,
+        "total": 48,
+        "sensitivity": 85.41666666666667,
+        "false_alarms": 2361,
+        "fp_per_24h": 15.154730392830583,
+        "hours": 3739.0,
+        "patients": 33
+      },
+      "16": {
+        "found": 39,
+        "total": 48,
+        "sensitivity": 81.25,
+        "false_alarms": 1886,
+        "fp_per_24h": 12.105811741159883,
+        "hours": 3739.0,
+        "patients": 33
+      },
+      "18": {
+        "found": 39,
+        "total": 48,
+        "sensitivity": 81.25,
+        "false_alarms": 1459,
+        "fp_per_24h": 9.36499434271064,
+        "hours": 3739.0,
+        "patients": 33
+      },
+      "20": {
+        "found": 35,
+        "total": 48,
+        "sensitivity": 72.91666666666667,
+        "false_alarms": 1051,
+        "fp_per_24h": 6.746133690328227,
+        "hours": 3739.0,
+        "patients": 33
+      }
+    }
+  },
+  "fused_threshold_sweep": {
+    "24": {
+      "found": 44,
+      "total": 48,
+      "sensitivity": 91.66666666666667,
+      "false_alarms": 600,
+      "fp_per_24h": 3.8512656652682553,
+      "hours": 3739.0,
+      "patients": 33
+    },
+    "28": {
+      "found": 41,
+      "total": 48,
+      "sensitivity": 85.41666666666667,
+      "false_alarms": 301,
+      "fp_per_24h": 1.932051608742908,
+      "hours": 3739.0,
+      "patients": 33
+    },
+    "32": {
+      "found": 40,
+      "total": 48,
+      "sensitivity": 83.33333333333333,
+      "false_alarms": 139,
+      "fp_per_24h": 0.8922098791204791,
+      "hours": 3739.0,
+      "patients": 33
+    },
+    "34": {
+      "found": 40,
+      "total": 48,
+      "sensitivity": 83.33333333333333,
+      "false_alarms": 84,
+      "fp_per_24h": 0.5391771931375557,
+      "hours": 3739.0,
+      "patients": 33
+    },
+    "36": {
+      "found": 37,
+      "total": 48,
+      "sensitivity": 77.08333333333333,
+      "false_alarms": 38,
+      "fp_per_24h": 0.24391349213365615,
+      "hours": 3739.0,
+      "patients": 33
+    },
+    "38": {
+      "found": 37,
+      "total": 48,
+      "sensitivity": 77.08333333333333,
+      "false_alarms": 15,
+      "fp_per_24h": 0.09628164163170637,
+      "hours": 3739.0,
+      "patients": 33
+    },
+    "40": {
+      "found": 31,
+      "total": 48,
+      "sensitivity": 64.58333333333333,
+      "false_alarms": 3,
+      "fp_per_24h": 0.019256328326341277,
+      "hours": 3739.0,
+      "patients": 33
+    }
+  }
+}
