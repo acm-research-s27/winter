@@ -77,6 +77,10 @@ python features.py   # downloads about 3 GB from OpenNeuro
 python train.py      # writes results/
 ```
 
+**Paper rebuild (implementation 2)**
+
+To check our pipeline against published work, we rebuilt the non-EEG detectors from [Zhang et al. 2024](https://arxiv.org/abs/2403.13066). Their combined muscle + accelerometer detector reported 88.6% sensitivity at 0.8 false alarms per 24 h. Ours caught 37 of 48 seizures (77.1%) at 0.24 per 24 h, on a larger patient set. Details and differences: [zhang_rebuild/](zhang_rebuild/README.md).
+
 ## 🌍 Impact
 If motion at a low sampling rate carries most of the signal, a detector could be lighter on battery and simpler to wear. That is a hypothesis to test on wrist data, not something this implementation shows.
 
